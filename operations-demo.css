@@ -22,3 +22,23 @@
 .catalog-list article p{font-size:14px;margin:6px 0}
 .catalog-list article a{font-size:14px;overflow-wrap:anywhere}
 @media(max-width:800px){.catalog-list{grid-template-columns:1fr}.plan-fields{padding:12px}}
+
+/* Resource stewardship: review inventory and gap development */
+.steward-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0}
+.steward-metrics>div{padding:12px;border-top:3px solid var(--sage);background:var(--wash);min-width:0}
+.steward-metrics strong{display:block;font:600 26px/1.25 Montserrat,Arial,sans-serif}
+.steward-metrics span{display:block;font-size:12px;color:var(--muted)}
+.steward-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:15px;background:var(--wash);border:1px solid var(--line);border-radius:5px;margin:16px 0}
+.steward-filters label,.quality-row label,.gap-source-form label{font-size:14px;font-weight:600;min-width:0}
+.steward-filters input,.steward-filters select,.quality-row select,.gap-source-form select{display:block;width:100%;max-width:100%;min-height:44px;padding:8px;margin-top:5px;border:1px solid #b8c2b6;border-radius:4px;font:inherit;color:var(--ink);background:white}
+.steward-filters .actions{grid-column:1/-1;margin:0}
+.quality-criteria{margin:18px 0}
+.quality-row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:start;border-top:1px solid var(--line);padding:12px 0}
+.quality-row strong{font-size:14px}
+.quality-row p{font-size:13px;color:var(--muted);margin:5px 0}
+.history-heading{margin-top:20px;font-size:15px}
+.catalog-list .form-section{padding:10px}
+.catalog-list .form-section .form-grid{grid-template-columns:1fr}
+.catalog-list .form-section select{width:100%;max-width:100%}
+.field-label input[type=checkbox]{width:18px;height:18px;accent-color:var(--forest);vertical-align:middle;margin:0 6px 0 0}
+@media(max-width:800px){.steward-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.steward-filters,.quality-row{grid-template-columns:1fr;gap:9px}}
