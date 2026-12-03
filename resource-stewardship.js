@@ -22,7 +22,8 @@ const gapSeed=[
 {id:'G01',resource:'R07',title:'Practical classroom routine learning',area:'classroom',signal:'Fictional recurring request for a brief, accessible routine-teaching resource with authentic examples.',alternative:'Review the USBE and national classroom resources first.',status:'discovered'},
 {id:'G02',resource:'R08',title:'Coaching practice and feedback',area:'coaching',signal:'Fictional local coaches need opportunities to rehearse feedback and assess their performance.',alternative:'Review existing coach training and implementation tools.',status:'discovered'},
 {id:'G03',resource:'R09',title:'Accessible family-school collaboration',area:'family',signal:'Fictional partners request clearer examples and multiple ways to access family learning.',alternative:'Review family organizations and existing Utah / national materials with families.',status:'discovered'},
-{id:'G04',resource:'R10',title:'Maintenance and re-entry planning',area:'data',signal:'Fictional team needs a clear transition from intensive support to sustained local ownership.',alternative:'Review existing fading, implementation and maintenance tools.',status:'discovered'}
+{id:'G04',resource:'R10',title:'Maintenance and re-entry planning',area:'data',signal:'Fictional team needs a clear transition from intensive support to sustained local ownership.',alternative:'Review existing fading, implementation and maintenance tools.',status:'discovered'},
+{id:'G05',resource:'R12',title:'Fictional rehearsal activity',area:'coaching',signal:'Sample coach learning activity needs practice and feedback opportunities.',alternative:'Simulate checking existing rehearsal examples before development.',status:'discovered'}
 ];
 const collections=new Set(['R01','R02','R04']);
 const research=new Set(['R05','R06']);
@@ -74,9 +75,9 @@ if(a.type==='resource-start'){
  require(criteria.every(c=>Object.hasOwn(resultLabels,a.criteria?.[c[0]])&&a.criteria[c[0]]!=='unreviewed'),'Record a finding on every criterion.');
  if(r.scope==='item')require(a.route==='curate','An external item can be curated as a link here; adaptation requires a separate rights-cleared asset.');
  if(r.route&&r.scope==='concept')require(a.route===r.route,'Keep the recorded development disposition; revisit the gap if scope changes.');
+ require(a.confirm===true,'Confirm that this is a simulated quality review.');
  r.owner=a.owner;r.cadence=a.cadence;r.route=a.route;r.criteria={...a.criteria};
  if(criteria.every(c=>r.criteria[c[0]]==='pass')){
-   require(a.confirm===true,'Confirm this is a simulated review, not an actual release.');
    r.stage='approved';record('All quality gates met in simulation; reviewed version available for demo planning');
    next.gaps.filter(g=>g.resource===r.id&&g.status==='quality review').forEach(g=>g.status='reviewed in demo');
  }else{r.stage='revision';record('Review identified revision or evidence needs; not recommendable');}
@@ -110,8 +111,9 @@ function detail(r,rs){
  if(r.stage==='approved')controls+='<p class="rule-note">Reviewed in this fictional session. This version can be explicitly selected as a demo recommendation. No real resource release or institutional approval is implied.</p><div class="actions">'+actionButton('resource-due',r.id,'Flag for re-review',true)+actionButton('resource-revise',r.id,'Start new version',true)+'</div>';
  if(r.stage==='revision'||r.stage==='due')controls+='<div class="actions">'+actionButton('resource-revise',r.id,'Start revised version',true)+'</div>';
  if(r.stage!=='retired')controls+='<div class="actions">'+actionButton('resource-retire',r.id,'Retire sample resource',true)+'</div>';
- const fields=[['Source / type',s[2]],['Formats',s[3]],['Original status',s[4]],['Practice areas',s[6].map(areaName).join('; ')],['Steward',r.owner||'Not assigned'],['Next review interval',r.cadence||'Not set'],['Disposition',routes[r.route]||'Not decided']];
- return '<div class="case-detail"><div class="case-title"><h3>'+esc(s[0]+' · '+s[1])+'</h3><span class="tag">'+esc(stages[r.stage])+'</span></div><p>'+esc(s[7])+'</p>'+(s[5]?'<p><a href="'+esc(s[5])+'" target="_blank" rel="noopener noreferrer">Explore original source ↗</a></p>':'<p class="helper">No published file linked.</p>')+'<dl class="profile">'+fields.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+extra+controls+'<h4 class="history-heading">Resource history</h4><ol class="history">'+r.history.map(h=>'<li><strong>Version '+h.version+'</strong><small>'+esc(h.event)+'</small></li>').join('')+'</ol></div>';
+ const findings=r.stage!=='review'&&Object.values(r.criteria).some(v=>v!=='unreviewed')?'<div class="form-section"><h4>Recorded sample findings</h4><dl class="profile">'+criteria.map(x=>'<div><dt>'+esc(x[1])+'</dt><dd>'+esc(resultLabels[r.criteria[x[0]]])+'</dd></div>').join('')+'</dl></div>':'';
+ const fields=[['Source / type',s[2]],['Formats',s[3]],['Original status',s[4]],['Version','v'+r.version],['Review scope',r.scope==='collection'?'Discovery collection':r.scope==='research'?'Research / development':r.scope==='concept'?'Proposed individual asset':'Individual asset'],['Practice areas',s[6].map(areaName).join('; ')],['Steward',r.owner||'Not assigned'],['Next review interval',r.cadence||'Not set'],['Disposition',routes[r.route]||'Not decided']];
+ return '<div class="case-detail"><div class="case-title"><h3>'+esc(s[0]+' · '+s[1])+'</h3><span class="tag">'+esc(stages[r.stage])+'</span></div><p>'+esc(s[7])+'</p>'+(s[5]?'<p><a href="'+esc(s[5])+'" target="_blank" rel="noopener noreferrer">Explore original source ↗</a></p>':'<p class="helper">No published file linked.</p>')+'<dl class="profile">'+fields.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>'+extra+controls+findings+'<h4 class="history-heading">Resource history</h4><ol class="history">'+r.history.map(h=>'<li><strong>Version '+h.version+'</strong><small>'+esc(h.event)+'</small></li>').join('')+'</ol></div>';
 }
 function render(rs,ui){
  const {tab='inventory',query='',area='all',stage='all',format='all',selected='R11'}=ui||{};
@@ -125,6 +127,7 @@ function render(rs,ui){
  if(g.status==='quality review')controls='<div class="actions"><button type="button" class="secondary" data-resource-open="'+esc(g.resource)+'">Open asset review</button></div>';
  if(g.status==='source review'){const eligible=rs.items.filter(r=>r.stage==='approved'&&source(r.id)[6].includes(g.area));controls=eligible.length?'<form class="form-section gap-source-form" data-id="'+g.id+'">'+select('gap-source-'+g.id,'Reviewed sample resource',eligible.map(r=>[r.id,name(r.id)]))+'<div class="actions"><button type="submit">Link reviewed sample</button></div></form>':'<p class="helper">No reviewed item tagged for this area yet. Complete item-level review first.</p>';}
  if(g.status==='linked in demo')controls='<p class="helper">Linked to '+esc(name(g.linked))+'; current status: '+esc(status(g.linked,rs))+'.</p>';
+ if(g.status==='reviewed in demo')controls='<p class="helper">Current resource status: '+esc(status(g.resource,rs))+'.</p><button type="button" class="secondary" data-resource-open="'+esc(g.resource)+'">Open resource history</button>';
  return '<article><span class="tag">'+esc(g.status)+'</span><h3>'+esc(g.id+' · '+g.title)+'</h3><p><strong>Need signal:</strong> '+esc(g.signal)+'</p><p><strong>Check alternatives:</strong> '+esc(g.alternative)+'</p>'+(g.route?'<p><strong>Disposition:</strong> '+esc(routes[g.route])+' · '+esc(g.owner)+'</p>':'')+controls+'</article>';
  }).join('')+'</div>';
  }
