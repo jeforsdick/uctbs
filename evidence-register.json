@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.7",
+  "version": "1.8",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -1690,6 +1690,46 @@
       "population_or_scope": "Future participating schools and LEAs, qualified staff and families.",
       "limitations": "No approved professional scope, protocols, data access or service agreements. Required services and individual student decisions remain with responsible teams. No crisis dispatch or independent clinical treatment.",
       "follow_up": "Develop referral and service matching, approved scope and safeguards, evaluation measures, workload units and re-entry process.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "SERV-03",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "The proposed referral and service-matching workflow includes accessible initial requests, scope and existing-service review, contextual assessment, collaborative matching, an agreed service plan and continued review or re-entry. It separates Center assistance intensity from student intervention tiers.",
+      "source": "UCTBS proposed intake and matching process",
+      "publication_date": "December 2026",
+      "locator": "Intake sequence, minimal request fields, matching dimensions and hypothetical examples",
+      "url": "our-model.html#intake-matching",
+      "website_locations": [
+        "our-model.html#intake-matching",
+        "proposed-team.html#leadership-charter"
+      ],
+      "population_or_scope": "Proposed K–12 technical assistance for educators, families, schools, LEAs and provider partners.",
+      "limitations": "Not a live intake process, validated matching instrument or eligibility determination. No services, permissions, waiting times or data collection approved.",
+      "follow_up": "Validate with providers, stakeholders and host; develop approved accessible contact pathways, secure records procedures, review responsibilities and service agreements.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "SERV-04",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Proposed intake operations use documented service fit, existing alternatives, access barriers and qualified funded capacity, with transparent deferral and referral routes. Review minimal request statuses and aggregate unmet demand alongside service quality.",
+      "source": "UCTBS proposed operational routing and capacity safeguards",
+      "publication_date": "December 2026",
+      "locator": "Matching routes, service plan and intake operations",
+      "url": "our-model.html#intake-operations",
+      "website_locations": [
+        "our-model.html#matching-routes",
+        "our-model.html#intake-operations",
+        "funding.html#phases",
+        "impact.html#assistance"
+      ],
+      "population_or_scope": "Future request routing, pilot partnerships and service demand monitoring.",
+      "limitations": "No current data, approved prioritization policy, secure intake system or validated capacity model. Student-service obligations remain local; no crisis service or clinical treatment.",
+      "follow_up": "Model staff hours and funded service units, agree on decision authority and response expectations, establish approved privacy and access procedures, and monitor equity.",
       "reviewed_on": null,
       "source_id": null
     }
