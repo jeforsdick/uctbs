@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.4",
+  "version": "1.5",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -1554,6 +1554,62 @@
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "A proposed working direction, not institutional approval, a finalized decision or secured funding.",
       "follow_up": "Consult co-directors and partners; compare expansion of existing services, costs, authority and capacity before choosing.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "GOV-09",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "A proposed shared leadership charter divides scientific and implementation leadership, specifies routine and strategic decision routes, and protects both co-directors' research, development and professional contributions.",
+      "source": "UCTBS proposed leadership charter",
+      "publication_date": "December 2026",
+      "locator": "Leadership charter, decision matrix, coordination and safeguards",
+      "url": "proposed-team.html#leadership-charter",
+      "website_locations": [
+        "proposed-team.html#leadership-charter",
+        "our-model.html#governance-authority"
+      ],
+      "population_or_scope": "Proposed co-directors, future Center staff and administrative host.",
+      "limitations": "Design proposal only. No agreed appointments, employment authority, supervision arrangements or institutional approval. Formal governance requirements remain applicable.",
+      "follow_up": "Review with both proposed leaders and host; document actual job descriptions, delegation, review and escalation procedures.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-07",
+      "category": "Financial planning",
+      "status": "calculation checked",
+      "claim": "The existing budget funds implementation leadership at 1.00 FTE in Years 1–5 and scientific leadership at 0.50, 0.50, 0.60, 0.75 and 0.75 FTE. Combined direct leadership salary charges sum to $1,065,000 in constant 2026 dollars.",
+      "source": "UCTBS existing salary and funded effort table",
+      "publication_date": "December 2026",
+      "locator": "Role-based salary allocations and leadership effort table",
+      "url": "funding.html#budget",
+      "website_locations": [
+        "funding.html#budget",
+        "proposed-team.html#leadership-effort"
+      ],
+      "population_or_scope": "Five-year planning scenario; direct salary charges only.",
+      "limitations": "Arithmetic check, not compensation approval or an actual appointment. Employer benefit and overhead costs are separate in the budget; faculty release, appointment basis and remaining effort require confirmation.",
+      "follow_up": "Validate job classifications, faculty workload/appointment basis and funded effort with the administrative host.",
+      "reviewed_on": "2026-12-02",
+      "source_id": null
+    },
+    {
+      "id": "GOV-10",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Illustrative protected-time allocations use 100% of each co-director's Center-funded effort, with explicit time for research, service development, innovation, partnerships, scientific quality and shared leadership.",
+      "source": "UCTBS proposed leadership effort allocation",
+      "publication_date": "December 2026",
+      "locator": "Illustrative protected-time allocations",
+      "url": "proposed-team.html#leadership-effort",
+      "website_locations": [
+        "proposed-team.html#leadership-effort"
+      ],
+      "population_or_scope": "Proposed steady-state workload distribution, not total employment or weekly hours.",
+      "limitations": "No approved schedule or validated workload. Year 1 setup and staffing changes may require a different distribution.",
+      "follow_up": "Incorporate protected leadership effort into the service capacity model and negotiate actual workload assignments annually.",
       "reviewed_on": null,
       "source_id": null
     }
