@@ -1,8 +1,8 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.0",
-  "as_of": "2026-12-02",
-  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
+  "version": "2.1",
+  "as_of": "2026-12-03",
+  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
     "confirmed": "Specified claim checked against primary document, official resource, or published abstract on the review date. Not a full methodological appraisal.",
     "calculation checked": "Arithmetic reproduced from proposal assumptions; no validation of funding or market costs.",
@@ -1884,6 +1884,175 @@
       "limitations": "Arithmetic only. Development uses resource allocation; operations, leader time, expenses, hiring, calendar, continuing support and participant time need separate validation. No new revenue, approved pilot or budget change.",
       "follow_up": "Validate actual hours and costs, resolve role-specific constraints, avoid double counting services and delay or rescope pilot as necessary.",
       "reviewed_on": "2026-12-02",
+      "source_id": null
+    },
+    {
+      "id": "DATA-01",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Under FERPA, the school-official exception for outsourced services has conditions including institutional function, school control over education records, purpose and redisclosure restrictions and the school's legitimate educational interest criteria.",
+      "source": "U.S. Department of Education, Student Privacy Policy Office",
+      "publication_date": "Living official FAQ; accessed December 3, 2026",
+      "locator": "School official FAQ, 34 CFR § 99.31(a)(1)(i)(B)",
+      "url": "https://studentprivacy.ed.gov/faq/who-school-official-under-ferpa",
+      "website_locations": [
+        "resource-governance.html#data-governance"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "General guidance, not a disclosure determination or permission for UCTBS.",
+      "follow_up": "Determine applicable authority and agreements with education entity and host before receiving records.",
+      "reviewed_on": "2026-12-03",
+      "source_id": "SRC-130"
+    },
+    {
+      "id": "DATA-02",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Utah Code § 53E-9-309 requires applicable third-party contractor agreements to address student-data collection, use, storage, sharing, deletion, audit and privacy-violation termination; it restricts inconsistent use and targeted advertising.",
+      "source": "Utah Legislature",
+      "publication_date": "Effective July 1, 2026",
+      "locator": "§ 53E-9-309(1), (2), (5), (6)",
+      "url": "https://le.utah.gov/xcode/Title53E/Chapter9/53E-9-S309.html",
+      "website_locations": [
+        "resource-governance.html#data-governance"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "General statutory summary; exceptions and applicability require legal review. No approved contract.",
+      "follow_up": "Consult LEA data manager and authorized privacy, legal and procurement staff.",
+      "reviewed_on": "2026-12-03",
+      "source_id": "SRC-131"
+    },
+    {
+      "id": "DATA-03",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "University of Utah Policy 4-004 requires protection of institutional information assets, classification, encryption according to classification, authorized access and account termination.",
+      "source": "University of Utah Regulations Library",
+      "publication_date": "Revision 5, effective September 12, 2023",
+      "locator": "Policy scope, data classification/encryption and access management",
+      "url": "https://regulations.utah.edu/it/4-004.php",
+      "website_locations": [
+        "resource-governance.html#technology"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "Specific to a University of Utah arrangement and applicable policy scope; no security assessment or approved product.",
+      "follow_up": "Confirm official classification, stewards and system safeguards with host offices.",
+      "reviewed_on": "2026-12-03",
+      "source_id": "SRC-133"
+    },
+    {
+      "id": "DATA-04",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "University of Utah IRB guidance states that IRB staff must determine whether research does not meet the definition of research involving human subjects.",
+      "source": "University of Utah Institutional Review Board",
+      "publication_date": "Living official guidance; accessed December 3, 2026",
+      "locator": "New Studies, review requirements",
+      "url": "https://irb.utah.edu/submitting-an-application/new-studies/",
+      "website_locations": [
+        "resource-governance.html#data-governance"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "Institution-specific process; not a determination for any UCTBS activity.",
+      "follow_up": "Consult appropriate IRB or institutional office before research and obtain data authority separately.",
+      "reviewed_on": "2026-12-03",
+      "source_id": "SRC-134"
+    },
+    {
+      "id": "DATA-05",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Creative Commons licensor guidance requires attention to rights clearance, employment and third-party elements; CC licenses cannot be revoked for compliant recipients. Software generally requires a separate licensing approach.",
+      "source": "Creative Commons",
+      "publication_date": "Living guidance; accessed December 3, 2026",
+      "locator": "Considerations for licensors and licensees, rights, scope and irrevocability",
+      "url": "https://creativecommons.org/share-your-work/licensing-considerations/version4/",
+      "website_locations": [
+        "resource-governance.html#resource-rights"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "General licensing information; no actual UCTBS license or ownership determination.",
+      "follow_up": "Obtain rights-holder and sponsor approval; specify covered content and exclusions.",
+      "reviewed_on": "2026-12-03",
+      "source_id": "SRC-129"
+    },
+    {
+      "id": "DATA-06",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "DOJ Title II web accessibility guidance identifies WCAG 2.1 Level AA as the technical standard for covered public-entity web and mobile content, including applicable contractor-provided content, and recommends manual and automated review.",
+      "source": "U.S. Department of Justice, ADA.gov",
+      "publication_date": "Living guidance; accessed December 3, 2026",
+      "locator": "First steps, technical requirements, third-party content, testing",
+      "url": "https://www.ada.gov/resources/web-rule-first-steps/",
+      "website_locations": [
+        "resource-governance.html#resource-lifecycle"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "Applicability, exceptions and deadlines depend on circumstances. No conformance claim for UCTBS.",
+      "follow_up": "Confirm host obligations and conduct accessibility evaluation before release.",
+      "reviewed_on": "2026-12-03",
+      "source_id": "SRC-135"
+    },
+    {
+      "id": "DATA-07",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Proposed stewardship uses a rights inventory, case-specific permissions, free foundational access with reusable licenses where approved, versioned evidence/accessibility review and named maintenance responsibilities. Existing research software and district materials require separate rights review.",
+      "source": "UCTBS draft resource stewardship framework",
+      "publication_date": "December 2026",
+      "locator": "Resource rights and lifecycle",
+      "url": "resource-governance.html#resource-rights",
+      "website_locations": [
+        "resource-governance.html#resource-rights",
+        "resource-governance.html#resource-lifecycle",
+        "our-model.html#resource-stewardship"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "No IP transfer, blanket license, approved release or verified ownership.",
+      "follow_up": "Inventory actual assets and agreements, consult rights holders and host, and estimate review workload.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "DATA-08",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Proposed technology separates a public resource hub, approved adult learning, controlled service workspaces, research environments and non-sensitive development/testing. Use existing authorized systems where feasible, purpose-limited collection, approved access and retention, and avoid real student data in public prototypes.",
+      "source": "UCTBS draft technology and information governance",
+      "publication_date": "December 2026",
+      "locator": "Technology, data categories and agreements",
+      "url": "resource-governance.html#technology",
+      "website_locations": [
+        "resource-governance.html#technology",
+        "resource-governance.html#data-governance",
+        "coaching-academy.html#academy-practice",
+        "impact.html#accountability"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "No system selected, live data collection, data-sharing agreement or security verification.",
+      "follow_up": "Define actual data flows, authority, retention, approved systems and vendor/incident procedures.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "DATA-09",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Proposed AI safeguards retain professional judgment, prohibit protected information in unapproved tools and unrelated data use, and require evidence, accessibility, privacy and human review. Release gates require readiness and maintenance review before pilots or wider adoption.",
+      "source": "UCTBS draft responsible innovation and release framework",
+      "publication_date": "December 2026",
+      "locator": "AI, stewardship roles and readiness gates",
+      "url": "resource-governance.html#responsible-ai",
+      "website_locations": [
+        "resource-governance.html#responsible-ai",
+        "resource-governance.html#governance-roles",
+        "resource-governance.html#release-gates"
+      ],
+      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "No approved AI use, tool efficacy, vendor or cost estimate; no data processing or policy adoption performed.",
+      "follow_up": "Obtain host approval and validate costs, safeguards and maintenance; keep projects research-stage until appropriate approvals.",
+      "reviewed_on": null,
       "source_id": null
     }
   ],
@@ -3875,33 +4044,37 @@
       "id": "SRC-121",
       "url": "https://regulations.utah.edu/research/7-002.html",
       "website_labels": [
-        "University Policy 7-002"
+        "University Policy 7-002",
+        "University of Utah Policy 7-002"
       ],
       "pages": [
-        "our-model.html"
+        "our-model.html",
+        "resource-governance.html"
       ],
       "cited_urls": [
         "https://regulations.utah.edu/research/7-002.html"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Official patents and inventions policy checked; specific asset ownership remains unresolved."
+      "reviewed_on": "2026-12-03",
+      "review_note": "Policy revision 4, effective July 1, 2013; scope and invention/resource-use definitions reviewed."
     },
     {
       "id": "SRC-122",
       "url": "https://regulations.utah.edu/research/7-003.html",
       "website_labels": [
-        "University Policy 7-003"
+        "University Policy 7-003",
+        "University of Utah Policy 7-003"
       ],
       "pages": [
-        "our-model.html"
+        "our-model.html",
+        "resource-governance.html"
       ],
       "cited_urls": [
         "https://regulations.utah.edu/research/7-003.html"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Official copyright policy checked; applicable policy and sponsor terms require individual review."
+      "reviewed_on": "2026-12-03",
+      "review_note": "Policy revision 1, effective May 14, 2001; purpose, scope and staff/student-employee/faculty ownership provisions reviewed."
     },
     {
       "id": "SRC-123",
@@ -3982,6 +4155,134 @@
       "status": "inspected",
       "reviewed_on": "2026-12-02",
       "review_note": "Full-text PMC article reviewed, especially the evidence-based staff-training protocol."
+    },
+    {
+      "id": "SRC-128",
+      "url": "https://creativecommons.org/share-your-work/use-remix/cc-licenses/",
+      "website_labels": [
+        "Creative Commons license options"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://creativecommons.org/share-your-work/use-remix/cc-licenses/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Official CC license descriptions reviewed; CC BY permits adaptations and commercial reuse with attribution."
+    },
+    {
+      "id": "SRC-129",
+      "url": "https://creativecommons.org/share-your-work/licensing-considerations/version4/",
+      "website_labels": [
+        "Creative Commons licensing considerations"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://creativecommons.org/share-your-work/licensing-considerations/version4/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Official licensor guidance reviewed; rights clearance, employment, third-party elements, software and irrevocability."
+    },
+    {
+      "id": "SRC-130",
+      "url": "https://studentprivacy.ed.gov/faq/who-school-official-under-ferpa",
+      "website_labels": [
+        "U.S. Department of Education: school official exception"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://studentprivacy.ed.gov/faq/who-school-official-under-ferpa"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Official FAQ reviewed; 34 CFR 99.31(a)(1)(i)(B) conditions and use/redisclosure limits."
+    },
+    {
+      "id": "SRC-131",
+      "url": "https://le.utah.gov/xcode/Title53E/Chapter9/53E-9-S309.html",
+      "website_labels": [
+        "Utah Code § 53E-9-309"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://le.utah.gov/xcode/Title53E/Chapter9/53E-9-S309.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Current HTML statute effective July 1, 2026 reviewed; contract, use, deletion, audit, advertising and privacy violation provisions."
+    },
+    {
+      "id": "SRC-132",
+      "url": "https://schools.utah.gov/studentdataprivacy/datamanagers",
+      "website_labels": [
+        "USBE: LEA student data managers"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/studentdataprivacy/datamanagers"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Official responsibilities and vendor agreement guidance reviewed."
+    },
+    {
+      "id": "SRC-133",
+      "url": "https://regulations.utah.edu/it/4-004.php",
+      "website_labels": [
+        "University of Utah Policy 4-004"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://regulations.utah.edu/it/4-004.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Revision 5, effective September 12, 2023; scope, classification, encryption, access and termination provisions reviewed."
+    },
+    {
+      "id": "SRC-134",
+      "url": "https://irb.utah.edu/submitting-an-application/new-studies/",
+      "website_labels": [
+        "University of Utah IRB: New Studies"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://irb.utah.edu/submitting-an-application/new-studies/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Official guidance reviewed; IRB staff determination of human-subjects research status."
+    },
+    {
+      "id": "SRC-135",
+      "url": "https://www.ada.gov/resources/web-rule-first-steps/",
+      "website_labels": [
+        "U.S. Department of Justice: web and mobile accessibility rule"
+      ],
+      "pages": [
+        "resource-governance.html"
+      ],
+      "cited_urls": [
+        "https://www.ada.gov/resources/web-rule-first-steps/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-03",
+      "review_note": "Official current first-steps guidance reviewed; WCAG 2.1 AA technical standard, vendor-provided services and automated/manual testing. Applicability and deadlines require host review."
     }
   ]
 }
