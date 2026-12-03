@@ -1,0 +1,2643 @@
+{
+  "title": "UCTBS Master Evidence Register",
+  "version": "1.0",
+  "as_of": "2026-12-02",
+  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
+  "status_definitions": {
+    "confirmed": "Specified claim checked against primary document, official resource, or published abstract on the review date. Not a full methodological appraisal.",
+    "calculation checked": "Arithmetic reproduced from proposal assumptions; no validation of funding or market costs.",
+    "pending": "Existing cited or stated claim not fully checked during this review; verify before external reliance.",
+    "planning assumption": "Design, cost or evaluation proposal, not empirical fact or approved commitment.",
+    "unpublished / reported": "Reported or developing work; confirm with owners/authors before formal circulation."
+  },
+  "claims": [
+    {
+      "id": "UT-01",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "53% (30 respondents) named staffing among their three leading needs.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed p. 15; PDF p. 16",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=16",
+      "website_locations": [
+        "index.html#why-utah",
+        "executive-summary.html",
+        "evidence.html#utah"
+      ],
+      "population_or_scope": "Responding Utah LEA leaders; behavior and mental health.",
+      "limitations": "Survey respondents, not a statewide census or a behavior-only measure.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-02",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "47% of LEAs listed professional learning among their top three needs.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed p. 21; PDF p. 22",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=22",
+      "website_locations": [
+        "index.html#why-utah",
+        "executive-summary.html",
+        "evidence.html#utah"
+      ],
+      "population_or_scope": "Responding LEAs; behavior and mental health.",
+      "limitations": "Do not treat as a percentage of all Utah educators.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-03",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "48 LEAs answered the partnerships section; they reported 147 partnerships with 93 organizations.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed p. 21; PDF p. 22",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=22",
+      "website_locations": [
+        "evidence.html#utah",
+        "utah-story.html#existing"
+      ],
+      "population_or_scope": "LEA respondents to partnership questions.",
+      "limitations": "Counts do not establish effectiveness, accessibility or lack of coordination.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-04",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "The report recommends state/regional partnerships, university capacity building, expanded rural options and pilots.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed p. 40; PDF p. 41",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41",
+      "website_locations": [
+        "evidence.html#next-steps",
+        "utah-story.html#recommendations"
+      ],
+      "population_or_scope": "Recommendations of the commissioned report.",
+      "limitations": "Not an endorsement of UCTBS or proof that a new center is necessary.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-05",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "Reported FY2024 mean behavior expenditure: districts $5,884,046; charters $290,746; all included LEAs $2,706,035 ($391 per pupil).",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Figure 29, printed p. 33; PDF p. 34",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
+      "website_locations": [
+        "economic-impact.html#utah-expenditures"
+      ],
+      "population_or_scope": "LEAs providing expenditure data.",
+      "limitations": "Self-report; outliers below $50 or above $3,000 per pupil excluded. Figure excludes non-behavior staff time; not statewide totals.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-06",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "Figure 29 averages by size: small $192,788 ($378/pupil); medium $1,402,099 ($380/pupil); large $12,880,681 ($458/pupil). Rural $1,889,990 ($406/pupil); urban $3,048,247 ($384/pupil).",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Figure 29, printed p. 33; PDF p. 34",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
+      "website_locations": [
+        "economic-impact.html#utah-expenditures"
+      ],
+      "population_or_scope": "Included respondents grouped by size and urbanity.",
+      "limitations": "Overlapping subgroups; do not sum or extrapolate averages.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-07",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "Districts averaged at least $1.87M for behavior-related time of personnel whose primary role was not specialized behavior support.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed p. 33; PDF p. 34, text above Figure 29",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
+      "website_locations": [
+        "economic-impact.html#utah-expenditures"
+      ],
+      "population_or_scope": "Reporting districts; estimated employee compensation and time.",
+      "limitations": "Resource cost estimate, not cash savings. Clarify reporting methods before combining figures.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-08",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "Dedicated behavior staff averaged $591 per pupil in rural LEAs and $483 in urban LEAs ($108 difference).",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Figure 28, printed p. 32; PDF p. 33",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=33",
+      "website_locations": [
+        "economic-impact.html#utah-expenditures"
+      ],
+      "population_or_scope": "Staffing expenditure respondents; includes mental health and other designated roles.",
+      "limitations": "One specialized LEA excluded. Separate measure from Figure 29; does not prove that rural services are less efficient.",
+      "follow_up": "Approved next revision: add a distinct Figure 28 comparison to Economic Impact.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-09",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "LEAs reported barriers using restricted funds for general education professional learning; the report recommends more flexible allowable expenses.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed pp. 32 and 40; PDF pp. 33 and 41",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41",
+      "website_locations": [
+        "funding.html#funding-pathways",
+        "economic-impact.html#utah-expenditures"
+      ],
+      "population_or_scope": "Responding LEAs and report recommendations.",
+      "limitations": "Report describes barriers and recommendations, not new spending authority.",
+      "follow_up": "Approved next revision: connect the finding to general education funding and verify funding eligibility separately.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-10",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "Exit survey: 44% rated exhaustion/burnout and 38% job-specific stressors as a major influence on departure.",
+      "source": "USBE, 2024–25 Educator Exit Survey Summary Report",
+      "publication_date": "April 2026",
+      "locator": "Figure 8, p. 16; participants pp. 6–7",
+      "url": "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=16",
+      "website_locations": [
+        "evidence.html#retention",
+        "economic-impact.html#evidence"
+      ],
+      "population_or_scope": "1,383 valid responses across the report, from departures July 1, 2024–July 31, 2025; Figure 8 item respondents.",
+      "limitations": "Not percentages of all Utah educators; departures include transfers between LEAs. Does not establish causation by behavior.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-004"
+    },
+    {
+      "id": "UT-11",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "USBE describes historical educator attrition around 10%; 1,383 valid exit responses.",
+      "source": "USBE, 2024–25 Educator Exit Survey Summary Report",
+      "publication_date": "April 2026",
+      "locator": "Printed pp. 6–7",
+      "url": "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=6",
+      "website_locations": [
+        "evidence.html#retention"
+      ],
+      "population_or_scope": "Educators leaving LEA employment.",
+      "limitations": "Historical rate is context, not an estimate of behavior-attributable attrition.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-004"
+    },
+    {
+      "id": "UT-12",
+      "category": "Utah needs",
+      "status": "pending",
+      "claim": "Additional quoted and qualitative findings on staffing, access, relevance of learning and family-school communication.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Website cites printed pp. 7, 15, 21, 35–38",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=8",
+      "website_locations": [
+        "evidence.html#utah"
+      ],
+      "population_or_scope": "Survey and focus group participants.",
+      "limitations": "Quote and remaining qualitative summaries need page-specific comparison.",
+      "follow_up": "Check exact quote, source wording and sample context.",
+      "reviewed_on": null,
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "LOC-01",
+      "category": "Local investments",
+      "status": "confirmed",
+      "claim": "Granite allocated $1,168,767 for school-site behavior supports, overseen by College and Career Readiness.",
+      "source": "Signed GSD/GEA 2026–27 tentative agreement",
+      "publication_date": "May 2026",
+      "locator": "PDF p. 2, Miscellaneous",
+      "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf#page=2",
+      "website_locations": [
+        "index.html#why-utah",
+        "executive-summary.html",
+        "economic-impact.html#utah-investment"
+      ],
+      "population_or_scope": "Granite School District, 2026–27.",
+      "limitations": "Allocation, not actual expenditures or total district behavior spending.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-080"
+    },
+    {
+      "id": "LOC-02",
+      "category": "Local investments",
+      "status": "confirmed",
+      "claim": "The same agreement lists a 0.5% COLA costing $1,168,767.",
+      "source": "Signed GSD/GEA 2026–27 tentative agreement",
+      "publication_date": "May 2026",
+      "locator": "PDF p. 1, Financial Compensation",
+      "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf#page=1",
+      "website_locations": [
+        "economic-impact.html#utah-investment"
+      ],
+      "population_or_scope": "Granite teachers' salary adjustment.",
+      "limitations": "Equal amounts do not prove a salary concession or causal trade-off.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-080"
+    },
+    {
+      "id": "LOC-03",
+      "category": "Local investments",
+      "status": "confirmed",
+      "claim": "GEA describes the behavior allocation as one school year only, with beginning/end-of-year reports.",
+      "source": "GEA, Tentative Agreement 2026 member presentation",
+      "publication_date": "2026",
+      "locator": "Slide/PDF p. 24",
+      "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/ta_presentation_2026_for_members.pdf#page=24",
+      "website_locations": [
+        "economic-impact.html#utah-investment"
+      ],
+      "population_or_scope": "GEA member presentation.",
+      "limitations": "No renewal or actual implementation results established.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-081"
+    },
+    {
+      "id": "LOC-04",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "Iron County proposed a redesign with three BCBAs, mobile staff and specialized classrooms using existing funding.",
+      "source": "Iron County board minutes",
+      "publication_date": "April 21, 2026",
+      "locator": "PDF p. 5, as cited",
+      "url": "https://www.utah.gov/pmn/files/1432431.pdf#page=5",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "District planning.",
+      "limitations": "Proposed staffing and reallocation; no new funding or implementation results established.",
+      "follow_up": "Reopen minutes and confirm each staffing quantity and decision status.",
+      "reviewed_on": null,
+      "source_id": "SRC-082"
+    },
+    {
+      "id": "LOC-05",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "Box Elder negotiated PBIS and counselor training and policy review.",
+      "source": "BEEA signed agreement",
+      "publication_date": "2025–26",
+      "locator": "Item 9(a), PDF p. 1 as cited",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2202/besd/5943203/BEEA_Signed_Agreement_2526.pdf#page=1",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "District agreement.",
+      "limitations": "No separately quantified allocation asserted.",
+      "follow_up": "Recheck original agreement and item.",
+      "reviewed_on": null,
+      "source_id": "SRC-083"
+    },
+    {
+      "id": "LOC-06",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "Davis negotiated ongoing discussions about student behavior.",
+      "source": "Davis educators' agreement",
+      "publication_date": "2025–26",
+      "locator": "Letter of Intent item 7 as cited",
+      "url": "https://teacherquality.nctq.org/dmsView/Davis_School_District_%28Utah%29_-_Educators_Agreement_25-26",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "District agreement.",
+      "limitations": "Collaboration commitment, not funding.",
+      "follow_up": "Confirm with district-hosted copy.",
+      "reviewed_on": null,
+      "source_id": "SRC-084"
+    },
+    {
+      "id": "LOC-07",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "Canyons reassigned three Academic Behavior Support specialists to elementary schools.",
+      "source": "Canyons district announcement",
+      "publication_date": "March 26, 2024",
+      "locator": "Announcement body",
+      "url": "https://www.canyonsdistrict.org/general-news/top-four/canyons-board-of-education-redeploys-district-staff-to-support-schools/",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "2024–25 staffing plan.",
+      "limitations": "Historical redeployment; no comparable new allocation.",
+      "follow_up": "Confirm current status separately.",
+      "reviewed_on": null,
+      "source_id": "SRC-085"
+    },
+    {
+      "id": "LOC-08",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "Alpine presented a three-year behavior strategy.",
+      "source": "Alpine study session minutes",
+      "publication_date": "June 17, 2025",
+      "locator": "PDF p. 1 as cited",
+      "url": "https://www.utah.gov/pmn/files/1295829.pdf#page=1",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "District planning.",
+      "limitations": "No dollar amount or completion inferred.",
+      "follow_up": "Recheck minutes and subsequent decisions.",
+      "reviewed_on": null,
+      "source_id": "SRC-086"
+    },
+    {
+      "id": "LOC-09",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "West Point Elementary budgeted $58,000 for positive behavior coaches.",
+      "source": "West Point approved TSSA plan",
+      "publication_date": "2024–25",
+      "locator": "PDF p. 11 as cited",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4672/dsd/4744231/TSSA_West_Point_Elementary_2025_Approved_2024_June.pdf#page=11",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "School budget.",
+      "limitations": "Budget allocation, not verified actual expense.",
+      "follow_up": "Confirm plan year and amount.",
+      "reviewed_on": null,
+      "source_id": "SRC-087"
+    },
+    {
+      "id": "LOC-10",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "Sunset View Elementary lists $33,780 plus $21,092.86 ($54,872.86) for behavior specialist positions.",
+      "source": "Sunset View school improvement plan",
+      "publication_date": "Plan year to confirm",
+      "locator": "Goal 13 as cited",
+      "url": "https://sunset.provo.edu/parent-community/community-council/school-improvement-plan-2/",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "School budget.",
+      "limitations": "Living webpage; archive dated version before external use.",
+      "follow_up": "Verify positions, funding year and approved allocations.",
+      "reviewed_on": null,
+      "source_id": "SRC-088"
+    },
+    {
+      "id": "LOC-11",
+      "category": "Local investments",
+      "status": "pending",
+      "claim": "Franklin Elementary lists $30,000 for a behavior support paraeducator.",
+      "source": "Franklin school improvement plan",
+      "publication_date": "Plan year to confirm",
+      "locator": "Goal 6 as cited",
+      "url": "https://franklin.provo.edu/parent-community/community-council/current-school-improvement-plan/",
+      "website_locations": [
+        "economic-impact.html#local-initiatives"
+      ],
+      "population_or_scope": "School budget.",
+      "limitations": "Living webpage; planned cost, not actual expenditure.",
+      "follow_up": "Verify plan year and exact role.",
+      "reviewed_on": null,
+      "source_id": "SRC-089"
+    },
+    {
+      "id": "RES-01",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "45% selected managing student behavior as a leading work stressor in 2024.",
+      "source": "Doan, Steiner & Pandey, RAND RR-A1108-12",
+      "publication_date": "2024",
+      "locator": "Figure 4, printed p. 8; PDF p. 11",
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA1100/RRA1108-12/RAND_RRA1108-12.pdf#page=11",
+      "website_locations": [
+        "evidence.html#national"
+      ],
+      "population_or_scope": "Weighted U.S. public K–12 teacher survey; 1,454 answered stressor item.",
+      "limitations": "Descriptive, self-reported. Not behavior-attributable burnout.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-001"
+    },
+    {
+      "id": "RES-02",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Frequent work stress in 2026: 55% teachers, 34% comparable adults; teacher rate was 62% in 2025.",
+      "source": "Steiner, Levine & Doan, RAND RR-A4404-2",
+      "publication_date": "2026",
+      "locator": "Figure 1, printed p. 3; PDF p. 6",
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4400/RRA4404-2/RAND_RRA4404-2.pdf#page=6",
+      "website_locations": [
+        "evidence.html#national"
+      ],
+      "population_or_scope": "2026 survey: 829 public K–12 teachers and 498 comparison adults; item n varies.",
+      "limitations": "Weighted descriptive comparison, not causal; do not imply statistical significance without tests.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-002"
+    },
+    {
+      "id": "RES-03",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "SWPBIS trial in 37 elementary schools: 12,344 children, four school years; adjusted odds of office referral 0.67 in intervention versus comparison schools.",
+      "source": "Bradshaw, Waasdorp & Leaf, Pediatrics",
+      "publication_date": "2012",
+      "locator": "Abstract, Results; full-text results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23071207/",
+      "website_locations": [
+        "evidence.html#research"
+      ],
+      "population_or_scope": "Group-randomized elementary school trial.",
+      "limitations": "Odds are not an absolute probability reduction; result does not predict UCTBS impact.",
+      "follow_up": "Clarify existing '33% less likely' wording as 33% lower adjusted odds at next content revision.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-005"
+    },
+    {
+      "id": "RES-04",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "A review of 28 single-case articles found improved teacher adherence with implementation strategies beyond baseline and initial group training.",
+      "source": "Merle et al., Journal of School Psychology",
+      "publication_date": "2022",
+      "locator": "Published abstract; 28 articles, 122 effect sizes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35190070/",
+      "website_locations": [
+        "evidence.html#research"
+      ],
+      "population_or_scope": "General education teacher use of evidence-based social-emotional-behavioral practices.",
+      "limitations": "Single-case meta-analysis; not evidence of effects of UCTBS. Abstract-level check.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-006"
+    },
+    {
+      "id": "RES-05",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Teacher coaching meta-analysis of 60 causal studies found positive effects on instruction and achievement, with smaller effects in larger programs.",
+      "source": "Kraft, Blazar & Hogan, Review of Educational Research",
+      "publication_date": "2018",
+      "locator": "Published abstract; 88(4), 547–588",
+      "url": "https://doi.org/10.3102/0034654318759268",
+      "website_locations": [
+        "evidence.html#research"
+      ],
+      "population_or_scope": "Much evidence from early and elementary literacy coaching.",
+      "limitations": "Not all behavior-specific; extrapolation and scale-up require care. Abstract-level check.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-007"
+    },
+    {
+      "id": "RES-06",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Family-school interventions meta-analysis included 117 group-design studies and found positive social-behavioral and mental health effects.",
+      "source": "Sheridan et al., Review of Educational Research",
+      "publication_date": "2019",
+      "locator": "Published abstract; 89(2)",
+      "url": "https://doi.org/10.3102/0034654318825437",
+      "website_locations": [
+        "evidence.html#research"
+      ],
+      "population_or_scope": "Children and family-school interventions across varied settings.",
+      "limitations": "Context and components vary; does not validate UCTBS family services. Abstract-level check.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-008"
+    },
+    {
+      "id": "RES-07",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "National replacement cost benchmarks in 2024 dollars: $11,860 small, $16,450 medium, $24,930 large districts.",
+      "source": "Learning Policy Institute, About 2024 Teacher Turnover Calculations",
+      "publication_date": "2024",
+      "locator": "Estimating the costs of turnover; Table 1",
+      "url": "https://learningpolicyinstitute.org/about-teacher-turnover-calculations-2024",
+      "website_locations": [
+        "economic-impact.html#evidence",
+        "economic-impact.html#scenario"
+      ],
+      "population_or_scope": "Five studies, nine districts; size bands <10k, 10k–50k, >50k students.",
+      "limitations": "Not Utah-specific; actual costs vary. Not savings or an effect estimate.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-090"
+    },
+    {
+      "id": "RES-08",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Cost study in 77 PBIS-trained schools found costs varied by fidelity; higher-fidelity implementation tended to cost more.",
+      "source": "Bradshaw et al., Behavioral Disorders",
+      "publication_date": "2023 (online 2020-08-11)",
+      "locator": "Published abstract; volume 48, issue 3",
+      "url": "https://doi.org/10.1177/0198742920944850",
+      "website_locations": [
+        "economic-impact.html#evidence"
+      ],
+      "population_or_scope": "Mixed-methods cost analysis, 77 schools.",
+      "limitations": "Context-dependent costs; does not establish UCTBS savings. Abstract-level check.",
+      "follow_up": "Corrected article year on Economic Impact to 2023 with online-first date.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-092"
+    },
+    {
+      "id": "RES-09",
+      "category": "Research evidence",
+      "status": "pending",
+      "claim": "Five-year schoolwide PBIS trial found school-level effects on suspensions and referrals.",
+      "source": "Bradshaw, Mitchell & Leaf, Journal of Positive Behavior Interventions",
+      "publication_date": "2010",
+      "locator": "Abstract and outcomes; confirm final issue",
+      "url": "https://doi.org/10.1177/1098300709334798",
+      "website_locations": [
+        "economic-impact.html#evidence"
+      ],
+      "population_or_scope": "Elementary school trial.",
+      "limitations": "Not independent evidence of a statewide center; check overlap with 2012 publication.",
+      "follow_up": "Review study design and exact outcomes.",
+      "reviewed_on": null,
+      "source_id": "SRC-091"
+    },
+    {
+      "id": "NAT-01",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "ITBS is a state-funded no-fee subproject of Idaho SESTA for selected participants; provides tiered training, help desk, SWIS and monthly coaching.",
+      "source": "ITBS information packet",
+      "publication_date": "Updated December 2024",
+      "locator": "PDF pp. 3–4",
+      "url": "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf#page=3",
+      "website_locations": [
+        "national-models.html#idaho"
+      ],
+      "population_or_scope": "Selected participating school and district teams.",
+      "limitations": "Dated program description; verify current cohort terms before comparison.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-022"
+    },
+    {
+      "id": "NAT-02",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "ITBS participation commitment is three to five years; schools identify facilitators and complete TFI.",
+      "source": "ITBS information packet",
+      "publication_date": "Updated December 2024",
+      "locator": "PDF p. 4",
+      "url": "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf#page=4",
+      "website_locations": [
+        "national-models.html#idaho"
+      ],
+      "population_or_scope": "Applicants and participating schools.",
+      "limitations": "Program requirements, not outcome evidence.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-022"
+    },
+    {
+      "id": "NAT-03",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "FY26 SESTA budgets: BSU $2,054,322 and UI $1,653,068; combined $3,707,390.",
+      "source": "Idaho SESTA FY26 Q1 report",
+      "publication_date": "October 31, 2025",
+      "locator": "PDF p. 1, Budget",
+      "url": "https://idahotc.com/Portals/0/ResourceFiles/670/Idaho%20SESTA%20FY26%20Q1%20Report.pdf",
+      "website_locations": [
+        "national-models.html#investment"
+      ],
+      "population_or_scope": "Entire SESTA program across two institutions.",
+      "limitations": "Not ITBS-only budget, not actual annual expenditures.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-025"
+    },
+    {
+      "id": "NAT-04",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "FY26 Q1 ITBS: 276 attendees, 13 locations, 22 LEAs, 95% satisfaction (234 respondents); SESTA overall: 1,200 educators, 136 LEAs.",
+      "source": "Idaho SESTA FY26 Q1 report",
+      "publication_date": "October 31, 2025",
+      "locator": "PDF p. 1, Overall Summary and Training",
+      "url": "https://idahotc.com/Portals/0/ResourceFiles/670/Idaho%20SESTA%20FY26%20Q1%20Report.pdf",
+      "website_locations": [
+        "national-models.html#investment"
+      ],
+      "population_or_scope": "Reported quarterly program activity.",
+      "limitations": "Reach and satisfaction, not verified student outcomes.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-025"
+    },
+    {
+      "id": "NAT-05",
+      "category": "National precedents",
+      "status": "pending",
+      "claim": "Other-state organizational and service examples: BEACON, BASC, Florida PBIS, MiMTSS, Maryland, Vermont BEST, Missouri draft agreement.",
+      "source": "Official program webpages and published materials",
+      "publication_date": "Dates vary",
+      "locator": "See source inventory and National Models sections",
+      "url": "national-models.html#other-states",
+      "website_locations": [
+        "national-models.html#other-states",
+        "national-models.html#idaho"
+      ],
+      "population_or_scope": "Selected organizational precedents.",
+      "limitations": "Current budgets, staffing, terms and comparative effectiveness not established.",
+      "follow_up": "Build standardized national center comparison; recheck each primary record.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "HIST-01",
+      "category": "Utah history",
+      "status": "pending",
+      "claim": "Utah received AIR implementation support in 2017–2022.",
+      "source": "AIR Utah MTSS project history",
+      "publication_date": "Project period 2017–2022",
+      "locator": "Project page",
+      "url": "https://mtss4success.org/our-expertise/our-impact/utah-mtss",
+      "website_locations": [
+        "utah-story.html#investments"
+      ],
+      "population_or_scope": "Historical initiative.",
+      "limitations": "Not evidence of termination or lack of current service.",
+      "follow_up": "Recheck project dates and funding.",
+      "reviewed_on": null,
+      "source_id": "SRC-009"
+    },
+    {
+      "id": "HIST-02",
+      "category": "Utah history",
+      "status": "pending",
+      "claim": "FY2018 UMTSS federal receipts of $486,614; 37 districts or schools served; hypothetical 25% reduction scenario.",
+      "source": "Utah FY2018 Federal Receipts Reporting",
+      "publication_date": "2018",
+      "locator": "Printed pp. 159–160 as cited; PDF page anchor 94",
+      "url": "https://le.utah.gov/interim/2018/pdf/00004844.pdf#page=94",
+      "website_locations": [
+        "utah-story.html#investments"
+      ],
+      "population_or_scope": "Historical grant reporting.",
+      "limitations": "Hypothetical funding reduction, not actual cut.",
+      "follow_up": "Verify PDF and printed page mapping.",
+      "reviewed_on": null,
+      "source_id": "SRC-011"
+    },
+    {
+      "id": "HIST-03",
+      "category": "Utah history",
+      "status": "pending",
+      "claim": "USBE/USU one-year agreement with $99,872 maximum, July 2024–June 2025.",
+      "source": "USBE240082IAA",
+      "publication_date": "2024–25",
+      "locator": "Agreement p. 1 as cited",
+      "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf",
+      "website_locations": [
+        "utah-story.html#investments",
+        "funding.html#funding-pathways"
+      ],
+      "population_or_scope": "Specific state-university agreement.",
+      "limitations": "Ceiling only; renewal and actual spending unknown. Do not equate with USU-BEST.",
+      "follow_up": "Confirm contract dates, exact scope and ceiling.",
+      "reviewed_on": null,
+      "source_id": "SRC-013"
+    },
+    {
+      "id": "HIST-04",
+      "category": "Utah history",
+      "status": "pending",
+      "claim": "Existing state, university, regional, family and professional resources are available as described in Utah's Story.",
+      "source": "Official provider pages",
+      "publication_date": "Dates vary",
+      "locator": "See source inventory",
+      "url": "utah-story.html#existing",
+      "website_locations": [
+        "utah-story.html#existing",
+        "our-model.html#collaboration"
+      ],
+      "population_or_scope": "Selected provider descriptions.",
+      "limitations": "Availability, eligibility, reach, pricing and partnerships may change.",
+      "follow_up": "Complete Utah provider inventory and consult providers directly.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "TEAM-01",
+      "category": "Leadership & portfolio",
+      "status": "confirmed",
+      "claim": "Kathleen Strickland-Cohen is credited as developer/evaluator of Basic BSP and co-author of the Basic FBA to BSP training series.",
+      "source": "Basic FBA to BIP, About Us",
+      "publication_date": "Undated webpage",
+      "locator": "Kathleen Strickland-Cohen contributor entry",
+      "url": "https://basicfba.com/about-us/",
+      "website_locations": [
+        "proposed-team.html#work"
+      ],
+      "population_or_scope": "Resource developer credits.",
+      "limitations": "Page's faculty rank may be outdated; verify rank independently. Do not claim sole ownership of website.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-049"
+    },
+    {
+      "id": "TEAM-02",
+      "category": "Leadership & portfolio",
+      "status": "confirmed",
+      "claim": "The October 22, 2026 Tier 2 fading practice brief lists both Olson and Strickland-Cohen as coauthors.",
+      "source": "Center on PBIS, A Systematic Approach for Fading Tier 2 Supports for Students",
+      "publication_date": "October 22, 2026",
+      "locator": "Resource page and suggested citation",
+      "url": "https://www.pbis.org/resource/a-systematic-approach-for-fading-tier-2-supports-for-students",
+      "website_locations": [
+        "proposed-team.html#work"
+      ],
+      "population_or_scope": "Published national practice guidance.",
+      "limitations": "Not a UCTBS publication or experimental test of the Center.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-044"
+    },
+    {
+      "id": "TEAM-03",
+      "category": "Leadership & portfolio",
+      "status": "pending",
+      "claim": "Proposed leaders' academic appointments, credentials, teaching, professional histories and other publications.",
+      "source": "University profiles, author biographies, official publications and professional records",
+      "publication_date": "Dates vary",
+      "locator": "See team portfolio and source inventory",
+      "url": "proposed-team.html#leadership",
+      "website_locations": [
+        "proposed-team.html#leadership",
+        "proposed-team.html#work",
+        "executive-summary.html"
+      ],
+      "population_or_scope": "Selected public professional qualifications.",
+      "limitations": "Current appointments and precise attribution require review by the individuals.",
+      "follow_up": "Confirm CVs, dates, titles, coauthors and approved biographies.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "TEAM-04",
+      "category": "Leadership & portfolio",
+      "status": "pending",
+      "claim": "CICO high school federally funded research and economic evaluation.",
+      "source": "IES award record",
+      "publication_date": "Award period to confirm",
+      "locator": "Award project description",
+      "url": "https://ies.ed.gov/use-work/awards/cico-high-school-evaluation-effective-tier-2-behavior-intervention-students-high-schools",
+      "website_locations": [
+        "proposed-team.html#work"
+      ],
+      "population_or_scope": "Funded research project separate from UCTBS.",
+      "limitations": "Not a Center grant or funding commitment.",
+      "follow_up": "Confirm investigator roles and study status.",
+      "reviewed_on": null,
+      "source_id": "SRC-046"
+    },
+    {
+      "id": "TEAM-05",
+      "category": "Leadership & portfolio",
+      "status": "unpublished / reported",
+      "claim": "Forthcoming BCBA support brief and Granite district training/resource development.",
+      "source": "Project and professional records; forthcoming brief",
+      "publication_date": "In development / 2026",
+      "locator": "Portfolio entries",
+      "url": "proposed-team.html#work",
+      "website_locations": [
+        "proposed-team.html#work"
+      ],
+      "population_or_scope": "Reported applied work and unpublished scholarship.",
+      "limitations": "Working title, authorship and training records subject to approval; no independently verified outcome claim.",
+      "follow_up": "Obtain permission and author-approved descriptions; add publication links when available.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "TEAM-06",
+      "category": "Leadership & portfolio",
+      "status": "unpublished / reported",
+      "claim": "Mission: Reinforceable and Practice in Motion are research-stage/development-stage tools.",
+      "source": "Existing project descriptions and prototype",
+      "publication_date": "Current development stage",
+      "locator": "Project links in portfolio and model",
+      "url": "our-model.html#rollout",
+      "website_locations": [
+        "our-model.html#rollout",
+        "proposed-team.html#work"
+      ],
+      "population_or_scope": "Independent projects under development.",
+      "limitations": "No demonstrated UCTBS effectiveness, approved deployment or IP transfer.",
+      "follow_up": "Confirm ownership, evaluation status and permissions before Center adoption.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-01",
+      "category": "Financial planning",
+      "status": "calculation checked",
+      "claim": "Baseline annual operating estimates: $640,475; $897,215; $1,280,455; $1,519,320; $1,698,565. Five-year total $6,036,030.",
+      "source": "UCTBS illustrative budget tables and calculator",
+      "publication_date": "Constant 2026 dollars",
+      "locator": "Funding page, baseline operating scenario",
+      "url": "funding.html#budget",
+      "website_locations": [
+        "index.html#founding-partnership",
+        "executive-summary.html",
+        "funding.html#budget",
+        "economic-impact.html#economic-impact"
+      ],
+      "population_or_scope": "Proposed five-year operating scenario.",
+      "limitations": "Arithmetic only; not approved appropriation, actual expenditures or verified cost feasibility.",
+      "follow_up": "Validate against employer rates and service capacity.",
+      "reviewed_on": "2026-12-02",
+      "source_id": null
+    },
+    {
+      "id": "FIN-02",
+      "category": "Financial planning",
+      "status": "planning assumption",
+      "claim": "Full-time salary bases: $120k implementation co-director, $150k scientific co-director, $95k behavior specialist, $85k education specialist, $80k manager.",
+      "source": "UCTBS role-based planning estimates",
+      "publication_date": "2026 dollars",
+      "locator": "Role-by-role compensation table",
+      "url": "funding.html#budget",
+      "website_locations": [
+        "funding.html#budget",
+        "proposed-team.html#growth"
+      ],
+      "population_or_scope": "Proposed roles.",
+      "limitations": "Not approved compensation, employee offers or a formal salary survey.",
+      "follow_up": "Obtain employer job classification and salary comparisons.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-03",
+      "category": "Financial planning",
+      "status": "planning assumption",
+      "claim": "Benefits 50% of professional salary and 9% of research wages; 10% overhead on direct costs in baseline.",
+      "source": "UCTBS preliminary assumptions",
+      "publication_date": "2026 dollars",
+      "locator": "Cost assumptions and calculator",
+      "url": "funding.html#budget",
+      "website_locations": [
+        "funding.html#budget"
+      ],
+      "population_or_scope": "Illustrative budget assumptions.",
+      "limitations": "Actual benefit eligibility, tuition, insurance, overhead base and rate vary; inflation excluded from baseline.",
+      "follow_up": "Confirm appointment-specific costs and permissible cost base.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-04",
+      "category": "Financial planning",
+      "status": "pending",
+      "claim": "Utah employment comparisons and institutional benefit/indirect-cost guidance.",
+      "source": "University job postings, NUES posting and institutional HR/OSP webpages",
+      "publication_date": "2026 / current guidance",
+      "locator": "See compensation benchmarks and source inventory",
+      "url": "funding.html#budget",
+      "website_locations": [
+        "funding.html#budget"
+      ],
+      "population_or_scope": "Comparable but nonidentical roles and potential funding arrangements.",
+      "limitations": "Job ads may expire; rate applicability depends on employer and award.",
+      "follow_up": "Archive dated postings; obtain written institutional estimates.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-05",
+      "category": "Financial planning",
+      "status": "pending",
+      "claim": "Certain IDEA reserved state funds may support allowable activities that benefit students with disabilities.",
+      "source": "34 CFR 300.704(b)(4), as cited on site",
+      "publication_date": "Current applicability to confirm",
+      "locator": "Federal regulation; link could not be opened in this review",
+      "url": "https://sites.ed.gov/idea/regs/b/g/300.704/b/4",
+      "website_locations": [
+        "funding.html#funding-pathways"
+      ],
+      "population_or_scope": "Eligible state-level IDEA activities.",
+      "limitations": "No legal or funding determination for UCTBS; do not assume permission for unrestricted general education activities.",
+      "follow_up": "Confirm current regulation, award restrictions, state authority and cost allocation with responsible officials.",
+      "reviewed_on": null,
+      "source_id": "SRC-078"
+    },
+    {
+      "id": "FIN-06",
+      "category": "Financial planning",
+      "status": "planning assumption",
+      "claim": "Five-year staffing grows from 3 to 8.75 professional FTE; 2–4 Year 2 and 4–8 Year 3 partnerships are illustrative.",
+      "source": "UCTBS proposed staffing and service plan",
+      "publication_date": "December 2026",
+      "locator": "Role table and annual milestones",
+      "url": "funding.html#phases",
+      "website_locations": [
+        "funding.html#phases",
+        "proposed-team.html#growth",
+        "impact.html#five-years"
+      ],
+      "population_or_scope": "Founding scenario.",
+      "limitations": "No confirmed capacity, demand, employment or funding.",
+      "follow_up": "Build workload model and define partnership size and intensity.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "EVAL-01",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Proctor et al. distinguish implementation, service system and clinical outcomes and propose eight implementation constructs.",
+      "source": "Proctor et al., Administration and Policy in Mental Health",
+      "publication_date": "2011 (online 2010)",
+      "locator": "Abstract and conceptual distinctions, pp. 65–76",
+      "url": "https://doi.org/10.1007/s10488-010-0319-7",
+      "website_locations": [
+        "impact.html#logic"
+      ],
+      "population_or_scope": "Implementation science framework originally developed in mental health services.",
+      "limitations": "UCTBS educational logic model is an adaptation, not a validated model.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-094"
+    },
+    {
+      "id": "EVAL-02",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "TFI 3.0 measures schoolwide PBIS implementation across three tier sections.",
+      "source": "Center on PBIS, Tiered Fidelity Inventory 3.0",
+      "publication_date": "First published February 4, 2025; page updated June 5, 2026",
+      "locator": "Official resource description and suggested citation",
+      "url": "https://www.pbis.org/resource/tfi-3",
+      "website_locations": [
+        "impact.html#indicators"
+      ],
+      "population_or_scope": "Schoolwide PBIS systems.",
+      "limitations": "Not an individualized plan fidelity instrument; appropriateness and version need confirmation before use.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-095"
+    },
+    {
+      "id": "EVAL-03",
+      "category": "Evaluation & proposals",
+      "status": "pending",
+      "claim": "Proposed research/economic methods are informed by IES SEER.",
+      "source": "Institute of Education Sciences, Standards for Excellence in Education Research",
+      "publication_date": "Living guidance; site now references SEER 27",
+      "locator": "Official guidance page",
+      "url": "https://ies.ed.gov/use-work/standards-excellence-education-research-seer",
+      "website_locations": [
+        "impact.html#accountability",
+        "economic-impact.html#economic-study"
+      ],
+      "population_or_scope": "General education research guidance.",
+      "limitations": "Not certification of UCTBS study design; specific grant requirements vary.",
+      "follow_up": "Review applicable version and cost analysis guidance before protocol approval.",
+      "reviewed_on": null,
+      "source_id": "SRC-093"
+    },
+    {
+      "id": "EVAL-04",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Needs assessment, seven measurement domains, five-year service evaluation and economic evaluation are proposed.",
+      "source": "UCTBS proposed research and evaluation framework",
+      "publication_date": "December 2026",
+      "locator": "Needs assessment and evaluation sections",
+      "url": "impact.html#five-years",
+      "website_locations": [
+        "evidence.html#upcoming-needs-assessment",
+        "impact.html#indicators",
+        "impact.html#five-years",
+        "economic-impact.html#economic-study"
+      ],
+      "population_or_scope": "Future Center and participating partners.",
+      "limitations": "No data, approved study, causal estimates or secured data access.",
+      "follow_up": "Finalize protocols, data permissions, indicators and review procedures.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "EVAL-05",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Three assistance levels, five pillars and a state-supported founding partnership with university partners are proposed.",
+      "source": "UCTBS concept proposal",
+      "publication_date": "December 2026",
+      "locator": "Model and founding request",
+      "url": "our-model.html#support-levels",
+      "website_locations": [
+        "index.html",
+        "executive-summary.html",
+        "our-model.html",
+        "proposed-team.html"
+      ],
+      "population_or_scope": "Proposed K–12 Center.",
+      "limitations": "No established governance, formal appointments, services or funding.",
+      "follow_up": "Consult prospective partners; assess complementarity and operational feasibility.",
+      "reviewed_on": null,
+      "source_id": null
+    }
+  ],
+  "source_inventory": [
+    {
+      "id": "SRC-001",
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA1100/RRA1108-12/RAND_RRA1108-12.pdf",
+      "website_labels": [
+        "RAND, 2024 State of the American Teacher Survey, Figure 4 (pp. 8–10)"
+      ],
+      "pages": [
+        "evidence.html"
+      ],
+      "cited_urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA1100/RRA1108-12/RAND_RRA1108-12.pdf#page=11"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Survey figure examined"
+    },
+    {
+      "id": "SRC-002",
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4400/RRA4404-2/RAND_RRA4404-2.pdf",
+      "website_labels": [
+        "RAND, 2026 State of the American Teacher Survey, Figure 1 and p. 4"
+      ],
+      "pages": [
+        "evidence.html"
+      ],
+      "cited_urls": [
+        "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4400/RRA4404-2/RAND_RRA4404-2.pdf#page=6"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Survey figure examined"
+    },
+    {
+      "id": "SRC-003",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf",
+      "website_labels": [
+        "Behavior Landscape Analysis, pp. 15 and 21 (staffing and professional learning)",
+        "Read the reported experiences",
+        "Community partnerships, p. 21",
+        "USBE Behavior Landscape Analysis, recommendations, pp. 39–40",
+        "Behavior Landscape Analysis, p. 40",
+        "Behavior Landscape Analysis, printed p. 21",
+        "Read the recommendations, printed p. 40"
+      ],
+      "pages": [
+        "evidence.html",
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=16",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=8",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=22",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=40",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Primary PDF pages examined"
+    },
+    {
+      "id": "SRC-004",
+      "url": "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf",
+      "website_labels": [
+        "USBE, 2024–25 Educator Exit Survey, Figure 8 (p. 16); experiences, pp. 17–18",
+        "Exit Survey: participants, definitions and limitations",
+        "USBE educator exit survey · pp. 15–17"
+      ],
+      "pages": [
+        "evidence.html",
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=16",
+        "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=6",
+        "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=15"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Primary PDF pages examined"
+    },
+    {
+      "id": "SRC-005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23071207/",
+      "website_labels": [
+        "Bradshaw, Waasdorp & Leaf (2012), Pediatrics"
+      ],
+      "pages": [
+        "evidence.html"
+      ],
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/23071207/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Published abstract checked via indexed record"
+    },
+    {
+      "id": "SRC-006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35190070/",
+      "website_labels": [
+        "Merle et al. (2022), Journal of School Psychology"
+      ],
+      "pages": [
+        "evidence.html"
+      ],
+      "cited_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/35190070/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Published abstract checked via indexed record"
+    },
+    {
+      "id": "SRC-007",
+      "url": "https://doi.org/10.3102/0034654318759268",
+      "website_labels": [
+        "Kraft, Blazar & Hogan (2018), Review of Educational Research"
+      ],
+      "pages": [
+        "evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.3102/0034654318759268"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Publisher abstract checked via indexed record"
+    },
+    {
+      "id": "SRC-008",
+      "url": "https://doi.org/10.3102/0034654318825437",
+      "website_labels": [
+        "Sheridan et al. (2019), Review of Educational Research"
+      ],
+      "pages": [
+        "evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.3102/0034654318825437"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Publisher abstract examined"
+    },
+    {
+      "id": "SRC-009",
+      "url": "https://mtss4success.org/our-expertise/our-impact/utah-mtss",
+      "website_labels": [
+        "AIR Utah project history"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://mtss4success.org/our-expertise/our-impact/utah-mtss"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-010",
+      "url": "https://schools.utah.gov/curr/umtss",
+      "website_labels": [
+        "Utah Multi-Tiered System of Supports (UMTSS)",
+        "UMTSS"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/curr/umtss"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-011",
+      "url": "https://le.utah.gov/interim/2018/pdf/00004844.pdf",
+      "website_labels": [
+        "FY2018 Federal Receipts Reporting, printed pp. 159–160"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://le.utah.gov/interim/2018/pdf/00004844.pdf#page=94"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-012",
+      "url": "https://www.schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/published_agreements/USBE240082IAA",
+      "website_labels": [
+        "Agreement record"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/published_agreements/USBE240082IAA"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-013",
+      "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf",
+      "website_labels": [
+        "Agreement USBE240082IAA, p. 1"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-014",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/behaviorsupport",
+      "website_labels": [
+        "USBE Behavior Support",
+        "Behavior Support"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/behaviorsupport"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-015",
+      "url": "https://cehhs.usu.edu/csf/bsct/usu-best",
+      "website_labels": [
+        "USU-BEST"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://cehhs.usu.edu/csf/bsct/usu-best"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-016",
+      "url": "https://education.utah.edu/community-engagement/",
+      "website_labels": [
+        "University of Utah community engagement"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://education.utah.edu/community-engagement/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-017",
+      "url": "https://mynues.org/about-nues/regional-education-service-agencies/",
+      "website_labels": [
+        "Regional education service agencies"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://mynues.org/about-nues/regional-education-service-agencies/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-018",
+      "url": "https://utahsmhc.org/usmhc-introduction",
+      "website_labels": [
+        "Collaborative overview"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://utahsmhc.org/usmhc-introduction"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-019",
+      "url": "https://www.ut-aba.org/",
+      "website_labels": [
+        "UtABA"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.ut-aba.org/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-020",
+      "url": "https://utahparentcenter.org/program/pti/",
+      "website_labels": [
+        "Utah Parent Center"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://utahparentcenter.org/program/pti/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-021",
+      "url": "https://www.pbis.org/about/pbis-state-coordinators",
+      "website_labels": [
+        "National state coordinator network",
+        "State coordinator network"
+      ],
+      "pages": [
+        "utah-story.html",
+        "national-models.html",
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/about/pbis-state-coordinators"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-022",
+      "url": "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf",
+      "website_labels": [
+        "2025 ITBS information packet, pp. 3–5",
+        "Application requirements and commitments, pp. 4–5"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf#page=3",
+        "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf#page=4"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Program PDF pages examined"
+    },
+    {
+      "id": "SRC-023",
+      "url": "https://idahotc.com/itbs",
+      "website_labels": [
+        "Official ITBS program"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://idahotc.com/itbs"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-024",
+      "url": "https://idahotc.com/beaconleadership",
+      "website_labels": [
+        "BEACON Leadership"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://idahotc.com/beaconleadership"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-025",
+      "url": "https://idahotc.com/Portals/0/ResourceFiles/670/Idaho%20SESTA%20FY26%20Q1%20Report.pdf",
+      "website_labels": [
+        "Idaho SESTA FY26 Q1 report, October 31, 2025"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://idahotc.com/Portals/0/ResourceFiles/670/Idaho%20SESTA%20FY26%20Q1%20Report.pdf"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Report PDF examined"
+    },
+    {
+      "id": "SRC-026",
+      "url": "https://behavioralliance.org/about-us/",
+      "website_labels": [
+        "About BASC"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://behavioralliance.org/about-us/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-027",
+      "url": "https://behavioralliance.org/become-a-partner/",
+      "website_labels": [
+        "District partnerships"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://behavioralliance.org/become-a-partner/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-028",
+      "url": "https://flpbis.cbcs.usf.edu/",
+      "website_labels": [
+        "Project and funding"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://flpbis.cbcs.usf.edu/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-029",
+      "url": "https://flpbis.cbcs.usf.edu/coaching/district.html",
+      "website_labels": [
+        "District coaching"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://flpbis.cbcs.usf.edu/coaching/district.html"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-030",
+      "url": "https://www.michigan.gov/mde/services/school-performance-supports/mtss/content/mimtss-technical-assistance-center",
+      "website_labels": [
+        "State technical assistance center"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://www.michigan.gov/mde/services/school-performance-supports/mtss/content/mimtss-technical-assistance-center"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-031",
+      "url": "https://www.pbismaryland.org/aboutpbismd",
+      "website_labels": [
+        "Partnership history"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://www.pbismaryland.org/aboutpbismd"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-032",
+      "url": "https://cdci.w3.uvm.edu/blog/services/current-cdci-projects/the-building-effective-supports-for-teaching-best-project/",
+      "website_labels": [
+        "BEST program overview"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://cdci.w3.uvm.edu/blog/services/current-cdci-projects/the-building-effective-supports-for-teaching-best-project/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-033",
+      "url": "https://cdci.w3.uvm.edu/blog/best/trainings-workshops/2026-summer-institute/",
+      "website_labels": [
+        "2026 institute"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://cdci.w3.uvm.edu/blog/best/trainings-workshops/2026-summer-institute/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-034",
+      "url": "https://pbismissouri.org/wp-content/uploads/2026/01/Successful-Implementation-of-Schoolwide-Positive-Behavior-Support-Draft.pdf",
+      "website_labels": [
+        "Draft building agreement, p. 2"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://pbismissouri.org/wp-content/uploads/2026/01/Successful-Implementation-of-Schoolwide-Positive-Behavior-Support-Draft.pdf#page=2"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-035",
+      "url": "https://www.pbis.org/",
+      "website_labels": [
+        "National Center on PBIS"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-036",
+      "url": "https://jeforsdick.github.io/practice-in-motion/",
+      "website_labels": [
+        "Explore the existing prototype",
+        "Explore the prototype"
+      ],
+      "pages": [
+        "our-model.html",
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://jeforsdick.github.io/practice-in-motion/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-037",
+      "url": "https://profiles.faculty.utah.edu/u6045436/teaching",
+      "website_labels": [
+        "University teaching profile"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://profiles.faculty.utah.edu/u6045436/teaching"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-038",
+      "url": "https://doi.org/10.1080/1045988X.2021.1913084",
+      "website_labels": [
+        "University of Oregon appointment, author biography",
+        "School–family partnerships to support positive behavior: assessing social validity and intervention fidelity"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1080/1045988X.2021.1913084"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-039",
+      "url": "https://doi.org/10.1177/1098300718813622",
+      "website_labels": [
+        "Texas Christian University appointment, author biography",
+        "Events That Help and Hinder Family–Teacher Communication Within SWPBIS: A Qualitative Analysis"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/1098300718813622"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-040",
+      "url": "https://profiles.faculty.utah.edu/u6045436",
+      "website_labels": [
+        "University faculty profile",
+        "University faculty profile and scholarly background"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://profiles.faculty.utah.edu/u6045436"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-041",
+      "url": "https://special-ed.utah.edu/about/research.php",
+      "website_labels": [
+        "Research areas"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://special-ed.utah.edu/about/research.php"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-042",
+      "url": "https://education.utah.edu/research/graduate-research/index.php",
+      "website_labels": [
+        "University research profile"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://education.utah.edu/research/graduate-research/index.php"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-043",
+      "url": "https://doi.org/10.1177/27324745261465327",
+      "website_labels": [
+        "Published professional biography",
+        "Read the article"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/27324745261465327"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-044",
+      "url": "https://www.pbis.org/resource/a-systematic-approach-for-fading-tier-2-supports-for-students",
+      "website_labels": [
+        "Explore the national practice brief",
+        "A Systematic Approach for Fading Tier 2 Supports for Students"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/a-systematic-approach-for-fading-tier-2-supports-for-students"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official citation examined"
+    },
+    {
+      "id": "SRC-045",
+      "url": "https://doi.org/10.1080/1045988X.2026.2656988",
+      "website_labels": [
+        "Read the publication"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1080/1045988X.2026.2656988"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-046",
+      "url": "https://ies.ed.gov/use-work/awards/cico-high-school-evaluation-effective-tier-2-behavior-intervention-students-high-schools",
+      "website_labels": [
+        "Federal award and study description"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://ies.ed.gov/use-work/awards/cico-high-school-evaluation-effective-tier-2-behavior-intervention-students-high-schools"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-047",
+      "url": "https://www.missionreinforceable.com/research/",
+      "website_labels": [
+        "Explore the research rationale"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.missionreinforceable.com/research/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-048",
+      "url": "https://basicfba.com/",
+      "website_labels": [
+        "Explore the training website"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://basicfba.com/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-049",
+      "url": "https://basicfba.com/about-us/",
+      "website_labels": [
+        "Developer roles"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://basicfba.com/about-us/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Developer page examined"
+    },
+    {
+      "id": "SRC-050",
+      "url": "https://basicfba.com/forms-resources/research/",
+      "website_labels": [
+        "Supporting research"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://basicfba.com/forms-resources/research/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-051",
+      "url": "https://www.pbis.org/resource/tier-3-brief-functional-behavior-assessment-fba-guide",
+      "website_labels": [
+        "Explore the national guide"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/tier-3-brief-functional-behavior-assessment-fba-guide"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-052",
+      "url": "https://doi.org/10.1352/2326-6988-5.4.248",
+      "website_labels": [
+        "Family-Professional Partnerships Within Schoolwide Positive Behavior Interventions and Support (SWPBIS): Preliminary Evidence for the Partnering for Positive Behavior (PPB) Meeting Strategy"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1352/2326-6988-5.4.248"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-053",
+      "url": "https://magazine.tcu.edu/spring-2019/parent-teacher-partnerships-positive-student-behavior/",
+      "website_labels": [
+        "Accessible overview of the family partnership research"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://magazine.tcu.edu/spring-2019/parent-teacher-partnerships-positive-student-behavior/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-054",
+      "url": "https://www.pbis.org/resource/function-based-support-an-overview",
+      "website_labels": [
+        "Function-Based Support: An Overview"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/function-based-support-an-overview"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-055",
+      "url": "https://www.pbis.org/resource/strategies-for-de-escalating-student-behavior-in-the-classroom",
+      "website_labels": [
+        "Strategies for De-escalating Student Behavior in the Classroom"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/strategies-for-de-escalating-student-behavior-in-the-classroom"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-056",
+      "url": "https://www.pbis.org/resource/school-refusal-assessment-and-intervention",
+      "website_labels": [
+        "School Refusal: Assessment and Intervention"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/school-refusal-assessment-and-intervention"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-057",
+      "url": "https://www.pbis.org/resource/providing-access-to-school-wide-positive-behavioral-interventions-and-supports-for-students-with-significant-cognitive-disabilities",
+      "website_labels": [
+        "Providing Access to School-Wide Positive Behavioral Interventions and Supports for Students with Significant Cognitive Disabilities"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/providing-access-to-school-wide-positive-behavioral-interventions-and-supports-for-students-with-significant-cognitive-disabilities"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-058",
+      "url": "https://www.pbis.org/resource/a-literature-review-of-school-wide-positive-behavioral-interventions-and-supports-for-students-with-extensive-support-needs",
+      "website_labels": [
+        "A Literature Review of School-Wide Positive Behavioral Interventions and Supports for Students with Extensive Support Needs"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/a-literature-review-of-school-wide-positive-behavioral-interventions-and-supports-for-students-with-extensive-support-needs"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-059",
+      "url": "https://www.pbis.org/resource/measuring-fidelity-of-core-features-of-tier-2-systems-and-practices-in-schools",
+      "website_labels": [
+        "Measuring Fidelity of Core Features of Tier 2 Systems and Practices in Schools"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/measuring-fidelity-of-core-features-of-tier-2-systems-and-practices-in-schools"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-060",
+      "url": "https://www.pbis.org/resource/tier-3-data-collections-systems-brief-data-for-team-based-decision-making",
+      "website_labels": [
+        "Tier 3 Data Collection Systems Brief: Data For Team-Based Decision Making"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/tier-3-data-collections-systems-brief-data-for-team-based-decision-making"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-061",
+      "url": "https://www.pbis.org/resource/integrating-high-leverage-practices-for-students-with-disabilities-within-a-pbis-mtss-framework",
+      "website_labels": [
+        "Integrating High Leverage Practices for Students with Disabilities within a PBIS/MTSS Framework"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/integrating-high-leverage-practices-for-students-with-disabilities-within-a-pbis-mtss-framework"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-062",
+      "url": "https://doi.org/10.1177/1098300714554714",
+      "website_labels": [
+        "Typical School Personnel Developing and Implementing Basic Behavior Support Plans"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/1098300714554714"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-063",
+      "url": "https://doi.org/10.1080/1045988X.2018.1456399",
+      "website_labels": [
+        "Sustaining Effective Individualized Behavior Support: Barriers and Enablers"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1080/1045988X.2018.1456399"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-064",
+      "url": "https://doi.org/10.1177/1098300719888748",
+      "website_labels": [
+        "Variables Contributing to Abandonment and Readoption of SWPBIS"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/1098300719888748"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-065",
+      "url": "https://doi.org/10.1177/10983007211051090",
+      "website_labels": [
+        "Examining Teaming and Tier 2 and 3 Practices Within a PBIS Framework"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/10983007211051090"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-066",
+      "url": "https://doi.org/10.1177/00400599221125889",
+      "website_labels": [
+        "Allocating Resources for Tier 2 and 3 Implementation Within Positive Behavioral Interventions and Supports"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/00400599221125889"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-067",
+      "url": "https://doi.org/10.1177/10983007241312419",
+      "website_labels": [
+        "Check-In/Check-Out Participation Patterns Within U.S. Schools"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/10983007241312419"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-068",
+      "url": "https://doi.org/10.1080/1045988X.2026.2656992",
+      "website_labels": [
+        "Function-based supports: what the law requires and guidance recommends"
+      ],
+      "pages": [
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1080/1045988X.2026.2656992"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-069",
+      "url": "https://utah.peopleadmin.com/postings/203733/print_preview",
+      "website_labels": [
+        "University position PRN45357B"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://utah.peopleadmin.com/postings/203733/print_preview"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-070",
+      "url": "https://mynues.org/about-nues/open-positions/",
+      "website_labels": [
+        "NUES job announcement"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://mynues.org/about-nues/open-positions/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-071",
+      "url": "https://www.geaut.org/member-resources.html",
+      "website_labels": [
+        "Granite educator salary resources"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://www.geaut.org/member-resources.html"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-072",
+      "url": "https://employment.utah.edu/salt-lake-city-ut/eir-program-manager/80BE28ED75D546FB8839B4E791BF3F30/job/",
+      "website_labels": [
+        "University position PRN46540B"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://employment.utah.edu/salt-lake-city-ut/eir-program-manager/80BE28ED75D546FB8839B4E791BF3F30/job/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-073",
+      "url": "https://www.hr.utah.edu/benefits/fringerates.pdf",
+      "website_labels": [
+        "FY2027 HR benefits schedule"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://www.hr.utah.edu/benefits/fringerates.pdf"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-074",
+      "url": "https://osp.utah.edu/resources/quick-reference/benefits.php",
+      "website_labels": [
+        "Sponsored projects benefits guidance"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://osp.utah.edu/resources/quick-reference/benefits.php"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-075",
+      "url": "https://osp.utah.edu/resources/quick-reference/fa-rates.php",
+      "website_labels": [
+        "University F&A guidance"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://osp.utah.edu/resources/quick-reference/fa-rates.php"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-076",
+      "url": "https://osp.utah.edu/policies/handbook/budget-development/indirect-costs.php",
+      "website_labels": [
+        "State agreements and cost policy"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://osp.utah.edu/policies/handbook/budget-development/indirect-costs.php"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-077",
+      "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/published_agreements/USBE240082IAA",
+      "website_labels": [
+        "Historical Utah agreement"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/published_agreements/USBE240082IAA"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-078",
+      "url": "https://sites.ed.gov/idea/regs/b/g/300.704/b/4",
+      "website_labels": [
+        "Federal IDEA state-level activities"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://sites.ed.gov/idea/regs/b/g/300.704/b/4"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-079",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25.pdf",
+      "website_labels": [
+        "USBE/PCG Behavior Landscape Analysis, March 2025 · pp. 32–33, Figures 28–29"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25.pdf#page=34"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-080",
+      "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf",
+      "website_labels": [
+        "Signed GSD/GEA 2026–27 agreement, pp. 1–2"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf#page=2"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Signed PDF pages examined"
+    },
+    {
+      "id": "SRC-081",
+      "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/ta_presentation_2026_for_members.pdf",
+      "website_labels": [
+        "GEA negotiations presentation, slides 15 and 24"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://www.geaut.org/uploads/4/7/1/8/47181101/ta_presentation_2026_for_members.pdf#page=24"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Presentation slides examined"
+    },
+    {
+      "id": "SRC-082",
+      "url": "https://www.utah.gov/pmn/files/1432431.pdf",
+      "website_labels": [
+        "April 21, 2026 board minutes"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://www.utah.gov/pmn/files/1432431.pdf#page=5"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-083",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2202/besd/5943203/BEEA_Signed_Agreement_2526.pdf",
+      "website_labels": [
+        "Signed agreement, item 9(a)"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2202/besd/5943203/BEEA_Signed_Agreement_2526.pdf#page=1"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-084",
+      "url": "https://teacherquality.nctq.org/dmsView/Davis_School_District_%28Utah%29_-_Educators_Agreement_25-26",
+      "website_labels": [
+        "Educators' agreement, Letter of Intent item 7"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://teacherquality.nctq.org/dmsView/Davis_School_District_%28Utah%29_-_Educators_Agreement_25-26"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-085",
+      "url": "https://www.canyonsdistrict.org/general-news/top-four/canyons-board-of-education-redeploys-district-staff-to-support-schools/",
+      "website_labels": [
+        "March 26, 2024 district announcement"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://www.canyonsdistrict.org/general-news/top-four/canyons-board-of-education-redeploys-district-staff-to-support-schools/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-086",
+      "url": "https://www.utah.gov/pmn/files/1295829.pdf",
+      "website_labels": [
+        "June 17, 2025 study session minutes"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://www.utah.gov/pmn/files/1295829.pdf#page=1"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-087",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4672/dsd/4744231/TSSA_West_Point_Elementary_2025_Approved_2024_June.pdf",
+      "website_labels": [
+        "TSSA budget, p. 11"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4672/dsd/4744231/TSSA_West_Point_Elementary_2025_Approved_2024_June.pdf#page=11"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-088",
+      "url": "https://sunset.provo.edu/parent-community/community-council/school-improvement-plan-2/",
+      "website_labels": [
+        "School improvement plan, Goal 13"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://sunset.provo.edu/parent-community/community-council/school-improvement-plan-2/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-089",
+      "url": "https://franklin.provo.edu/parent-community/community-council/current-school-improvement-plan/",
+      "website_labels": [
+        "School improvement plan, Goal 6"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://franklin.provo.edu/parent-community/community-council/current-school-improvement-plan/"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-090",
+      "url": "https://learningpolicyinstitute.org/about-teacher-turnover-calculations-2024",
+      "website_labels": [
+        "Learning Policy Institute · turnover methodology and cost estimates"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://learningpolicyinstitute.org/about-teacher-turnover-calculations-2024"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Methodology webpage examined"
+    },
+    {
+      "id": "SRC-091",
+      "url": "https://doi.org/10.1177/1098300709334798",
+      "website_labels": [
+        "Bradshaw, Mitchell & Leaf (2010)"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/1098300709334798"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-092",
+      "url": "https://doi.org/10.1177/0198742920944850",
+      "website_labels": [
+        "Bradshaw and colleagues (2020)"
+      ],
+      "pages": [
+        "economic-impact.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/0198742920944850"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Publisher abstract examined"
+    },
+    {
+      "id": "SRC-093",
+      "url": "https://ies.ed.gov/use-work/standards-excellence-education-research-seer",
+      "website_labels": [
+        "IES Standards for Excellence in Education Research · cost analysis",
+        "IES Standards for Excellence in Education Research"
+      ],
+      "pages": [
+        "economic-impact.html",
+        "impact.html"
+      ],
+      "cited_urls": [
+        "https://ies.ed.gov/use-work/standards-excellence-education-research-seer"
+      ],
+      "status": "pending",
+      "reviewed_on": null,
+      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+    },
+    {
+      "id": "SRC-094",
+      "url": "https://doi.org/10.1007/s10488-010-0319-7",
+      "website_labels": [
+        "Proctor et al. (2011), implementation outcomes"
+      ],
+      "pages": [
+        "impact.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1007/s10488-010-0319-7"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Published abstract and framework examined"
+    },
+    {
+      "id": "SRC-095",
+      "url": "https://www.pbis.org/resource/tfi-3",
+      "website_labels": [
+        "Center on PBIS: Tiered Fidelity Inventory 3.0"
+      ],
+      "pages": [
+        "impact.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/resource/tfi-3"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Resource description examined"
+    }
+  ]
+}
