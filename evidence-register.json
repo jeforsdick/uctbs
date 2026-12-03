@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.9",
+  "version": "2.0",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -1772,6 +1772,119 @@
       "follow_up": "Compare against pilot time records, actual hiring and school schedules. Check overlap between agreements and other offerings; calculate Academy workload separately.",
       "reviewed_on": "2026-12-02",
       "source_id": null
+    },
+    {
+      "id": "ACD-01",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Snyder, Hemmeter and Fox describe a coaching framework for early childhood practitioners implementing evidence-based teaching practices with fidelity.",
+      "source": "Snyder, Hemmeter & Fox, Topics in Early Childhood Special Education",
+      "publication_date": "2015",
+      "locator": "Published abstract, 35(3), 133–143",
+      "url": "https://journals.sagepub.com/doi/10.1177/0271121415594925",
+      "website_locations": [
+        "coaching-academy.html#academy-purpose"
+      ],
+      "population_or_scope": "Preschool practitioners supporting young children with or at risk for disabilities.",
+      "limitations": "Framework description; does not establish efficacy of the proposed K–12 Academy.",
+      "follow_up": "Review the full framework and assess appropriate adaptations before curriculum development.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-126"
+    },
+    {
+      "id": "ACD-02",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Parsons, Rollyson and Reid describe a performance- and competency-based staff training protocol using instruction, modeling, rehearsal and feedback with proficiency criteria and workplace follow-up.",
+      "source": "Parsons, Rollyson & Reid, Behavior Analysis in Practice",
+      "publication_date": "2012",
+      "locator": "Full text, A Protocol for Evidence-Based Staff Training, 5(2), 2–11",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3592486/",
+      "website_locations": [
+        "coaching-academy.html#academy-purpose"
+      ],
+      "population_or_scope": "Human-service staff training and practitioner guidance.",
+      "limitations": "Not a credential or validated curriculum for school-based behavior coaches.",
+      "follow_up": "Use the procedures as design inputs; pilot school-coaching competency criteria.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-127"
+    },
+    {
+      "id": "ACD-03",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "Idaho BEACON Leadership describes a train-the-trainer program using behavioral skills training for educational leaders and lists professional development credit through Boise State University and University of Idaho.",
+      "source": "Idaho Training Clearinghouse / SESTA",
+      "publication_date": "Living program page; accessed 2026-12-02",
+      "locator": "Description, Audience and PD Credit",
+      "url": "https://idahotc.com/beaconleadership",
+      "website_locations": [
+        "coaching-academy.html#academy-purpose",
+        "national-models.html#idaho"
+      ],
+      "population_or_scope": "Idaho school and LEA personnel with training and coaching roles.",
+      "limitations": "No transfer of approval, funding, credit or evidence of effectiveness to Utah.",
+      "follow_up": "Consult Idaho about workload, competency evaluation and follow-up; verify Utah credit pathways separately.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-024"
+    },
+    {
+      "id": "ACD-04",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "The proposed UCTBS Coaching Academy has eight modules, an illustrative 12-participant cohort, 80 participant learning/practice hours and two applied coaching cycles. Mentors review one sample per cycle and provide four individual feedback meetings.",
+      "source": "UCTBS draft Academy design",
+      "publication_date": "December 2026",
+      "locator": "Curriculum, applied practice and participant time",
+      "url": "coaching-academy.html#academy-curriculum",
+      "website_locations": [
+        "coaching-academy.html#academy-curriculum",
+        "coaching-academy.html#academy-practice",
+        "our-model.html#coaching-academy"
+      ],
+      "population_or_scope": "Proposed school-based professional learning program within approved roles.",
+      "limitations": "No approved enrollment, scope, curriculum, credit, credential, participant time or established evidence of effectiveness.",
+      "follow_up": "Validate with stakeholders and academic partners; establish field permissions, instructor qualifications and a feasible pilot.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "ACD-05",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "The proposed eight-domain competency framework uses four descriptive performance levels. Draft completion criteria require all core competencies at Level 2 or above, two applied cycles and resolved essential safeguards, with feedback and reassessment. Continuing access is retained.",
+      "source": "UCTBS draft Academy competency framework",
+      "publication_date": "December 2026",
+      "locator": "Competencies, rubric, portfolio and follow-up",
+      "url": "coaching-academy.html#academy-competency",
+      "website_locations": [
+        "coaching-academy.html#academy-competency",
+        "coaching-academy.html#academy-evaluation"
+      ],
+      "population_or_scope": "Proposed coach learning and performance review.",
+      "limitations": "Not a validated measure, professional credential, license or approved assessment. Actual performance anchors and reviewer agreement require development.",
+      "follow_up": "Pilot and calibrate competency evidence, assess fairness, review privacy and professional scope, and evaluate maintenance.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-10",
+      "category": "Financial planning",
+      "status": "calculation checked",
+      "claim": "Illustrative 12-participant Academy requires 960 core participant hours, 240 one-time specialist development hours (120 per role) and 252 recurring specialist service hours (126 per role) including two group follow-up check-ins. The existing Year 4 example plus one cohort requires 1,782 educational hours against 1,760, 22 over; rescoping two separate T03 units yields 1,734 educational hours and 1,862 behavior hours.",
+      "source": "UCTBS proposed Academy workload and capacity scenario",
+      "publication_date": "December 2026",
+      "locator": "Development/delivery estimates and Year 4 arithmetic",
+      "url": "coaching-academy.html#academy-workload",
+      "website_locations": [
+        "coaching-academy.html#academy-workload",
+        "funding.html#capacity-calculator"
+      ],
+      "population_or_scope": "Illustrative cohort and existing five-year specialist model.",
+      "limitations": "Arithmetic only. Development uses resource allocation; operations, leader time, expenses, hiring, calendar, continuing support and participant time need separate validation. No new revenue, approved pilot or budget change.",
+      "follow_up": "Validate actual hours and costs, resolve role-specific constraints, avoid double counting services and delay or rescope pilot as necessary.",
+      "reviewed_on": "2026-12-02",
+      "source_id": null
     }
   ],
   "source_inventory": [
@@ -1888,33 +2001,37 @@
       "id": "SRC-006",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35190070/",
       "website_labels": [
-        "Merle et al. (2022), Journal of School Psychology"
+        "Merle et al. (2022), Journal of School Psychology",
+        "Merle et al. (2022)"
       ],
       "pages": [
-        "evidence.html"
+        "evidence.html",
+        "coaching-academy.html"
       ],
       "cited_urls": [
         "https://pubmed.ncbi.nlm.nih.gov/35190070/"
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-02",
-      "review_note": "Published abstract checked via indexed record"
+      "review_note": "Published abstract and indexed full-text record reviewed."
     },
     {
       "id": "SRC-007",
       "url": "https://doi.org/10.3102/0034654318759268",
       "website_labels": [
-        "Kraft, Blazar & Hogan (2018), Review of Educational Research"
+        "Kraft, Blazar & Hogan (2018), Review of Educational Research",
+        "Kraft, Blazar & Hogan (2018)"
       ],
       "pages": [
-        "evidence.html"
+        "evidence.html",
+        "coaching-academy.html"
       ],
       "cited_urls": [
         "https://doi.org/10.3102/0034654318759268"
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-02",
-      "review_note": "Publisher abstract checked via indexed record"
+      "review_note": "Published abstract and ERIC record reviewed; scope and scale-up limitations retained."
     },
     {
       "id": "SRC-008",
@@ -2196,17 +2313,19 @@
       "id": "SRC-024",
       "url": "https://idahotc.com/beaconleadership",
       "website_labels": [
-        "BEACON Leadership"
+        "BEACON Leadership",
+        "Idaho SESTA · BEACON Leadership"
       ],
       "pages": [
-        "national-models.html"
+        "national-models.html",
+        "coaching-academy.html"
       ],
       "cited_urls": [
         "https://idahotc.com/beaconleadership"
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-02",
-      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+      "review_note": "Official program description, audience and PD-credit sections reopened."
     },
     {
       "id": "SRC-025",
@@ -3831,6 +3950,38 @@
       "status": "inspected",
       "reviewed_on": "2026-12-02",
       "review_note": "Official IRS requirements reviewed; no entity or exemption established."
+    },
+    {
+      "id": "SRC-126",
+      "url": "https://journals.sagepub.com/doi/10.1177/0271121415594925",
+      "website_labels": [
+        "Snyder, Hemmeter & Fox (2015)"
+      ],
+      "pages": [
+        "coaching-academy.html"
+      ],
+      "cited_urls": [
+        "https://journals.sagepub.com/doi/10.1177/0271121415594925"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Publisher abstract reviewed. Early childhood scope; no claim that the Academy is a validated Practice-Based Coaching program."
+    },
+    {
+      "id": "SRC-127",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3592486/",
+      "website_labels": [
+        "Parsons, Rollyson & Reid (2012)"
+      ],
+      "pages": [
+        "coaching-academy.html"
+      ],
+      "cited_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3592486/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Full-text PMC article reviewed, especially the evidence-based staff-training protocol."
     }
   ]
 }
