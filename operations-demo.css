@@ -42,3 +42,27 @@
 .catalog-list .form-section select{width:100%;max-width:100%}
 .field-label input[type=checkbox]{width:18px;height:18px;accent-color:var(--forest);vertical-align:middle;margin:0 6px 0 0}
 @media(max-width:800px){.steward-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.steward-filters,.quality-row{grid-template-columns:1fr;gap:9px}}
+
+/* Context profiles: conversational discovery, no readiness scoring. */
+.context-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+.context-metrics>div{background:var(--wash);border-top:3px solid var(--sage);padding:12px;min-width:0}
+.context-metrics strong{display:block;font:600 26px/1.25 Montserrat,Arial,sans-serif}
+.context-metrics span{font-size:12px;color:var(--muted)}
+.context-filters{margin:16px 0}
+.context-summary{border-top:1px solid var(--line);padding:15px 0 2px;margin:16px 0 0}
+.context-summary h4,.context-review h4{font-size:16px;margin:0 0 8px}
+.context-summary .profile{margin:8px 0 12px}
+.context-group{background:white;border:1px solid var(--line);border-radius:5px;padding:0 14px;margin:10px 0}
+.context-group>summary{cursor:pointer;font-weight:600;color:var(--ink);min-height:44px;line-height:1.4;padding:12px 0}
+.context-group>summary:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+.context-group[open]{padding-bottom:12px}
+.context-group[open]>summary{border-bottom:1px solid var(--line);margin-bottom:12px}
+.context-group .form-grid{align-items:start}
+.context-field,.context-field label{min-width:0}
+.context-field select{max-width:100%;text-overflow:ellipsis}
+.context-field p{font-size:13px;margin:6px 0 0}
+.context-review{padding-top:14px;margin-top:18px;border-top:1px solid var(--line)}
+.context-review .field-label{font-size:14px}
+.context-review .actions{margin-top:15px;margin-bottom:10px}
+@media(max-width:800px){.context-group{padding:0 10px}.context-metrics>div{padding:9px}.context-metrics strong{font-size:22px}}
+@media(max-width:380px){.context-metrics span{font-size:11px}.context-summary .case-title{flex-wrap:wrap}}
