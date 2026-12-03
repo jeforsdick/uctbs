@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.2",
+  "version": "1.3",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -693,20 +693,146 @@
       "id": "NAT-05",
       "category": "National precedents",
       "status": "pending",
-      "claim": "Other-state organizational and service examples: BEACON, BASC, Florida PBIS, MiMTSS, Maryland, Vermont BEST, Missouri draft agreement.",
+      "claim": "Selected other-state precedents have been compared using published organizational, funding, staffing, service and evaluation descriptions. Current budgets, FTE, capacity and agreement terms require direct inquiry.",
       "source": "Official program webpages and published materials",
       "publication_date": "Dates vary",
-      "locator": "See source inventory and National Models sections",
-      "url": "national-models.html#other-states",
+      "locator": "Standardized comparison and linked source records",
+      "url": "national-models.html#national-comparison",
       "website_locations": [
-        "national-models.html#other-states",
-        "national-models.html#idaho"
+        "national-models.html#national-comparison",
+        "national-models.html#other-states"
       ],
       "population_or_scope": "Selected organizational precedents.",
       "limitations": "Current budgets, staffing, terms and comparative effectiveness not established.",
-      "follow_up": "Build standardized national center comparison; recheck each primary record.",
+      "follow_up": "Comparison complete at published-description level. Obtain comparable operating budgets, staffing allocations, service agreements, current fees and evaluation methods directly from programs.",
       "reviewed_on": null,
       "source_id": null
+    },
+    {
+      "id": "NAT-06",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "Idaho Tiered Behavior Supports (ITBS): ITBS is a subproject of Idaho SESTA; the broader program has Boise State University and University of Idaho budget allocations. State education department, Special Education Department. No ITBS fee for accepted participants; SESTA pays for the specified SWIS license and training. State-level coordinators support local school facilitators and district coaches. ITBS-specific FTE and salaries not identified. Application-based PBIS team training, one student-support tier at a time; regional training, monthly virtual coaching and help desk. District coach required for all schools or three or more schools applying. 3–5 years in the published 2025 information packet; subsequent cohort terms should be confirmed. TFI at entry; use of SWIS discipline data. SESTA FY26 Q1 report separates budget, reach, training and satisfaction.",
+      "source": "Idaho Tiered Behavior Supports (ITBS) · official program materials",
+      "publication_date": "2025 packet; FY26 Q1 report; living program page",
+      "locator": "ITBS program; 2025 packet, pp. 3–4; FY26 Q1 report; BEACON Leadership",
+      "url": "https://idahotc.com/itbs",
+      "website_locations": [
+        "national-models.html#national-idaho"
+      ],
+      "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
+      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. $3,707,390 in FY26 annual allocations for all SESTA, not ITBS alone (October 31, 2025 report). ITBS-specific amount unknown.",
+      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Require local leadership, readiness and ongoing coaching, while protecting access to assistance as needs change.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-023"
+    },
+    {
+      "id": "NAT-07",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "Behavior Alliance of South Carolina (BASC): Clemson University College of Education; member of SC TEAMS, a state initiative coordinating four technical assistance organizations. South Carolina Department of Education. Current program-wide dollar budget and fee schedule not established in reviewed materials. Published roster includes a principal investigator, associate director, program managers (curriculum, data, systems/research), a regional behavior coach, project coordination and student assistants. Advisory board meets twice annually. Funded FTE not stated. Open-access learning, district partnerships with implementation coaching and intensified support for selected districts. Application and leader information session required for fall 2026 intake. District cohorts and partnership application documented; standard commitment length not confirmed. Program goals include tracking outcomes and implementation, fidelity-focused coaching and internal data procedures. No independent impact estimate established here.",
+      "source": "Behavior Alliance of South Carolina (BASC) · official program materials",
+      "publication_date": "Living official program pages; accessed 2026-12-02",
+      "locator": "Organization, funding and goals; Staff roles and advisory board; 2026 district application; District partner cohorts",
+      "url": "https://behavioralliance.org/about-us/",
+      "website_locations": [
+        "national-models.html#national-south-carolina"
+      ],
+      "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
+      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
+      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Investigate complementary scientific and operational leadership, protected administrative capacity and advisory input.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-026"
+    },
+    {
+      "id": "NAT-08",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "Florida PBIS Project: Florida Center for Inclusive Communities at University of South Florida. Florida Department of Education, federal IDEA Part B assistance. Confirm applicable award terms rather than transfer assumptions to Utah. Roster includes technical assistance specialists with educator, district coaching and behavior analysis backgrounds, statistical analysis and administrative support. FTE and salaries not established. District-level coordination with leadership teams, practical training, modeling and feedback, with technical assistance specialists supporting local district personnel. No uniform partnership duration verified. Project publishes annual reports summarizing implementation, outcome data and project activities. Reporting is not equivalent to a causal evaluation.",
+      "source": "Florida PBIS Project · official program materials",
+      "publication_date": "Living official program pages; accessed 2026-12-02",
+      "locator": "Project home and funding statement; District coaching; Staff roster; Annual report series",
+      "url": "https://flpbis.cbcs.usf.edu/",
+      "website_locations": [
+        "national-models.html#national-florida"
+      ],
+      "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
+      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
+      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Support district coordinators and use multidisciplinary expertise to improve classroom implementation.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-028"
+    },
+    {
+      "id": "NAT-09",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "MiMTSS Technical Assistance Center: Works on behalf of Michigan Department of Education; broader MTSS mission includes literacy, behavior and other learning needs. IDEA initiative, State Personnel Development Grant and State School Aid Act §54b funding for a PBIS intensive support pilot, as described by the Center. Published 2022 catalog described assistance at no direct cost to recipients. Director, professional learning and district implementation specialists, evaluation/research and administrative roles, digital media staff and an external evaluator are listed. Broader MTSS roster, not behavior-only FTE. 2022 catalog differentiated universal, targeted and intensive TA; targeted learning/check-ins and individualized multiyear support with agreements. Free-access data system for Michigan educational agencies. 2022 catalog: targeted assistance agreement for one school year; intensive assistance involves a multiyear relationship. Confirm current terms. Shared data system records inputs, capacity, fidelity and outcomes. Evaluation/research staff and an external evaluator are listed.",
+      "source": "MiMTSS Technical Assistance Center · official program materials",
+      "publication_date": "July 2022 catalog and living official pages",
+      "locator": "MDE overview; Funding mechanisms; July 2022 catalog, printed pp. 6–7; Staff directory; Data system",
+      "url": "https://www.michigan.gov/mde/services/school-performance-supports/mtss/content/mimtss-technical-assistance-center",
+      "website_locations": [
+        "national-models.html#national-michigan"
+      ],
+      "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
+      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified; do not infer the Center's budget from its funding sources.",
+      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Our three assistance levels have a direct precedent. Consider written scope of work, data agreements, existing data tools and independent evaluation.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-030"
+    },
+    {
+      "id": "NAT-10",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "PBIS Maryland: Founded in 1999 by state education, Johns Hopkins, Sheppard Pratt and local education systems. Since 2022, the network describes continued local work with PBIS Maryland/MidAtlantic and university support. Historical state and federal support for materials is acknowledged. Current recurring funding, administrative home and full budget require confirmation. State management team and recognized trainers; district points of contact and local coordinators. Published history identifies changes in state management participation after 2021–22. Local system contact, recognized team training, and ongoing coaching. The new-team page describes two-day Tier 1 training and school leadership/team participation. No fixed overall term confirmed; remaining active requires ongoing training/data participation. TFI and Implementation Phases Inventory (IPI) submissions are listed; management team supports evaluation.",
+      "source": "PBIS Maryland · official program materials",
+      "publication_date": "Living official program pages; accessed 2026-12-02",
+      "locator": "Partnership history; Management team; New-team requirements; Provider and funding acknowledgement",
+      "url": "https://www.pbismaryland.org/aboutpbismd",
+      "website_locations": [
+        "national-models.html#national-maryland"
+      ],
+      "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
+      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
+      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Investigate a collaborative network and shared standards without assuming one organization must deliver every service.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-031"
+    },
+    {
+      "id": "NAT-11",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "Building Effective Supports for Teaching (BEST) / VTPBIS: University of Vermont Center on Disability and Community Inclusion. FY2025 report identifies Vermont Agency of Education support plus contracts with the Department of Mental Health and Pyramid Model Consortium. 2026 institute fee: $820 per team member; students and qualifying family members could attend free. VTPBIS site lists three team members within BEST; broader project also reports trainers/coaches and TA providers. Three named members are not a verified FTE or full-project staff count. Workshops, coursework, webinars, coaching and annual summer institute; school-team support and learning for family and community partners. Schoolwide training begins at universal student-support tier and proceeds by fidelity/readiness. Ongoing assistance available; no uniform duration verified. FY2025 annual report separates reach, process, capacity, fidelity and outcomes; reports three times yearly. 155 schools supported in 2024–25, not 155 intensive partnerships.",
+      "source": "Building Effective Supports for Teaching (BEST) / VTPBIS · official program materials",
+      "publication_date": "FY2025 annual report; 2026 institute and official pages",
+      "locator": "BEST services; VTPBIS staff and funding; 2025 report, pp. 3–6; 2026 institute registration",
+      "url": "https://cdci.w3.uvm.edu/blog/services/current-cdci-projects/the-building-effective-supports-for-teaching-best-project/",
+      "website_locations": [
+        "national-models.html#national-vermont"
+      ],
+      "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
+      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified; institute fee is not a total operating budget.",
+      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Develop family-accessible learning, approved paid offerings and a transparent annual evaluation.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-032"
+    },
+    {
+      "id": "NAT-12",
+      "category": "National precedents",
+      "status": "confirmed",
+      "claim": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS): Statewide leadership network and nine Regional Professional Development Centers (RPDCs), working with the Department of Elementary and Secondary Education (DESE). Program website describes DESE support for regional consultants and statewide roles. Current annual dollar allocation and local costs not confirmed. Regional consultants with Tier 1–3 expertise, state coaches, web/data consultant and director; funded FTE not established. Regional consultation and training, networking and local systems support. Draft agreement describes building internal coaches and external feedback on fidelity. Draft 2026 building agreement recommends 3–5 years, with 10 years preferred. This is a draft recommendation, not verified signed terms. Annual reports use national evaluation blueprint questions; draft agreement includes implementation and aggregate student outcome data and external review.",
+      "source": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS) · official program materials",
+      "publication_date": "Living program pages and draft 2026 agreement",
+      "locator": "Organization and funded roles; Draft agreement, pp. 1–2; Annual report series",
+      "url": "https://pbismissouri.org/what-is-swpbs/",
+      "website_locations": [
+        "national-models.html#national-missouri"
+      ],
+      "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
+      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
+      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Explore multiyear school commitments, regional support and gradual transfer of coaching responsibilities to local staff.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-115"
     },
     {
       "id": "HIST-01",
@@ -1671,7 +1797,8 @@
       "url": "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf",
       "website_labels": [
         "2025 ITBS information packet, pp. 3–5",
-        "Application requirements and commitments, pp. 4–5"
+        "Application requirements and commitments, pp. 4–5",
+        "2025 packet, pp. 3–4"
       ],
       "pages": [
         "national-models.html"
@@ -1682,13 +1809,14 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-02",
-      "review_note": "Program PDF pages examined"
+      "review_note": "Dated source inspected; relevant page images checked. Scope and current applicability limited to the document."
     },
     {
       "id": "SRC-023",
       "url": "https://idahotc.com/itbs",
       "website_labels": [
-        "Official ITBS program"
+        "Official ITBS program",
+        "ITBS program"
       ],
       "pages": [
         "national-models.html"
@@ -1696,9 +1824,9 @@
       "cited_urls": [
         "https://idahotc.com/itbs"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-024",
@@ -1712,15 +1840,16 @@
       "cited_urls": [
         "https://idahotc.com/beaconleadership"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-025",
       "url": "https://idahotc.com/Portals/0/ResourceFiles/670/Idaho%20SESTA%20FY26%20Q1%20Report.pdf",
       "website_labels": [
-        "Idaho SESTA FY26 Q1 report, October 31, 2025"
+        "Idaho SESTA FY26 Q1 report, October 31, 2025",
+        "FY26 Q1 report"
       ],
       "pages": [
         "national-models.html"
@@ -1730,13 +1859,14 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-02",
-      "review_note": "Report PDF examined"
+      "review_note": "Dated source inspected; relevant page images checked. Scope and current applicability limited to the document."
     },
     {
       "id": "SRC-026",
       "url": "https://behavioralliance.org/about-us/",
       "website_labels": [
-        "About BASC"
+        "About BASC",
+        "Organization, funding and goals"
       ],
       "pages": [
         "national-models.html"
@@ -1744,15 +1874,16 @@
       "cited_urls": [
         "https://behavioralliance.org/about-us/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-027",
       "url": "https://behavioralliance.org/become-a-partner/",
       "website_labels": [
-        "District partnerships"
+        "District partnerships",
+        "2026 district application"
       ],
       "pages": [
         "national-models.html"
@@ -1760,15 +1891,16 @@
       "cited_urls": [
         "https://behavioralliance.org/become-a-partner/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-028",
       "url": "https://flpbis.cbcs.usf.edu/",
       "website_labels": [
-        "Project and funding"
+        "Project and funding",
+        "Project home and funding statement"
       ],
       "pages": [
         "national-models.html"
@@ -1776,9 +1908,9 @@
       "cited_urls": [
         "https://flpbis.cbcs.usf.edu/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-029",
@@ -1792,15 +1924,16 @@
       "cited_urls": [
         "https://flpbis.cbcs.usf.edu/coaching/district.html"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-030",
       "url": "https://www.michigan.gov/mde/services/school-performance-supports/mtss/content/mimtss-technical-assistance-center",
       "website_labels": [
-        "State technical assistance center"
+        "State technical assistance center",
+        "MDE overview"
       ],
       "pages": [
         "national-models.html"
@@ -1808,9 +1941,9 @@
       "cited_urls": [
         "https://www.michigan.gov/mde/services/school-performance-supports/mtss/content/mimtss-technical-assistance-center"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-031",
@@ -1824,15 +1957,16 @@
       "cited_urls": [
         "https://www.pbismaryland.org/aboutpbismd"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-032",
       "url": "https://cdci.w3.uvm.edu/blog/services/current-cdci-projects/the-building-effective-supports-for-teaching-best-project/",
       "website_labels": [
-        "BEST program overview"
+        "BEST program overview",
+        "BEST services"
       ],
       "pages": [
         "national-models.html"
@@ -1840,15 +1974,16 @@
       "cited_urls": [
         "https://cdci.w3.uvm.edu/blog/services/current-cdci-projects/the-building-effective-supports-for-teaching-best-project/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-033",
       "url": "https://cdci.w3.uvm.edu/blog/best/trainings-workshops/2026-summer-institute/",
       "website_labels": [
-        "2026 institute"
+        "2026 institute",
+        "2026 institute registration"
       ],
       "pages": [
         "national-models.html"
@@ -1856,25 +1991,27 @@
       "cited_urls": [
         "https://cdci.w3.uvm.edu/blog/best/trainings-workshops/2026-summer-institute/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     },
     {
       "id": "SRC-034",
       "url": "https://pbismissouri.org/wp-content/uploads/2026/01/Successful-Implementation-of-Schoolwide-Positive-Behavior-Support-Draft.pdf",
       "website_labels": [
-        "Draft building agreement, p. 2"
+        "Draft building agreement, p. 2",
+        "Draft agreement, pp. 1–2"
       ],
       "pages": [
         "national-models.html"
       ],
       "cited_urls": [
-        "https://pbismissouri.org/wp-content/uploads/2026/01/Successful-Implementation-of-Schoolwide-Positive-Behavior-Support-Draft.pdf#page=2"
+        "https://pbismissouri.org/wp-content/uploads/2026/01/Successful-Implementation-of-Schoolwide-Positive-Behavior-Support-Draft.pdf#page=2",
+        "https://pbismissouri.org/wp-content/uploads/2026/01/Successful-Implementation-of-Schoolwide-Positive-Behavior-Support-Draft.pdf#page=1"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Dated source inspected; relevant page images checked. Scope and current applicability limited to the document."
     },
     {
       "id": "SRC-035",
@@ -2940,6 +3077,248 @@
       "status": "inspected",
       "reviewed_on": "2026-12-02",
       "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+    },
+    {
+      "id": "SRC-102",
+      "url": "https://behavioralliance.org/our-team/",
+      "website_labels": [
+        "Staff roles and advisory board"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://behavioralliance.org/our-team/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-103",
+      "url": "https://behavioralliance.org/district-partnerships/",
+      "website_labels": [
+        "District partner cohorts"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://behavioralliance.org/district-partnerships/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-104",
+      "url": "https://flpbis.cbcs.usf.edu/contact/staff.html",
+      "website_labels": [
+        "Staff roster"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://flpbis.cbcs.usf.edu/contact/staff.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-105",
+      "url": "https://flpbis.cbcs.usf.edu/about/annualreport.html",
+      "website_labels": [
+        "Annual report series"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://flpbis.cbcs.usf.edu/about/annualreport.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-106",
+      "url": "https://mimtsstac.org/about/who-we-are/funding",
+      "website_labels": [
+        "Funding mechanisms"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://mimtsstac.org/about/who-we-are/funding"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-107",
+      "url": "https://mimtsstac.org/sites/default/files/session-documents/MiMTSS%20TA%20Catalog%202022.pdf",
+      "website_labels": [
+        "July 2022 catalog, printed pp. 6–7"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://mimtsstac.org/sites/default/files/session-documents/MiMTSS%20TA%20Catalog%202022.pdf#page=5"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Dated source inspected; relevant page images checked. Scope and current applicability limited to the document."
+    },
+    {
+      "id": "SRC-108",
+      "url": "https://mimtsstac.org/about/who-we-are/staff-directory",
+      "website_labels": [
+        "Staff directory"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://mimtsstac.org/about/who-we-are/staff-directory"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-109",
+      "url": "https://mimtsstac.org/evaluation-research/data-systems/mimtss-data-system",
+      "website_labels": [
+        "Data system"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://mimtsstac.org/evaluation-research/data-systems/mimtss-data-system"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-110",
+      "url": "https://www.pbismaryland.org/aboutpbismd/smt",
+      "website_labels": [
+        "Management team"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://www.pbismaryland.org/aboutpbismd/smt"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-111",
+      "url": "https://www.pbismaryland.org/PBISMDSchools/newteams",
+      "website_labels": [
+        "New-team requirements"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://www.pbismaryland.org/PBISMDSchools/newteams"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-112",
+      "url": "https://www.pbismaryland.org/",
+      "website_labels": [
+        "Provider and funding acknowledgement"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://www.pbismaryland.org/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-113",
+      "url": "https://cdci.w3.uvm.edu/blog/best/services/vermont-pbis/",
+      "website_labels": [
+        "VTPBIS staff and funding"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://cdci.w3.uvm.edu/blog/best/services/vermont-pbis/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-114",
+      "url": "https://cdci.w3.uvm.edu/blog/best/wp-content/uploads/sites/30/2025/10/FY25-BEST-Annual-Report-2.pdf",
+      "website_labels": [
+        "2025 report, pp. 3–6",
+        "BEST annual report, pp. 4–6"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://cdci.w3.uvm.edu/blog/best/wp-content/uploads/sites/30/2025/10/FY25-BEST-Annual-Report-2.pdf#page=3",
+        "https://cdci.w3.uvm.edu/blog/best/wp-content/uploads/sites/30/2025/10/FY25-BEST-Annual-Report-2.pdf#page=4"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Dated source inspected; relevant page images checked. Scope and current applicability limited to the document."
+    },
+    {
+      "id": "SRC-115",
+      "url": "https://pbismissouri.org/what-is-swpbs/",
+      "website_labels": [
+        "Organization and funded roles"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://pbismissouri.org/what-is-swpbs/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-116",
+      "url": "https://pbismissouri.org/publications/",
+      "website_labels": [
+        "Annual report series"
+      ],
+      "pages": [
+        "national-models.html"
+      ],
+      "cited_urls": [
+        "https://pbismissouri.org/publications/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
     }
   ]
 }
