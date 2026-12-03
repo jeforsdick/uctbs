@@ -1,4 +1,4 @@
-/* Planning catalog only. Existing 15 service IDs retain their prior meaning. Candidate resources require review before use. */
+/* Planning catalog only. Existing 15 service IDs retain their prior meaning. Candidate resources require review before use; fictional assets demonstrate stewardship. */
 const UCTBS_CATALOG = {
   "areas": [
     [
@@ -393,6 +393,32 @@ const UCTBS_CATALOG = {
         "individual"
       ],
       "Specify local owner, review routine, touchpoint and conditions for more support."
+    ],
+    [
+      "R11",
+      "Sample classroom practice card (fictional)",
+      "Single-page implementation aid",
+      "Read / Try",
+      "Fictional review example",
+      "",
+      [
+        "classroom",
+        "foundations"
+      ],
+      "Invented training example. No resource file is published; used only to demonstrate the quality-review workflow."
+    ],
+    [
+      "R12",
+      "Sample local coach rehearsal activity (fictional)",
+      "Applied learning activity",
+      "See / Try",
+      "Fictional review example",
+      "",
+      [
+        "coaching",
+        "classroom"
+      ],
+      "Invented development example for practicing review and revision decisions. No resource file is published."
     ]
   ]
 };
