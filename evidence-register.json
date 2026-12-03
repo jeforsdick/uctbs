@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.5",
+  "version": "1.6",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -1610,6 +1610,45 @@
       "population_or_scope": "Proposed steady-state workload distribution, not total employment or weekly hours.",
       "limitations": "No approved schedule or validated workload. Year 1 setup and staffing changes may require a different distribution.",
       "follow_up": "Incorporate protected leadership effort into the service capacity model and negotiate actual workload assignments annually.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "GOV-11",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "The proposed statewide advisory council has 13 representative seats, with two-year renewable terms and two 90-minute meetings annually. Co-directors and operations personnel facilitate; invite external liaisons and guests as appropriate.",
+      "source": "UCTBS draft statewide advisory council charter",
+      "publication_date": "December 2026",
+      "locator": "Membership, scope, recruitment and meeting routines",
+      "url": "our-model.html#advisory-council",
+      "website_locations": [
+        "our-model.html#advisory-council",
+        "proposed-team.html#leadership-routines",
+        "evidence.html#upcoming-needs-assessment"
+      ],
+      "population_or_scope": "Proposed council members, educators, families, students, LEAs, providers and host partners.",
+      "limitations": "Illustrative composition, terms and cadence; no membership, appointments, approvals or statistical representativeness. Formal governance remains distinct. Confirm applicable participation, accessibility and meeting/records procedures.",
+      "follow_up": "Consult partners, obtain host approval, confirm selection and representation goals, and estimate participation and staff-time costs.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "GOV-12",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Proposed advisory feedback process documents recommendations, responsible roles, responses and follow-up; annual reporting includes appropriate aggregate themes and actions. Advisory input is separate from research participation and formal decision authority.",
+      "source": "UCTBS proposed stakeholder feedback and response process",
+      "publication_date": "December 2026",
+      "locator": "Advisory feedback cycle, example log and proposed monitoring fields",
+      "url": "our-model.html#advisory-feedback",
+      "website_locations": [
+        "our-model.html#advisory-feedback",
+        "impact.html#accountability"
+      ],
+      "population_or_scope": "Proposed operational feedback, stakeholder consultation and annual public accountability.",
+      "limitations": "No collected stakeholder feedback or established procedures. Privacy, conflicts, research approvals and institutional authority require review; proposed monitoring fields are not validated instruments.",
+      "follow_up": "Establish approved feedback channels, log, review responsibilities, safeguards and feasible response schedules before launch.",
       "reviewed_on": null,
       "source_id": null
     }
