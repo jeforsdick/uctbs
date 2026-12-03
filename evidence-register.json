@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.1",
+  "version": "2.2",
   "as_of": "2026-12-03",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -2052,6 +2052,63 @@
       "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "No approved AI use, tool efficacy, vendor or cost estimate; no data processing or policy adoption performed.",
       "follow_up": "Obtain host approval and validate costs, safeguards and maintenance; keep projects research-stage until appropriate approvals.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-11",
+      "category": "Financial planning",
+      "status": "calculation checked",
+      "claim": "Seventeen proposed direct operating lines reconcile exactly to the original five annual category allocations and $665,000 five-year direct operating total. The original $6,036,030 gross constant-dollar budget is unchanged.",
+      "source": "UCTBS detailed five-year financial model",
+      "publication_date": "December 2026",
+      "locator": "Operating allocation and reconciliation",
+      "url": "funding.html#financial-operations",
+      "website_locations": [
+        "funding.html#financial-operations"
+      ],
+      "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
+      "limitations": "Arithmetic only. New suballocations are illustrative ceilings, not quotes or validated operating costs.",
+      "follow_up": "Obtain documented estimates and reconcile allowable direct charges with host services and overhead.",
+      "reviewed_on": "2026-12-03",
+      "source_id": null
+    },
+    {
+      "id": "FIN-12",
+      "category": "Financial planning",
+      "status": "calculation checked",
+      "claim": "Using the original staffing, salary, benefit and overhead assumptions, 3% annual compounded escalation yields $6,494,993; a 10% allowance on original non-payroll operations without escalation yields $6,109,180; applying both yields $6,573,890 over five years.",
+      "source": "UCTBS detailed five-year financial model",
+      "publication_date": "December 2026",
+      "locator": "Scenario table and calculator",
+      "url": "funding.html#financial-scenarios",
+      "website_locations": [
+        "funding.html#financial-scenarios"
+      ],
+      "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
+      "limitations": "Arithmetic on selected assumptions; no forecast, funding request or allowable-cost determination. Overhead is modeled on all direct costs; actual base varies.",
+      "follow_up": "Confirm actual costs, inflation assumptions, sponsor terms and reserve authority; use a separately validated cash-flow model.",
+      "reviewed_on": "2026-12-03",
+      "source_id": null
+    },
+    {
+      "id": "FIN-13",
+      "category": "Financial planning",
+      "status": "planning assumption",
+      "claim": "The proposed operating breakdown identifies conditional Academy, advisory participation, accessibility, technology stewardship and limited independent review allowances within the original envelope. Staff effort and local partner resources are accounted for separately from incremental cash expenses.",
+      "source": "UCTBS detailed five-year financial model",
+      "publication_date": "December 2026",
+      "locator": "Operating detail, coverage and validation matrix",
+      "url": "funding.html#financial-coverage",
+      "website_locations": [
+        "funding.html#financial-coverage",
+        "coaching-academy.html#academy-workload",
+        "our-model.html#advisory-council",
+        "resource-governance.html#release-gates"
+      ],
+      "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
+      "limitations": "No approved stipends, vendor, independent evaluation contract, Academy pilot or confirmed comprehensive cost coverage. Graduate appointment costs, major systems and cash-flow timing require further review.",
+      "follow_up": "Validate employer costs and operating quotes, clarify direct versus indirect charges and adjust scope or funding if necessary.",
       "reviewed_on": null,
       "source_id": null
     }
