@@ -1,0 +1,162 @@
+/* UCTBS brand refresh: white canvas, richer Utah-inspired accents.
+   Loaded after shared and page-specific styles. Print layouts remain unchanged. */
+@media screen {
+  :root {
+    --white:#ffffff;
+    --bg-soft:#f6f8f4;
+    --bg-sage:#eef3ed;
+    --bg-sand:#faf4e8;
+    --bg-clay:#f8eee8;
+    --forest:#3f5648;
+    --forest-dark:#2e4035;
+    --sage:#7f977a;
+    --sage-dark:#536d50;
+    --clay:#b47d5a;
+    --clay-dark:#8d4f39;
+    --honey:#d4b07a;
+    --ochre:#795522;
+    --ink:#24332b;
+    --muted:#58675d;
+    --line:#e3e9e2;
+    --shadow-soft:0 10px 30px rgba(39,60,45,.07);
+    --shadow-card:0 4px 18px rgba(39,60,45,.055);
+  }
+
+  /* Quiet, bright page surfaces; color belongs to individual components. */
+  html,body,main,main.interior,.proposal-home,.overview-page {
+    background:var(--white);
+  }
+  body {color:var(--ink);font-family:var(--font-body,"Aptos","Segoe UI",Arial,sans-serif)}
+  main.interior>section,.proposal-home>section,.overview-section {background:var(--white)}
+  main>section {border-bottom-color:var(--line)}
+  .overview-page>section.overview-next {border-bottom:0}
+  main>section>h1,main>section>h2,main>section>h3 {color:var(--forest)}
+  .lead {color:var(--ink)}
+  a {color:var(--forest-dark);text-decoration-color:var(--sage);text-underline-offset:4px}
+  a:hover {text-decoration-color:var(--clay-dark)}
+  .eyebrow,.proposal-brief-label,.interior .section-nav .section-nav-label {
+    color:var(--clay-dark);
+  }
+
+  /* Header: white wordmark area, warm status line, unmistakable active tab. */
+  .site-header,.brand-row,.nav-shell {background:var(--white)}
+  .site-header {box-shadow:0 2px 12px rgba(46,64,53,.045);border-bottom:1px solid var(--line)}
+  .site-header .status {background:var(--bg-sand);color:var(--ochre);border-bottom:1px solid #efe2ca}
+  .brand-live .brand-name-prefix,.brand-live .brand-name-main {color:var(--forest-dark)}
+  .brand-live .brand-wordmark small {color:var(--muted)}
+  .nav-shell nav a {color:var(--forest-dark);text-decoration:none;transition:color .16s ease,border-color .16s ease,background-color .16s ease}
+  .nav-shell nav a:hover {color:var(--clay-dark);border-bottom-color:var(--clay);text-decoration:none}
+  .nav-shell nav a.current,.nav-shell nav a[aria-current="page"] {color:var(--forest-dark);border-bottom-color:var(--clay-dark)}
+  .nav-shell nav a:focus-visible,.button:focus-visible,.overview-tabs button:focus-visible,
+  .uctbs-mobile-toggle:focus-visible,.proposal-detail>summary:focus-visible {
+    outline:3px solid var(--clay-dark);outline-offset:3px;
+  }
+
+  /* Three accents recur in the same order: sage, honey, clay. */
+  .overview-grid>article,.proposal-home .executive-stats>div,.proposal-home .home-pitch-services>article,
+  .executive-sheet .executive-stats>div,.proposal-portfolio-highlights>article {
+    --card-accent:var(--sage);--card-wash:var(--bg-sage);--card-ink:var(--sage-dark);
+    background:var(--card-wash);
+    border:1px solid color-mix(in srgb,var(--card-accent) 36%,white);
+    border-top:4px solid var(--card-accent);
+    border-radius:10px;
+    box-shadow:var(--shadow-card);
+  }
+  .overview-grid>article:nth-child(3n+2),.proposal-home .executive-stats>div:nth-child(3n+2),
+  .proposal-home .home-pitch-services>article:nth-child(3n+2),.executive-sheet .executive-stats>div:nth-child(3n+2),
+  .proposal-portfolio-highlights>article:nth-child(3n+2) {
+    --card-accent:var(--honey);--card-wash:var(--bg-sand);--card-ink:var(--ochre);
+  }
+  .overview-grid>article:nth-child(3n),.proposal-home .executive-stats>div:nth-child(3n),
+  .proposal-home .home-pitch-services>article:nth-child(3n),.executive-sheet .executive-stats>div:nth-child(3n),
+  .proposal-portfolio-highlights>article:nth-child(3n) {
+    --card-accent:var(--clay);--card-wash:var(--bg-clay);--card-ink:var(--clay-dark);
+  }
+  .overview-grid>article,.proposal-home .executive-stats>div,.proposal-home .home-pitch-services>article {
+    border-top-color:var(--card-accent);
+  }
+  .overview-grid .overview-stat,.proposal-home .executive-stats strong,.executive-sheet .executive-stats strong {
+    color:var(--card-ink);
+  }
+  .overview-grid h3,.home-pitch-services h3,.proposal-portfolio-highlights h3 {color:var(--forest-dark)}
+  .overview-grid p,.home-pitch-services p,.proposal-home .executive-stats p {color:var(--ink)}
+  .overview-grid .overview-leader {background:var(--card-wash)}
+  .overview-leader .eyebrow {color:var(--card-ink)}
+  .proposal-home .home-pitch-services>article {overflow:hidden;padding:0}
+  .pitch-card-copy {background:var(--card-wash)}
+  .overview-budget-total {color:var(--forest-dark);font-variant-numeric:tabular-nums}
+  .overview-flow>div {background:var(--bg-sage);border-color:var(--sage)}
+  .overview-flow>div:nth-child(2) {background:var(--bg-sand);border-color:var(--honey);color:var(--ochre)}
+  .overview-flow>div:nth-child(3) {background:var(--bg-clay);border-color:var(--clay);color:var(--clay-dark)}
+  .overview-flow>div:nth-child(4) {background:var(--bg-sand);border-color:var(--honey);color:var(--ochre)}
+  .overview-page .overview-flow>div:last-child {background:var(--forest);border-color:var(--forest);color:white}
+  .overview-flow>div {border-radius:7px}
+
+  /* Action and selection states use deep, readable brand colors. */
+  main .button, a.button {
+    background:var(--forest);color:white;border:1px solid var(--forest);
+    border-radius:999px;box-shadow:0 3px 10px rgba(39,60,45,.09);
+    transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease;
+  }
+  main .button:hover,a.button:hover {background:var(--clay-dark);border-color:var(--clay-dark);color:white;text-decoration:none}
+  main .button.secondary,a.button.secondary {background:white;color:var(--forest-dark);border-color:var(--sage-dark);box-shadow:none}
+  main .button.secondary:hover,a.button.secondary:hover {background:var(--bg-sage);color:var(--forest-dark);border-color:var(--forest)}
+  .overview-next .overview-detail-link {color:var(--clay-dark);text-decoration-color:var(--clay)}
+  .overview-explorer {background:white;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow-card)}
+  .overview-explorer .overview-tabs {background:var(--bg-soft);border-bottom:1px solid var(--line);padding:9px;gap:7px}
+  .overview-tabs button {background:white;border:1px solid #d7e0d3;border-radius:999px;color:var(--forest-dark);transition:background-color .16s ease,border-color .16s ease,color .16s ease}
+  .overview-tabs button:hover {background:var(--bg-sage);border-color:var(--sage-dark)}
+  .overview-tabs button[aria-selected="true"] {background:var(--forest);border-color:var(--forest);color:white}
+  .overview-panel {background:white}
+  .overview-panel h3 {color:var(--forest-dark)}
+  .overview-panel a {color:var(--clay-dark);text-decoration-color:var(--clay)}
+  .overview-panel:focus-visible {outline:2px solid var(--sage-dark);outline-offset:-3px}
+  main input[type="range"],main input[type="checkbox"],main input[type="radio"] {accent-color:var(--forest)}
+
+  /* Long-form pages and the document library use the same visual language. */
+  .proposal-brief,.proposal-detail,.case-explorer,.fund-calculator,.impact-explorer {
+    border-color:var(--line);border-radius:10px;background:white;
+    box-shadow:var(--shadow-card);
+  }
+  .proposal-brief-grid>div:nth-child(3n+2) {border-left-color:var(--honey)}
+  .proposal-brief-grid>div:nth-child(3n) {border-left-color:var(--clay)}
+  .proposal-detail>summary {color:var(--forest-dark)}
+  .proposal-detail>summary:hover,.proposal-detail[open]>summary {background:var(--bg-sage)}
+  .proposal-detail>summary:after {color:var(--clay-dark)}
+  .executive-ask,.note,.landing-note {background:var(--bg-sand);border-left-color:var(--honey)}
+  .packet-chapters a {padding-left:10px;padding-right:10px;border-radius:6px;transition:background-color .16s ease}
+  .packet-chapters a:hover {background:var(--bg-sage)}
+  .packet-chapters a>span:first-child {color:var(--clay-dark)}
+  .packet-chapters strong {color:var(--forest-dark)}
+  .page-travel a:hover {background:var(--bg-sand)}
+  .site-footer {background:var(--bg-soft);border-top:3px solid var(--sage)}
+  .site-footer strong {color:var(--forest-dark)}
+
+  /* Photographs get a subtle frame; logos, charts and diagrams do not. */
+  .pitch-hero-photo,.section-editorial-photo,.overview-page .overview-hero img {
+    border-radius:12px;box-shadow:var(--shadow-soft);
+  }
+  .pitch-card-photo {border-radius:0;box-shadow:none}
+}
+@media screen and (max-width:760px) {
+  .nav-shell {background:white}
+  .nav-shell.uctbs-enhanced .uctbs-mobile-toggle {color:var(--forest-dark)}
+  .nav-shell.uctbs-enhanced nav a.current,.nav-shell.uctbs-enhanced nav a[aria-current="page"] {
+    background:var(--bg-sage);border-bottom-color:var(--clay-dark);
+  }
+  .interior .section-nav.uctbs-enhanced {background:var(--bg-sand);border-color:#eadfcb}
+  .section-nav.uctbs-enhanced .uctbs-mobile-toggle {color:var(--forest-dark)}
+  .overview-grid>article,.proposal-home .executive-stats>div,.proposal-home .home-pitch-services>article {
+    border-top:1px solid color-mix(in srgb,var(--card-accent) 36%,white);
+    border-left:4px solid var(--card-accent);
+  }
+  .overview-tabs button {border-radius:8px}
+  .overview-flow>div {border-top:0;border-left:3px solid var(--sage)}
+  .overview-flow>div:nth-child(2),.overview-flow>div:nth-child(4) {border-left-color:var(--honey)}
+  .overview-flow>div:nth-child(3) {border-left-color:var(--clay)}
+  .overview-page .overview-flow>div:last-child {border-left-color:var(--forest)}
+  .pitch-hero-photo,.section-editorial-photo,.overview-page .overview-hero img {border-radius:9px}
+}
+@media (prefers-reduced-motion:reduce) {
+  .nav-shell nav a,.button,.overview-tabs button,.packet-chapters a {transition:none}
+}
