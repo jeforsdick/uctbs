@@ -57,6 +57,7 @@
   .executive-sheet .executive-stats>div,.proposal-portfolio-highlights>article {
     --card-accent:var(--sage);--card-wash:var(--bg-sage);--card-ink:var(--sage-dark);
     background:var(--card-wash);
+    border:1px solid var(--line);
     border:1px solid color-mix(in srgb,var(--card-accent) 36%,white);
     border-top:4px solid var(--card-accent);
     border-radius:10px;
@@ -159,4 +160,22 @@
 }
 @media (prefers-reduced-motion:reduce) {
   .nav-shell nav a,.button,.overview-tabs button,.packet-chapters a {transition:none}
+}
+
+/* Explicitly keep the shared accent sequence when legacy page rules set border colors. */
+@media screen {
+  .proposal-home .executive-stats>div:nth-child(3n),
+  .proposal-home .home-pitch-services>article:nth-child(3n),
+  .proposal-home .home-pitch-services>article:nth-child(3n+2),
+  .overview-grid>article:nth-child(3n),
+  .overview-grid>article:nth-child(3n+2) {
+    border-color:var(--line);border-top-color:var(--card-accent);
+  }
+}
+@media screen and (max-width:760px) {
+  .proposal-home .executive-stats>div:nth-child(n),
+  .proposal-home .home-pitch-services>article:nth-child(n),
+  .overview-grid>article:nth-child(n) {
+    border-color:var(--line);border-left-color:var(--card-accent);border-left-width:4px;
+  }
 }
