@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.8",
+  "version": "1.9",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -1731,6 +1731,46 @@
       "limitations": "No current data, approved prioritization policy, secure intake system or validated capacity model. Student-service obligations remain local; no crisis service or clinical treatment.",
       "follow_up": "Model staff hours and funded service units, agree on decision authority and response expectations, establish approved privacy and access procedures, and monitor equity.",
       "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-08",
+      "category": "Financial planning",
+      "status": "planning assumption",
+      "claim": "Illustrative specialist capacity assumes 44 net working weeks at 40 hours per week; Years 2–5 allocate 50% to booked service work, 20% to universal resources/learning, 10% each to aggregate research/evaluation, coordination/professional development and protected reserve. Year 1 has no scheduled partnership portfolio; directors and other support roles are excluded from regular bookable specialist hours.",
+      "source": "UCTBS proposed workload model",
+      "publication_date": "December 2026",
+      "locator": "Staff allocation, FTE capacity and role-specific safeguards",
+      "url": "funding.html#capacity-model",
+      "website_locations": [
+        "funding.html#capacity-model",
+        "proposed-team.html#growth",
+        "our-model.html#intake-operations"
+      ],
+      "population_or_scope": "Proposed specialist workforce and service operations.",
+      "limitations": "Planning assumptions only; no empirical productivity benchmark, approved work year, confirmed staffing or measured workload. Actual weekly availability, vacancies, travel, school calendars, role qualifications and host policies matter.",
+      "follow_up": "Validate net hours and allocation with the host and staff; collect pilot time and workload data and revise service commitments.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "FIN-09",
+      "category": "Financial planning",
+      "status": "calculation checked",
+      "claim": "Under the illustrative assumptions, annual bookable specialist hours for Years 1–5 are 0, 1,760, 3,520, 4,400 and 5,280. Year 2 example requires 776 behavior and 808 educational hours against 880 available for each role; Year 3 doubles the example workload. The model distinguishes role-specific limits and counts direct contact, preparation and travel once.",
+      "source": "UCTBS staffing scenario and proposed service-unit arithmetic",
+      "publication_date": "December 2026",
+      "locator": "Baseline capacity table, workload units, example portfolios and calculator",
+      "url": "funding.html#capacity-portfolios",
+      "website_locations": [
+        "funding.html#capacity-staffing",
+        "funding.html#capacity-portfolios",
+        "funding.html#capacity-calculator"
+      ],
+      "population_or_scope": "Illustrative annual workload for funded behavior and educational implementation specialists.",
+      "limitations": "Arithmetic check only; not confirmed delivery capacity, demand, cost per service or weekly feasibility. Example Year 2–3 counts align with existing illustrative ranges; Year 4–5 counts are not targets. No assumption of new revenue or budget changes.",
+      "follow_up": "Compare against pilot time records, actual hiring and school schedules. Check overlap between agreements and other offerings; calculate Academy workload separately.",
+      "reviewed_on": "2026-12-02",
       "source_id": null
     }
   ],
