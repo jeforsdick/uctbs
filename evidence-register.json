@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.6",
+  "version": "1.7",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -1649,6 +1649,47 @@
       "population_or_scope": "Proposed operational feedback, stakeholder consultation and annual public accountability.",
       "limitations": "No collected stakeholder feedback or established procedures. Privacy, conflicts, research approvals and institutional authority require review; proposed monitoring fields are not validated instruments.",
       "follow_up": "Establish approved feedback channels, log, review responsibilities, safeguards and feasible response schedules before launch.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "SERV-01",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "The proposed service catalog contains 15 illustrative offerings: five universal, six targeted and four intensive. Assistance intensity is separate from student support tiers. Foundational resources are free; other services depend on capacity, approved scope and funding.",
+      "source": "UCTBS proposed service catalog",
+      "publication_date": "December 2026",
+      "locator": "Service descriptions, audiences, access and delivery examples",
+      "url": "our-model.html#service-catalog",
+      "website_locations": [
+        "our-model.html#service-catalog",
+        "funding.html#phases",
+        "impact.html#assistance"
+      ],
+      "population_or_scope": "Proposed statewide K–12 resources, learning and implementation assistance for educators, school and LEA teams, and families.",
+      "limitations": "No established services, approved fees, capacity, participation or validated outcomes. Illustrative durations and formats are not commitments. Coaching Academy and research-stage tools require separate development and approval.",
+      "follow_up": "Confirm service needs, provider overlap, scope, staffing, eligibility and funding; model workload before setting service commitments.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "SERV-02",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Proposed targeted and intensive services include qualified interdisciplinary consultation, coaching, local capacity building and continued access after assistance is reduced. Progress indicators distinguish delivery, implementation, experience and educational outcomes.",
+      "source": "UCTBS proposed service delivery and safeguards",
+      "publication_date": "December 2026",
+      "locator": "Delivery roles, boundaries, practice areas and sustainability",
+      "url": "our-model.html#catalog-sustain",
+      "website_locations": [
+        "our-model.html#catalog-delivery",
+        "our-model.html#catalog-sustain",
+        "proposed-team.html#staffing",
+        "impact.html#assistance"
+      ],
+      "population_or_scope": "Future participating schools and LEAs, qualified staff and families.",
+      "limitations": "No approved professional scope, protocols, data access or service agreements. Required services and individual student decisions remain with responsible teams. No crisis dispatch or independent clinical treatment.",
+      "follow_up": "Develop referral and service matching, approved scope and safeguards, evaluation measures, workload units and re-entry process.",
       "reviewed_on": null,
       "source_id": null
     }
