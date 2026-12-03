@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.3",
+  "version": "1.4",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -873,20 +873,21 @@
     {
       "id": "HIST-03",
       "category": "Utah history",
-      "status": "pending",
-      "claim": "USBE/USU one-year agreement with $99,872 maximum, July 2024–June 2025.",
+      "status": "confirmed",
+      "claim": "USBE240082IAA provided on-demand school-staff behavior assistance through USU from July 1, 2024 to June 30, 2025, with a maximum payable amount of $99,872 and quarterly invoicing.",
       "source": "USBE240082IAA",
       "publication_date": "2024–25",
-      "locator": "Agreement p. 1 as cited",
-      "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf",
+      "locator": "Original agreement, PDF p. 1, §§ 1–4",
+      "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf#page=1",
       "website_locations": [
         "utah-story.html#investments",
-        "funding.html#funding-pathways"
+        "funding.html#funding-pathways",
+        "our-model.html#governance"
       ],
       "population_or_scope": "Specific state-university agreement.",
-      "limitations": "Ceiling only; renewal and actual spending unknown. Do not equate with USU-BEST.",
-      "follow_up": "Confirm contract dates, exact scope and ceiling.",
-      "reviewed_on": null,
+      "limitations": "Historical agreement ceiling, not verified spending, available funding, renewal or USU-BEST funding. No procurement or funding determination for UCTBS.",
+      "follow_up": "Consult USBE about present authority, funding and appropriate contracting or grant route.",
+      "reviewed_on": "2026-12-02",
       "source_id": "SRC-013"
     },
     {
@@ -1411,6 +1412,150 @@
       "follow_up": "Consult prospective partners; assess complementarity and operational feasibility.",
       "reviewed_on": null,
       "source_id": null
+    },
+    {
+      "id": "GOV-01",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "University of Utah sponsored projects may fund external service, instruction, training or research under formal agreements; authorized officials sign sponsored agreements.",
+      "source": "University of Utah Office of Sponsored Projects",
+      "publication_date": "Living guidance; accessed 2026-12-02",
+      "locator": "Sponsored project definition and signatory authority",
+      "url": "https://osp.utah.edu/policies/handbook/overview/sponsored-project.php",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "Potential hosted project or service initiative; formal host classification and agreement approval required.",
+      "follow_up": "Consult OSP, university leadership and USBE fiscal/legal offices.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-120"
+    },
+    {
+      "id": "GOV-02",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "University of Utah's formal UACI process ordinarily includes consultation, letter of intent, formal proposal, three-year initial authorization and review for first five-year continuing authorization.",
+      "source": "University of Utah Rule 6-001UACI",
+      "publication_date": "Effective July 1, 2021",
+      "locator": "Parts III.3–5",
+      "url": "https://regulations.utah.edu/academics/rules/r6-001uaci.php",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "University authorization is distinct from sponsor funding. A sponsored initiative cannot bypass applicable approval requirements.",
+      "follow_up": "Confirm classification and required approvals with the UACI Coordinating Committee.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-118"
+    },
+    {
+      "id": "GOV-03",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Formal UACI governance is faculty-led; external persons may advise but may not serve on its Governance Board. Primary and oversight administrator responsibilities are specified in the rule.",
+      "source": "University of Utah Rule 6-001UACI",
+      "publication_date": "Effective July 1, 2021",
+      "locator": "Part II.4 and II.6",
+      "url": "https://regulations.utah.edu/academics/rules/r6-001uaci.php",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "Specific to a formal University of Utah UACI, not all possible institutional homes.",
+      "follow_up": "If this path is selected, develop compliant charter and separate statewide advisory council.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-118"
+    },
+    {
+      "id": "GOV-04",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Under University of Utah Policy 6-001, UACIs ordinarily do not appoint faculty or offer credit-bearing courses directly; shared appointments and course arrangements require appropriate authorized units.",
+      "source": "University of Utah Policy 6-001",
+      "publication_date": "Revision 22, effective January 13, 2026",
+      "locator": "Part III.2.9",
+      "url": "https://regulations.utah.edu/academics/6-001.php",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "No approval of faculty effort, title, credit or credentialing for UCTBS.",
+      "follow_up": "Obtain department, college and applicable academic approvals.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-117"
+    },
+    {
+      "id": "GOV-05",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "University of Utah Policies 7-002 and 7-003 address inventions and copyright, including relevant employment, research, resource use and sponsor conditions.",
+      "source": "University of Utah Regulations Library",
+      "publication_date": "Policy 7-002 effective July 1, 2013; 7-003 effective May 14, 2001",
+      "locator": "Ownership and scope provisions in both policies",
+      "url": "https://regulations.utah.edu/research/7-002.html",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "No legal conclusion about any specific pre-existing or future UCTBS asset.",
+      "follow_up": "Obtain case-specific technology licensing, contract and permissions review.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-121"
+    },
+    {
+      "id": "GOV-06",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Utah Code §§ 11-13-202 and 11-13-206 describe approved joint public-agency undertakings and required agreement provisions, including duration, financing, withdrawal and termination.",
+      "source": "Utah Legislature · Interlocal Cooperation Act",
+      "publication_date": "§ 11-13-206 effective May 6, 2026",
+      "locator": "Official statute PDF page 1; Part 2 PDF p. 1",
+      "url": "https://le.utah.gov/xcode/Title11/Chapter13/C11-13-S206_2026050620260506.pdf#page=1",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "General statutory provisions, not determination that UCTBS or proposed parties qualify.",
+      "follow_up": "Seek legal review of applicable agency authority, agreement form and approvals.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-124"
+    },
+    {
+      "id": "GOV-07",
+      "category": "Evaluation & proposals",
+      "status": "confirmed",
+      "claim": "Federal 501(c)(3) exemption requires operation for exempt purposes and compliance with private benefit and political activity restrictions.",
+      "source": "Internal Revenue Service",
+      "publication_date": "Living guidance; accessed 2026-12-02",
+      "locator": "Exemption requirements for 501(c)(3) organizations",
+      "url": "https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "No independent nonprofit or tax-exempt status exists for UCTBS.",
+      "follow_up": "Consult legal and tax professionals if the nonprofit alternative becomes viable.",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-125"
+    },
+    {
+      "id": "GOV-08",
+      "category": "Evaluation & proposals",
+      "status": "planning assumption",
+      "claim": "Explore state-supported university administration first, with USBE-housed, shared-service and independent nonprofit alternatives; distinguish the funding partner, employer, governance, operational leadership and advisory roles.",
+      "source": "UCTBS proposed institutional options",
+      "publication_date": "December 2026",
+      "locator": "Governance comparison and founding agreement checklist",
+      "url": "our-model.html#governance",
+      "website_locations": [
+        "our-model.html#governance"
+      ],
+      "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
+      "limitations": "A proposed working direction, not institutional approval, a finalized decision or secured funding.",
+      "follow_up": "Consult co-directors and partners; compare expansion of existing services, costs, authority and capacity before choosing.",
+      "reviewed_on": null,
+      "source_id": null
     }
   ],
   "source_inventory": [
@@ -1641,17 +1786,20 @@
       "id": "SRC-013",
       "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf",
       "website_labels": [
-        "Agreement USBE240082IAA, p. 1"
+        "Agreement USBE240082IAA, p. 1",
+        "USBE240082IAA, original agreement"
       ],
       "pages": [
-        "utah-story.html"
+        "utah-story.html",
+        "our-model.html"
       ],
       "cited_urls": [
-        "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf"
+        "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf",
+        "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf#page=1"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "First PDF page inspected: service scope, performance dates, ceiling and invoicing terms."
     },
     {
       "id": "SRC-014",
@@ -2680,33 +2828,37 @@
       "id": "SRC-076",
       "url": "https://osp.utah.edu/policies/handbook/budget-development/indirect-costs.php",
       "website_labels": [
-        "State agreements and cost policy"
+        "State agreements and cost policy",
+        "University F&A cost guidance"
       ],
       "pages": [
-        "funding.html"
+        "funding.html",
+        "our-model.html"
       ],
       "cited_urls": [
         "https://osp.utah.edu/policies/handbook/budget-development/indirect-costs.php"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official OSP guidance checked; actual rate and cost base depend on sponsor and agreement."
     },
     {
       "id": "SRC-077",
       "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/published_agreements/USBE240082IAA",
       "website_labels": [
-        "Historical Utah agreement"
+        "Historical Utah agreement",
+        "USBE240082IAA, agreement record"
       ],
       "pages": [
-        "funding.html"
+        "funding.html",
+        "our-model.html"
       ],
       "cited_urls": [
         "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/published_agreements/USBE240082IAA"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official public record checked: agreement purpose and 2024–25 term."
     },
     {
       "id": "SRC-078",
@@ -3319,6 +3471,150 @@
       "status": "inspected",
       "reviewed_on": "2026-12-02",
       "review_note": "Official program page reviewed; current funded FTE, full budget and actual service availability require confirmation."
+    },
+    {
+      "id": "SRC-117",
+      "url": "https://regulations.utah.edu/academics/6-001.php",
+      "website_labels": [
+        "University of Utah Policy 6-001"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://regulations.utah.edu/academics/6-001.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Current revision 22, effective Jan. 13, 2026; centers/institutes and shared appointments."
+    },
+    {
+      "id": "SRC-118",
+      "url": "https://regulations.utah.edu/academics/rules/r6-001uaci.php",
+      "website_labels": [
+        "University of Utah Rule 6-001UACI"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://regulations.utah.edu/academics/rules/r6-001uaci.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official rule reviewed: classification, approvals, authorization phases, required governance and advisory roles."
+    },
+    {
+      "id": "SRC-119",
+      "url": "https://osp.utah.edu/policies/handbook/award-acceptance/signatory-authority.php",
+      "website_labels": [
+        "University sponsored project signatory authority"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://osp.utah.edu/policies/handbook/award-acceptance/signatory-authority.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official OSP guidance: institutional authority for sponsored agreements."
+    },
+    {
+      "id": "SRC-120",
+      "url": "https://osp.utah.edu/policies/handbook/overview/sponsored-project.php",
+      "website_labels": [
+        "University sponsored project definition"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://osp.utah.edu/policies/handbook/overview/sponsored-project.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official OSP description of external funded service, training and research agreements."
+    },
+    {
+      "id": "SRC-121",
+      "url": "https://regulations.utah.edu/research/7-002.html",
+      "website_labels": [
+        "University Policy 7-002"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://regulations.utah.edu/research/7-002.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official patents and inventions policy checked; specific asset ownership remains unresolved."
+    },
+    {
+      "id": "SRC-122",
+      "url": "https://regulations.utah.edu/research/7-003.html",
+      "website_labels": [
+        "University Policy 7-003"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://regulations.utah.edu/research/7-003.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official copyright policy checked; applicable policy and sponsor terms require individual review."
+    },
+    {
+      "id": "SRC-123",
+      "url": "https://le.utah.gov/xcode/Title11/Chapter13/C11-13-P2_1800010118000101.pdf",
+      "website_labels": [
+        "Utah Code § 11-13-202"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://le.utah.gov/xcode/Title11/Chapter13/C11-13-P2_1800010118000101.pdf#page=1"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official statute PDF page 1 inspected; joint undertaking authority and approvals."
+    },
+    {
+      "id": "SRC-124",
+      "url": "https://le.utah.gov/xcode/Title11/Chapter13/C11-13-S206_2026050620260506.pdf",
+      "website_labels": [
+        "Utah Code § 11-13-206"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://le.utah.gov/xcode/Title11/Chapter13/C11-13-S206_2026050620260506.pdf#page=1"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official statute PDF inspected; requirements effective May 6, 2026."
+    },
+    {
+      "id": "SRC-125",
+      "url": "https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations",
+      "website_labels": [
+        "IRS 501(c)(3) exemption requirements"
+      ],
+      "pages": [
+        "our-model.html"
+      ],
+      "cited_urls": [
+        "https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official IRS requirements reviewed; no entity or exemption established."
     }
   ]
 }
