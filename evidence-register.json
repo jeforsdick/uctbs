@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.0",
+  "version": "1.1",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -147,17 +147,18 @@
       "id": "UT-08",
       "category": "Utah needs",
       "status": "confirmed",
-      "claim": "Dedicated behavior staff averaged $591 per pupil in rural LEAs and $483 in urban LEAs ($108 difference).",
+      "claim": "Figure 28 mean behavior staffing cost per pupil: rural $591, urban $483 ($108 difference, about 22%); small $510, medium $581, large $466.",
       "source": "USBE / PCG, Behavior Landscape Analysis",
       "publication_date": "March 2025",
       "locator": "Figure 28, printed p. 32; PDF p. 33",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=33",
       "website_locations": [
-        "economic-impact.html#utah-expenditures"
+        "economic-impact.html#rural-staffing",
+        "our-model.html#collaboration"
       ],
-      "population_or_scope": "Staffing expenditure respondents; includes mental health and other designated roles.",
-      "limitations": "One specialized LEA excluded. Separate measure from Figure 29; does not prove that rural services are less efficient.",
-      "follow_up": "Approved next revision: add a distinct Figure 28 comparison to Economic Impact.",
+      "population_or_scope": "FY2024 staffing expenditure respondents; personnel whose primary roles support behavior, including designated mental health and other roles.",
+      "limitations": "One specialized LEA excluded. Survey averages; separate from Figure 29. No causal inference, efficiency ranking or projected savings.",
+      "follow_up": "Figure 28 comparison added. Use the needs assessment to investigate local staffing, travel and provider access.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-003"
     },
@@ -165,18 +166,18 @@
       "id": "UT-09",
       "category": "Utah needs",
       "status": "confirmed",
-      "claim": "LEAs reported barriers using restricted funds for general education professional learning; the report recommends more flexible allowable expenses.",
+      "claim": "LEA leaders described small-grant reporting burdens and restricted funding barriers to general education professional learning. The report recommends exploring flexibility for professional development, school climate and family engagement.",
       "source": "USBE / PCG, Behavior Landscape Analysis",
       "publication_date": "March 2025",
-      "locator": "Printed pp. 32 and 40; PDF pp. 33 and 41",
+      "locator": "Printed pp. 29–32 and 40; PDF pp. 30–33 and 41",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41",
       "website_locations": [
-        "funding.html#funding-pathways",
-        "economic-impact.html#utah-expenditures"
+        "funding.html#funding-eligibility",
+        "economic-impact.html#funding-barriers"
       ],
       "population_or_scope": "Responding LEAs and report recommendations.",
-      "limitations": "Report describes barriers and recommendations, not new spending authority.",
-      "follow_up": "Approved next revision: connect the finding to general education funding and verify funding eligibility separately.",
+      "limitations": "Historical respondent experiences and report recommendations; not new spending authority or proof all LEAs experience identical barriers.",
+      "follow_up": "Added the funding-design implications. Confirm award-specific eligibility and cost allocation with responsible officials.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-003"
     },
@@ -233,6 +234,24 @@
       "limitations": "Quote and remaining qualitative summaries need page-specific comparison.",
       "follow_up": "Check exact quote, source wording and sample context.",
       "reviewed_on": null,
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-13",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "Figure 27 reported restricted shares of funding amounts by source: designated state behavior/mental health 74%; other federal 63%; federal COVID relief 52%; other state 34%; local 12%; outside grants/donations 11%.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Figure 27, printed p. 31; PDF p. 32",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=32",
+      "website_locations": [
+        "economic-impact.html#funding-barriers"
+      ],
+      "population_or_scope": "November 2024 LEA survey; aggregate reported funding amounts across responding LEAs by source.",
+      "limitations": "Not percentages of LEAs, current statutory restrictions, or all statewide funds. COVID relief reflects historical funding.",
+      "follow_up": "Investigate current funding sources and eligibility in the planned needs assessment.",
+      "reviewed_on": "2026-12-02",
       "source_id": "SRC-003"
     },
     {
@@ -953,19 +972,20 @@
     {
       "id": "FIN-05",
       "category": "Financial planning",
-      "status": "pending",
-      "claim": "Certain IDEA reserved state funds may support allowable activities that benefit students with disabilities.",
-      "source": "34 CFR 300.704(b)(4), as cited on site",
-      "publication_date": "Current applicability to confirm",
-      "locator": "Federal regulation; link could not be opened in this review",
+      "status": "confirmed",
+      "claim": "34 CFR § 300.704(b)(4)(i), (iii) and (viii) lists eligible uses of IDEA Part B state-level reserved funds, including technical assistance/professional development, behavioral and mental health supports for children with disabilities, and capacity building to improve their outcomes.",
+      "source": "U.S. Department of Education, IDEA regulations",
+      "publication_date": "Official regulation page last modified July 7, 2017",
+      "locator": "34 CFR § 300.704(b)(4)(i), (iii), (viii)",
       "url": "https://sites.ed.gov/idea/regs/b/g/300.704/b/4",
       "website_locations": [
-        "funding.html#funding-pathways"
+        "funding.html#funding-pathways",
+        "funding.html#funding-eligibility"
       ],
-      "population_or_scope": "Eligible state-level IDEA activities.",
-      "limitations": "No legal or funding determination for UCTBS; do not assume permission for unrestricted general education activities.",
-      "follow_up": "Confirm current regulation, award restrictions, state authority and cost allocation with responsible officials.",
-      "reviewed_on": null,
+      "population_or_scope": "Funds reserved under § 300.704(b)(1); applicable authorized state-level activities.",
+      "limitations": "General regulatory provision verified, not an approval of UCTBS eligibility or an available Utah allocation. Applicable funding terms and state decisions still require review.",
+      "follow_up": "Confirm actual fund availability, eligible populations, institutional authority and cost allocation with state and fiscal officials.",
+      "reviewed_on": "2026-12-02",
       "source_id": "SRC-078"
     },
     {
@@ -1129,22 +1149,35 @@
         "USBE Behavior Landscape Analysis, recommendations, pp. 39–40",
         "Behavior Landscape Analysis, p. 40",
         "Behavior Landscape Analysis, printed p. 21",
-        "Read the recommendations, printed p. 40"
+        "Read the recommendations, printed p. 40",
+        "USBE/PCG, March 2025 · p. 33, Figure 29",
+        "USBE/PCG, March 2025 · Figure 28, printed p. 32",
+        "Funding and reporting challenges, printed pp. 30–32",
+        "Figure 27, printed p. 31",
+        "USBE/PCG recommendations · printed p. 40",
+        "2025 Landscape Analysis recommendations (printed p. 40)"
       ],
       "pages": [
         "evidence.html",
-        "utah-story.html"
+        "utah-story.html",
+        "economic-impact.html",
+        "funding.html",
+        "our-model.html"
       ],
       "cited_urls": [
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=16",
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=8",
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=22",
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=40",
-        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41"
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=33",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=31",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=32"
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-02",
-      "review_note": "Primary PDF pages examined"
+      "review_note": "Primary PDF pages examined, including Figures 27–28 and the funding and regional partnership recommendations."
     },
     {
       "id": "SRC-004",
@@ -2361,25 +2394,9 @@
       "cited_urls": [
         "https://sites.ed.gov/idea/regs/b/g/300.704/b/4"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
-    },
-    {
-      "id": "SRC-079",
-      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25.pdf",
-      "website_labels": [
-        "USBE/PCG Behavior Landscape Analysis, March 2025 · pp. 32–33, Figures 28–29"
-      ],
-      "pages": [
-        "economic-impact.html"
-      ],
-      "cited_urls": [
-        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25.pdf#page=34"
-      ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official Department of Education regulation text checked; project-specific eligibility and availability remain undetermined."
     },
     {
       "id": "SRC-080",
