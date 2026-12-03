@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "1.1",
+  "version": "1.2",
   "as_of": "2026-12-02",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of every external reference in the ten proposal content pages as retrieved on this date. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -767,18 +767,199 @@
       "id": "HIST-04",
       "category": "Utah history",
       "status": "pending",
-      "claim": "Existing state, university, regional, family and professional resources are available as described in Utah's Story.",
+      "claim": "Selected existing providers describe state guidance, technical assistance, university preparation, specialist services, regional supports, family services and professional learning. Actual availability and capacity require provider consultation.",
       "source": "Official provider pages",
       "publication_date": "Dates vary",
       "locator": "See source inventory",
       "url": "utah-story.html#existing",
       "website_locations": [
         "utah-story.html#existing",
+        "utah-story.html#provider-comparison",
         "our-model.html#collaboration"
       ],
       "population_or_scope": "Selected provider descriptions.",
-      "limitations": "Availability, eligibility, reach, pricing and partnerships may change.",
-      "follow_up": "Complete Utah provider inventory and consult providers directly.",
+      "limitations": "Official descriptions do not establish statewide availability, effectiveness, partnerships or unmet demand. The full provider inventory is not yet complete.",
+      "follow_up": "Preliminary provider comparison added. Verify access, costs, service volume and capacity directly; consult other Utah universities, local networks and providers not included.",
+      "reviewed_on": null,
+      "source_id": null
+    },
+    {
+      "id": "PROV-01",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "USBE Behavior Support Program: Behavior resource hub, LRBI and safety guidance, foundational behavior and de-escalation training, newsletters, and LEA requests for professional learning and technical assistance.",
+      "source": "USBE Behavior Support Program · Behavior Support Program",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "Behavior Support Program; Prevention professional learning",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/behaviorsupport",
+      "website_locations": [
+        "utah-story.html#prov-01"
+      ],
+      "population_or_scope": "Public resources; courses and scheduled training; LEAs request support through the USBE Learning Portal. Fees, availability and response times vary or need confirmation.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "What assistance is currently available by tier, population and intensity? How should requests be coordinated?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-014"
+    },
+    {
+      "id": "PROV-02",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Utah Multi-Tiered System of Supports (UMTSS): Leadership and implementation team support, coaching and infrastructure tools; Canvas courses on behavior, instruction, professional learning and data-based decisions.",
+      "source": "Utah Multi-Tiered System of Supports (UMTSS) · UMTSS overview and courses",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "UMTSS overview and courses",
+      "url": "https://schools.utah.gov/curr/umtss",
+      "website_locations": [
+        "utah-story.html#prov-02"
+      ],
+      "population_or_scope": "Utah LEAs and schools; online course enrollment and published implementation resources. Current individualized coaching capacity and terms need confirmation.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "Which ongoing services are staffed now, and where would additional specialized behavior capacity be useful?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-010"
+    },
+    {
+      "id": "PROV-03",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "USU-BEST · Center for the School of the Future: In-person and virtual consultation, observations, coaching and implementation support; FBA/BIP development, schoolwide Tier 1–3 systems analysis, staff and family training, and policy assistance.",
+      "source": "USU-BEST · Center for the School of the Future · USU-BEST service description",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "USU-BEST service description",
+      "url": "https://cehhs.usu.edu/csf/bsct/usu-best",
+      "website_locations": [
+        "utah-story.html#prov-03"
+      ],
+      "population_or_scope": "Utah K–12 leaders, staff, specialists and families. Published as a fee-for-service offering with a request assistance pathway; exact prices and available capacity not established here.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "What are the service rates, current staffing, geographic reach, referral volume and opportunities for state-sponsored access?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-015"
+    },
+    {
+      "id": "PROV-04",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Regional Education Service Agencies (RESAs): NUES, CUES, SEDC and SESC coordinate services for rural schools. Services vary by region; published examples include professional development, special education and student support. NUES specifically lists behavior consultation, assessments, technician supervision and training.",
+      "source": "Regional Education Service Agencies (RESAs) · Regional agency directory and services",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "Regional agency directory and services; NUES behavior analysis services",
+      "url": "https://mynues.org/about-nues/regional-education-service-agencies/",
+      "website_locations": [
+        "utah-story.html#prov-04"
+      ],
+      "population_or_scope": "Regional member districts and charter schools; NUES describes limited assistance outside its region when available. Request and pricing arrangements differ and need confirmation.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "What behavioral personnel and services are available in each region, what does local demand exceed, and which costs could be shared?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-017"
+    },
+    {
+      "id": "PROV-05",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "University of Utah · Special Education and university partners: The University of Utah offers graduate special education and ABA preparation, including coursework and applied experiences. Its College of Education describes existing school and community engagement projects.",
+      "source": "University of Utah · Special Education and university partners · Applied Behavior Analysis graduate program",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "Applied Behavior Analysis graduate program; College of Education community engagement",
+      "url": "https://special-ed.utah.edu/graduate/grad-specializations/grad-aba.php",
+      "website_locations": [
+        "utah-story.html#prov-05"
+      ],
+      "population_or_scope": "University admissions and coursework requirements; field placements and collaborative projects subject to agreements. Other universities' offerings require individual review.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "Which university partners have relevant faculty, training and research capacity, and what institutional arrangements are feasible?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-098"
+    },
+    {
+      "id": "PROV-06",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Utah School Mental Health Collaborative (USMHC): School mental health infrastructure across tiers, screening and decision support, links to assessment and care, school-team training, consultation and implementation assistance, and family/community engagement.",
+      "source": "Utah School Mental Health Collaborative (USMHC) · Collaborative overview and service model",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "Collaborative overview and service model",
+      "url": "https://utahsmhc.org/usmhc-introduction",
+      "website_locations": [
+        "utah-story.html#prov-06"
+      ],
+      "population_or_scope": "School and community partnerships across Utah. The Collaborative provides a contact pathway; eligibility, cost and current service capacity need confirmation.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "Where are behavior and mental health supports already integrated? What complementary services and handoffs would be useful?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-018"
+    },
+    {
+      "id": "PROV-07",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Utah Parent Center · Parent Training and Information Project: Statewide family-centered consultation, special education and disability information, workshops, communication and advocacy support.",
+      "source": "Utah Parent Center · Parent Training and Information Project · PTI program and consultations",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "PTI program and consultations; Training and workshops",
+      "url": "https://utahparentcenter.org/program/pti/",
+      "website_locations": [
+        "utah-story.html#prov-07"
+      ],
+      "population_or_scope": "Families of children and youth with disabilities statewide; free, confidential individual consultations, primarily by phone. Training is also available to educators and other professionals.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "What resources already address behavior and LRBI, and what additional family-school learning opportunities would be useful?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-020"
+    },
+    {
+      "id": "PROV-08",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Utah Association for Behavior Analysis (UtABA): Professional development, continuing education, networking, conferences and professional advocacy.",
+      "source": "Utah Association for Behavior Analysis (UtABA) · UtABA overview",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "UtABA overview; Education and networking",
+      "url": "https://www.ut-aba.org/",
+      "website_locations": [
+        "utah-story.html#prov-08"
+      ],
+      "population_or_scope": "Association events and membership; some webinars and CE credits are free for members. Other registration terms vary.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "What school-based learning opportunities already exist, and which audiences or topics could benefit from complementary programming?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-019"
+    },
+    {
+      "id": "PROV-09",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Center on PBIS · national resource and Utah coordinator network: Free PBIS briefs, assessments and tools; a continuum of technical assistance for state and local education agencies; published state coordinator and partner network.",
+      "source": "Center on PBIS · national resource and Utah coordinator network · National Center on PBIS overview",
+      "publication_date": "Living official webpage; accessed 2026-12-02",
+      "locator": "National Center on PBIS overview; State coordinator network",
+      "url": "https://www.pbis.org/about/about",
+      "website_locations": [
+        "utah-story.html#prov-09"
+      ],
+      "population_or_scope": "Public online materials and national technical assistance pathways. Utah-specific service availability and arrangements need direct confirmation.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "How should national, state and local technical assistance be coordinated? What Utah-specific implementation needs remain?",
+      "reviewed_on": "2026-12-02",
+      "source_id": "SRC-101"
+    },
+    {
+      "id": "PROV-10",
+      "category": "Utah history",
+      "status": "pending",
+      "claim": "Local education agencies · districts and charter schools: Existing district and school teams provide services and make local educational decisions. Selected public records illustrate behavior staffing, negotiated commitments and school-level investments.",
+      "source": "Local education agencies · districts and charter schools · Selected Utah district and school initiatives",
+      "publication_date": "Dates vary",
+      "locator": "Selected Utah district and school initiatives; Granite investment",
+      "url": "economic-impact.html#local-initiatives",
+      "website_locations": [
+        "utah-story.html#prov-10"
+      ],
+      "population_or_scope": "Local processes, service eligibility, staffing and availability differ by LEA. See the selected examples on Economic Impact; a statewide inventory is not yet complete.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "follow_up": "Which services and capacities exist within each LEA, which schools can access them, and where is additional support requested?",
       "reviewed_on": null,
       "source_id": null
     },
@@ -1285,7 +1466,8 @@
       "url": "https://schools.utah.gov/curr/umtss",
       "website_labels": [
         "Utah Multi-Tiered System of Supports (UMTSS)",
-        "UMTSS"
+        "UMTSS",
+        "UMTSS overview and courses"
       ],
       "pages": [
         "utah-story.html"
@@ -1293,9 +1475,9 @@
       "cited_urls": [
         "https://schools.utah.gov/curr/umtss"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-011",
@@ -1350,7 +1532,8 @@
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/behaviorsupport",
       "website_labels": [
         "USBE Behavior Support",
-        "Behavior Support"
+        "Behavior Support",
+        "Behavior Support Program"
       ],
       "pages": [
         "utah-story.html"
@@ -1358,15 +1541,16 @@
       "cited_urls": [
         "https://schools.utah.gov/studentservices/_studentservicesprograms/behaviorsupport"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-015",
       "url": "https://cehhs.usu.edu/csf/bsct/usu-best",
       "website_labels": [
-        "USU-BEST"
+        "USU-BEST",
+        "USU-BEST service description"
       ],
       "pages": [
         "utah-story.html"
@@ -1374,15 +1558,16 @@
       "cited_urls": [
         "https://cehhs.usu.edu/csf/bsct/usu-best"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-016",
       "url": "https://education.utah.edu/community-engagement/",
       "website_labels": [
-        "University of Utah community engagement"
+        "University of Utah community engagement",
+        "College of Education community engagement"
       ],
       "pages": [
         "utah-story.html"
@@ -1390,15 +1575,16 @@
       "cited_urls": [
         "https://education.utah.edu/community-engagement/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-017",
       "url": "https://mynues.org/about-nues/regional-education-service-agencies/",
       "website_labels": [
-        "Regional education service agencies"
+        "Regional education service agencies",
+        "Regional agency directory and services"
       ],
       "pages": [
         "utah-story.html"
@@ -1406,15 +1592,16 @@
       "cited_urls": [
         "https://mynues.org/about-nues/regional-education-service-agencies/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-018",
       "url": "https://utahsmhc.org/usmhc-introduction",
       "website_labels": [
-        "Collaborative overview"
+        "Collaborative overview",
+        "Collaborative overview and service model"
       ],
       "pages": [
         "utah-story.html"
@@ -1422,15 +1609,16 @@
       "cited_urls": [
         "https://utahsmhc.org/usmhc-introduction"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-019",
       "url": "https://www.ut-aba.org/",
       "website_labels": [
-        "UtABA"
+        "UtABA",
+        "UtABA overview"
       ],
       "pages": [
         "utah-story.html"
@@ -1438,15 +1626,16 @@
       "cited_urls": [
         "https://www.ut-aba.org/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-020",
       "url": "https://utahparentcenter.org/program/pti/",
       "website_labels": [
-        "Utah Parent Center"
+        "Utah Parent Center",
+        "PTI program and consultations"
       ],
       "pages": [
         "utah-story.html"
@@ -1454,9 +1643,9 @@
       "cited_urls": [
         "https://utahparentcenter.org/program/pti/"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-021",
@@ -1473,9 +1662,9 @@
       "cited_urls": [
         "https://www.pbis.org/about/pbis-state-coordinators"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     },
     {
       "id": "SRC-022",
@@ -2655,6 +2844,102 @@
       "status": "inspected",
       "reviewed_on": "2026-12-02",
       "review_note": "Resource description examined"
+    },
+    {
+      "id": "SRC-096",
+      "url": "https://schools.utah.gov/prevention/preventionprofessionallearning",
+      "website_labels": [
+        "Prevention professional learning"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://schools.utah.gov/prevention/preventionprofessionallearning"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+    },
+    {
+      "id": "SRC-097",
+      "url": "https://mynues.org/services/behavior-analysis/",
+      "website_labels": [
+        "NUES behavior analysis services"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://mynues.org/services/behavior-analysis/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+    },
+    {
+      "id": "SRC-098",
+      "url": "https://special-ed.utah.edu/graduate/grad-specializations/grad-aba.php",
+      "website_labels": [
+        "Applied Behavior Analysis graduate program"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://special-ed.utah.edu/graduate/grad-specializations/grad-aba.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+    },
+    {
+      "id": "SRC-099",
+      "url": "https://utahparentcenter.org/training/",
+      "website_labels": [
+        "Training and workshops"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://utahparentcenter.org/training/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+    },
+    {
+      "id": "SRC-100",
+      "url": "https://www.ut-aba.org/events",
+      "website_labels": [
+        "Education and networking"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.ut-aba.org/events"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+    },
+    {
+      "id": "SRC-101",
+      "url": "https://www.pbis.org/about/about",
+      "website_labels": [
+        "National Center on PBIS overview"
+      ],
+      "pages": [
+        "utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.pbis.org/about/about"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-02",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
     }
   ]
 }
