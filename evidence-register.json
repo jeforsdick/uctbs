@@ -1,7 +1,7 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.2",
-  "as_of": "2026-12-03",
+  "version": "2.3",
+  "as_of": "2026-12-04",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
     "confirmed": "Specified claim checked against primary document, official resource, or published abstract on the review date. Not a full methodological appraisal.",
@@ -21,14 +21,15 @@
       "locator": "Printed p. 15; PDF p. 16",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=16",
       "website_locations": [
-        "index.html#why-utah",
+        "index.html#two-minute-summary",
         "executive-summary.html",
-        "evidence.html#utah"
+        "evidence.html#utah",
+        "detail-evidence.html#utah"
       ],
       "population_or_scope": "Responding Utah LEA leaders; behavior and mental health.",
       "limitations": "Survey respondents, not a statewide census or a behavior-only measure.",
       "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-003"
     },
     {
@@ -41,14 +42,15 @@
       "locator": "Printed p. 21; PDF p. 22",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=22",
       "website_locations": [
-        "index.html#why-utah",
+        "index.html#two-minute-summary",
         "executive-summary.html",
-        "evidence.html#utah"
+        "evidence.html#utah",
+        "detail-evidence.html#utah"
       ],
       "population_or_scope": "Responding LEAs; behavior and mental health.",
       "limitations": "Do not treat as a percentage of all Utah educators.",
       "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-003"
     },
     {
@@ -67,7 +69,7 @@
       "population_or_scope": "LEA respondents to partnership questions.",
       "limitations": "Counts do not establish effectiveness, accessibility or lack of coordination.",
       "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-003"
     },
     {
@@ -86,7 +88,7 @@
       "population_or_scope": "Recommendations of the commissioned report.",
       "limitations": "Not an endorsement of UCTBS or proof that a new center is necessary.",
       "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-003"
     },
     {
@@ -191,13 +193,13 @@
       "locator": "Figure 8, p. 16; participants pp. 6–7",
       "url": "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=16",
       "website_locations": [
-        "evidence.html#retention",
-        "economic-impact.html#evidence"
+        "evidence.html#utah",
+        "detail-evidence.html#retention"
       ],
       "population_or_scope": "1,383 valid responses across the report, from departures July 1, 2024–July 31, 2025; Figure 8 item respondents.",
       "limitations": "Not percentages of all Utah educators; departures include transfers between LEAs. Does not establish causation by behavior.",
       "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-004"
     },
     {
@@ -233,7 +235,7 @@
       "population_or_scope": "Survey and focus group participants.",
       "limitations": "Quote and remaining qualitative summaries need page-specific comparison.",
       "follow_up": "Check exact quote, source wording and sample context.",
-      "reviewed_on": null,
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-003"
     },
     {
@@ -920,12 +922,13 @@
       "locator": "Behavior Support Program; Prevention professional learning",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/behaviorsupport",
       "website_locations": [
-        "utah-story.html#prov-01"
+        "detail-utah-story.html#prov-01",
+        "utah-story.html#existing-services"
       ],
       "population_or_scope": "Public resources; courses and scheduled training; LEAs request support through the USBE Learning Portal. Fees, availability and response times vary or need confirmation.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
       "follow_up": "What assistance is currently available by tier, population and intensity? How should requests be coordinated?",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-014"
     },
     {
@@ -938,12 +941,13 @@
       "locator": "UMTSS overview and courses",
       "url": "https://schools.utah.gov/curr/umtss",
       "website_locations": [
-        "utah-story.html#prov-02"
+        "detail-utah-story.html#prov-02",
+        "utah-story.html#existing-services"
       ],
       "population_or_scope": "Utah LEAs and schools; online course enrollment and published implementation resources. Current individualized coaching capacity and terms need confirmation.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
       "follow_up": "Which ongoing services are staffed now, and where would additional specialized behavior capacity be useful?",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-010"
     },
     {
@@ -956,12 +960,13 @@
       "locator": "USU-BEST service description",
       "url": "https://cehhs.usu.edu/csf/bsct/usu-best",
       "website_locations": [
-        "utah-story.html#prov-03"
+        "detail-utah-story.html#prov-03",
+        "utah-story.html#existing-services"
       ],
       "population_or_scope": "Utah K–12 leaders, staff, specialists and families. Published as a fee-for-service offering with a request assistance pathway; exact prices and available capacity not established here.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
       "follow_up": "What are the service rates, current staffing, geographic reach, referral volume and opportunities for state-sponsored access?",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-015"
     },
     {
@@ -1028,12 +1033,13 @@
       "locator": "PTI program and consultations; Training and workshops",
       "url": "https://utahparentcenter.org/program/pti/",
       "website_locations": [
-        "utah-story.html#prov-07"
+        "detail-utah-story.html#prov-07",
+        "utah-story.html#existing-services"
       ],
       "population_or_scope": "Families of children and youth with disabilities statewide; free, confidential individual consultations, primarily by phone. Training is also available to educators and other professionals.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
       "follow_up": "What resources already address behavior and LRBI, and what additional family-school learning opportunities would be useful?",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-020"
     },
     {
@@ -1064,12 +1070,13 @@
       "locator": "National Center on PBIS overview; State coordinator network",
       "url": "https://www.pbis.org/about/about",
       "website_locations": [
-        "utah-story.html#prov-09"
+        "detail-utah-story.html#prov-09",
+        "utah-story.html#existing-services"
       ],
       "population_or_scope": "Public online materials and national technical assistance pathways. Utah-specific service availability and arrangements need direct confirmation.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
       "follow_up": "How should national, state and local technical assistance be coordinated? What Utah-specific implementation needs remain?",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-101"
     },
     {
@@ -2111,6 +2118,179 @@
       "follow_up": "Validate employer costs and operating quotes, clarify direct versus indirect charges and adjust scope or funding if necessary.",
       "reviewed_on": null,
       "source_id": null
+    },
+    {
+      "id": "UT-14",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "63 LEA responses, 56 complete; 40.4% overall response rate. District 75.6%, charter 27.5%.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed p. 6, Figure 1",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=7",
+      "website_locations": [
+        "evidence.html#utah",
+        "detail-evidence.html#utah"
+      ],
+      "population_or_scope": "November 2024 LEA survey.",
+      "limitations": "Participation varies; item denominators differ. Not statewide census.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-15",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "51% of urban and 33% of rural respondents agreed suitable community behavior providers were geographically accessible.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed p. 23, Figure 18",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=24",
+      "website_locations": [
+        "evidence.html#access",
+        "detail-evidence.html#rural-access"
+      ],
+      "population_or_scope": "Responding LEAs; agree/strongly agree.",
+      "limitations": "Perceived community provider access, not coaching or all Utah LEAs.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-16",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "39% overall, 46% urban, 29% rural agreed needed community behavior services were available in a timely manner.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed pp. 23–24, Figure 19",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=25",
+      "website_locations": [
+        "evidence.html#access",
+        "detail-evidence.html#rural-access"
+      ],
+      "population_or_scope": "Responding LEAs; agree/strongly agree.",
+      "limitations": "No measured wait times; not specific to coaching.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "UT-17",
+      "category": "Utah needs",
+      "status": "confirmed",
+      "claim": "Report recommends strengthening local point personnel, professional learning, workforce pathways, monitoring and regional/university partnerships.",
+      "source": "USBE / PCG, Behavior Landscape Analysis",
+      "publication_date": "March 2025",
+      "locator": "Printed pp. 39–40",
+      "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=40",
+      "website_locations": [
+        "utah-story.html",
+        "executive-summary.html"
+      ],
+      "population_or_scope": "Commissioned report recommendations.",
+      "limitations": "Not an approved UCTBS plan or state endorsement.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-003"
+    },
+    {
+      "id": "RES-10",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Among 3,011 schools, the largest differences in sustained schoolwide PBIS fidelity were at the state level.",
+      "source": "McIntosh et al., Predictors of Sustained Implementation of School-Wide PBIS",
+      "publication_date": "2016",
+      "locator": "Published abstract",
+      "url": "https://doi.org/10.1177/1098300715599737",
+      "website_locations": [
+        "evidence.html#why-sustain",
+        "detail-evidence.html#sustainability-research",
+        "proposed-team.html"
+      ],
+      "population_or_scope": "Multilevel extant data on PBIS schools.",
+      "limitations": "Observational; does not establish which statewide organization causes improvement.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-136"
+    },
+    {
+      "id": "RES-11",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Three-year prospective study: early fidelity, team data use and district adoption predicted sustained Tier 1 implementation.",
+      "source": "McIntosh et al., Factors Predicting Sustained Implementation of a Universal Behavior Support Framework",
+      "publication_date": "2018",
+      "locator": "Published abstract",
+      "url": "https://doi.org/10.3102/0013189X18776975",
+      "website_locations": [
+        "evidence.html#why-sustain",
+        "detail-evidence.html#sustainability-research",
+        "proposed-team.html"
+      ],
+      "population_or_scope": "860 schools across 14 states.",
+      "limitations": "Predictive, not causal; Tier 1 focus.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-137"
+    },
+    {
+      "id": "RES-12",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Behavior support training meta-analysis identified 49 single-case studies; 33 designs met WWC standards with or without reservations.",
+      "source": "Samudre et al., A Meta-Analysis on Behavioral Support Training and General Education Teacher Implementation",
+      "publication_date": "2024 (online 2023)",
+      "locator": "Published abstract",
+      "url": "https://doi.org/10.1177/00144029231172175",
+      "website_locations": [
+        "evidence.html#why-sustain",
+        "detail-evidence.html#research"
+      ],
+      "population_or_scope": "General education teacher implementation studies.",
+      "limitations": "No pooled effect claimed here; not Center-scale evidence.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-138"
+    },
+    {
+      "id": "RES-13",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Meta-analysis of 17 studies found positive generalization outcomes; in-context training and behavioral skills training contributed to generalization.",
+      "source": "LaBrot et al., School-based consultation and coaching for promoting teachers’ generalized outcomes",
+      "publication_date": "2024",
+      "locator": "Published abstract",
+      "url": "https://doi.org/10.1016/j.jsp.2024.101379",
+      "website_locations": [
+        "evidence.html#why-sustain",
+        "detail-evidence.html#research"
+      ],
+      "population_or_scope": "School-based consultation and coaching studies.",
+      "limitations": "Heterogeneous studies; not evidence of statewide costs or impact.",
+      "follow_up": "",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-139"
+    },
+    {
+      "id": "PROV-11",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "NUES lists behavior analysis and educator coaching among regional services.",
+      "source": "NUES official services page",
+      "publication_date": "Living webpage",
+      "locator": "Services overview",
+      "url": "https://www.nucenter.org/services/",
+      "website_locations": [
+        "utah-story.html#existing-services",
+        "detail-utah-story.html#provider-comparison"
+      ],
+      "population_or_scope": "NUES member school districts and charters.",
+      "limitations": "Actual staffing, availability, access and costs not established.",
+      "follow_up": "Contact NUES and other regional providers during needs assessment.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-140"
     }
   ],
   "source_inventory": [
@@ -2169,7 +2349,9 @@
         "utah-story.html",
         "economic-impact.html",
         "funding.html",
-        "our-model.html"
+        "our-model.html",
+        "detail-evidence.html",
+        "executive-summary.html"
       ],
       "cited_urls": [
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=16",
@@ -2180,11 +2362,14 @@
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=33",
         "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=31",
-        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=32"
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=32",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=7",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=24",
+        "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=25"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Primary PDF pages examined, including Figures 27–28 and the funding and regional partnership recommendations."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Primary PDF pages examined, including Figures 27–28 and the funding and regional partnership recommendations. Targeted recheck on December 4, 2026; see pitch-evidence-review.md for scope."
     },
     {
       "id": "SRC-004",
@@ -2204,8 +2389,8 @@
         "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=15"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Primary PDF pages examined"
+      "reviewed_on": "2026-12-04",
+      "review_note": "Primary PDF pages examined Targeted recheck on December 4, 2026; see pitch-evidence-review.md for scope."
     },
     {
       "id": "SRC-005",
@@ -2306,8 +2491,8 @@
         "https://schools.utah.gov/curr/umtss"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation. Targeted recheck on December 4, 2026; see pitch-evidence-review.md for scope."
     },
     {
       "id": "SRC-011",
@@ -2375,8 +2560,8 @@
         "https://schools.utah.gov/studentservices/_studentservicesprograms/behaviorsupport"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation. Targeted recheck on December 4, 2026; see pitch-evidence-review.md for scope."
     },
     {
       "id": "SRC-015",
@@ -2392,8 +2577,8 @@
         "https://cehhs.usu.edu/csf/bsct/usu-best"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation. Targeted recheck on December 4, 2026; see pitch-evidence-review.md for scope."
     },
     {
       "id": "SRC-016",
@@ -2496,8 +2681,8 @@
         "https://www.pbis.org/about/pbis-state-coordinators"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation. Targeted recheck on December 4, 2026; see pitch-evidence-review.md for scope."
     },
     {
       "id": "SRC-022",
@@ -3756,8 +3941,8 @@
         "https://utahparentcenter.org/training/"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official program or provider description reviewed for the selected comparison. Actual service capacity, costs and current availability require direct confirmation. Targeted recheck on December 4, 2026; see pitch-evidence-review.md for scope."
     },
     {
       "id": "SRC-100",
@@ -4340,6 +4525,93 @@
       "status": "inspected",
       "reviewed_on": "2026-12-03",
       "review_note": "Official current first-steps guidance reviewed; WCAG 2.1 AA technical standard, vendor-provided services and automated/manual testing. Applicability and deadlines require host review."
+    },
+    {
+      "id": "SRC-136",
+      "url": "https://doi.org/10.1177/1098300715599737",
+      "website_labels": [
+        "McIntosh et al. (2016)"
+      ],
+      "pages": [
+        "evidence.html",
+        "detail-evidence.html",
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/1098300715599737"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract: multilevel analysis of 3,011 schools; greatest differences in sustained fidelity at state level. Observational."
+    },
+    {
+      "id": "SRC-137",
+      "url": "https://doi.org/10.3102/0013189X18776975",
+      "website_labels": [
+        "McIntosh et al. (2018)"
+      ],
+      "pages": [
+        "evidence.html",
+        "detail-evidence.html",
+        "proposed-team.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.3102/0013189X18776975"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract: three-year prospective study, 860 schools in 14 states; predictive associations, not causal comparisons."
+    },
+    {
+      "id": "SRC-138",
+      "url": "https://doi.org/10.1177/00144029231172175",
+      "website_labels": [
+        "Samudre et al. (2024)"
+      ],
+      "pages": [
+        "evidence.html",
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/00144029231172175"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract: 49 single-case studies; 33 designs meeting WWC standards with or without reservations. Online 2023, issue 2024."
+    },
+    {
+      "id": "SRC-139",
+      "url": "https://doi.org/10.1016/j.jsp.2024.101379",
+      "website_labels": [
+        "LaBrot et al. (2024)"
+      ],
+      "pages": [
+        "evidence.html",
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1016/j.jsp.2024.101379"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "PubMed abstract and author order reviewed; 17 studies, positive generalization outcomes. DOI and PMID 39645339."
+    },
+    {
+      "id": "SRC-140",
+      "url": "https://www.nucenter.org/services/",
+      "website_labels": [
+        "NUES official services"
+      ],
+      "pages": [
+        "utah-story.html",
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.nucenter.org/services/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Current provider page lists behavior analysis and educator coaching. Actual capacity and terms unverified."
     }
   ]
 }
