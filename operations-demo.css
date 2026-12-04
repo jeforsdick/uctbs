@@ -114,3 +114,18 @@
 .staff-form .form-grid{align-items:start}
 .staff-form .form-grid label{min-width:0;overflow-wrap:anywhere}
 .context-group>summary .tag{display:inline-block;margin-left:6px;white-space:normal;max-width:100%;font-size:11px}
+
+/* Financial scenario planning; annual person-hours and hypothetical funds. */
+#finance-form input[type=number]{display:block;width:100%;min-height:44px;margin-top:5px;padding:8px;border:1px solid #b8c2b6;border-radius:4px;background:white;color:var(--ink);font:inherit;min-width:0}
+#finance-form .form-grid label{min-width:0;overflow-wrap:anywhere}
+.finance-units{min-width:640px}
+.finance-units th[scope=row]{text-align:left;min-width:200px;font-size:13px}
+.finance-units th[scope=row] small{display:block;font-weight:400;color:var(--muted);margin-top:3px}
+#finance-form .finance-units input[type=number]{width:76px;min-width:70px;min-height:38px;margin:0;padding:6px}
+.finance-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.finance-metrics strong{font-size:clamp(19px,3vw,28px);overflow-wrap:anywhere}
+.finance-role{padding:14px 0;border-bottom:1px solid var(--line);margin-bottom:10px}
+.finance-role .case-title{align-items:center}
+.finance-role .coach-track{height:13px;margin:9px 0}
+.finance-over{background:#9c4937!important}
+@media(max-width:480px){.finance-units{min-width:590px}.finance-role .case-title{flex-wrap:wrap}.finance-metrics strong{font-size:20px}}
