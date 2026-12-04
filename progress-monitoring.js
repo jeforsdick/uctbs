@@ -17,6 +17,7 @@ const metrics={
  family:[metric('communication','Completion of jointly agreed communication routines','Agreed communication opportunities completed','Agreed communication opportunities'),metric('access','Access to agreed support or learning','Agreed access steps completed','Agreed access steps')]
 };
 const localMetric=metric('implementation','Local practice implementation','Steps or opportunities implemented as agreed','Applicable steps or opportunities');
+const deliveryMetric=metric('delivery','Center support delivery fidelity','Agreed Center support components delivered as planned or appropriately adapted','Applicable agreed Center support components reviewed');
 const owners=[['educator','Participating educator'],['coach','Local coach / specialist'],['team','School team lead'],['district','District / charter lead'],['family','Family-school team']];
 const cadences=[['weekly','Weekly'],['biweekly','Every two weeks'],['monthly','Monthly'],['agreed','Other mutually agreed cadence']];
 const modes=[['coach','Reuse a specific coaching-cycle measure'],['local','Separate local practice implementation sample'],['none','No separate implementation measure for this scope']];
@@ -45,7 +46,7 @@ const aligned=(c,p)=>p.area===c.supportPlan?.area&&p.revision===currentRevision(
 const plans=c=>c.monitoring||[];
 const current=c=>plans(c).filter(p=>aligned(c,p)).at(-1);
 const validWeek=w=>Number.isInteger(Number(w))&&Number(w)>=1&&Number(w)<=12;
-const getMetric=(p,kind)=>kind==='implementation'?localMetric:(metrics[p.area]||[]).find(m=>m.id===p.metric);
+const getMetric=(p,kind)=>kind==='delivery'?deliveryMetric:kind==='implementation'?localMetric:(metrics[p.area]||[]).find(m=>m.id===p.metric);
 const value=(s,m)=>Math.round(s.num/s.den*m.scale*10)/10;
 const fmt=(v,m)=>v==null?'Not available':String(v)+(m.unit==='%'?'%':' '+m.unit);
 const snap=x=>JSON.parse(JSON.stringify(x));
@@ -62,6 +63,7 @@ function seed(c){
  };
  const d=defs[c.id],p=makePlan(c,{metric:d.metric,mode:'coach',cycleId:c.coachingCycles[0].id,owner:d.owner,cadence:'weekly',target:d.target,implementationTarget:null});
  p.samples=d.samples.map(([num,den],i)=>({kind:'outcome',week:i+1,phase:i===0?'baseline':'followup',num,den,source:'local',comparison:i===0?'unknown':'same'}));
+ p.samples.push({kind:'delivery',week:3,phase:'followup',num:4,den:5,source:'direct',comparison:'unknown'});
  p.experience=[{week:3,capacity:d.capacity,acceptability:d.exp,feasibility:d.feas,access:'met'}];
  p.work=[{week:2,type:'prep',minutes:30,status:null},{week:3,type:'doc',minutes:20,status:null}];
  return [p];
@@ -72,7 +74,7 @@ function coaching(c,p){
 }
 function ordered(samples){return samples.map((s,i)=>({...s,seq:i})).sort((a,b)=>a.week-b.week||a.seq-b.seq);}
 function evidence(c,p,registry){
- const cy=coaching(c,p),out=ordered(p.samples.filter(x=>x.kind==='outcome'));
+ const cy=coaching(c,p),out=ordered(p.samples.filter(x=>x.kind==='outcome')),delivery=ordered(p.samples.filter(x=>x.kind==='delivery'));
  const practice=p.mode==='coach'&&cy?ordered(cy.observations.map(o=>({week:o.week,phase:o.phase,num:o.correct,den:o.total,source:o.source,comparison:'unknown'}))):p.mode==='local'?ordered(p.samples.filter(x=>x.kind==='implementation')):[];
  const latest=(rows)=>rows.filter(x=>x.phase==='followup').at(-1)||null;
  const initial=(rows)=>rows.filter(x=>x.phase==='baseline').at(0)||null;
@@ -84,10 +86,11 @@ function evidence(c,p,registry){
  if(!exp||exp.capacity==='unknown')gaps.push('Local capacity evidence is missing or not yet assessed.');
  if(!exp||[exp.acceptability,exp.feasibility,exp.access].includes('unknown'))gaps.push('Some partner experience or access evidence is missing.');
  if(!contacts.length&&!extra.length)gaps.push('No direct delivery contacts recorded for this measurement plan.');
+ if(!delivery.length)gaps.push('No separate check of Center support delivery fidelity recorded.');
  if(!aligned(c,p)||p.contextVersion!==c.context.version||!UCTBS_CONTEXT.ready(c.context))gaps.push('Context or support agreement has changed; review scope and measurement fit.');
  if(registry&&UCTBS_RESOURCE.held(c.resourceRecommendations,registry).length)gaps.push('A resource recommendation is on hold; review before continuing that recommendation.');
  const service={contacts:contacts.length,delivered:delivered.length,centerContacts:contacts.filter(x=>x.staff!=='local').length,centerDelivered:center.length,centerMinutes:center.reduce((n,x)=>n+x.minutes,0),noncoach:extra.length,noncoachDelivered:extra.filter(x=>x.status!=='missed').length,otherPersonMinutes:p.work.reduce((n,x)=>n+x.minutes,0)};
- return {out,practice,outInitial:initial(out),outLatest:latest(out),practiceInitial:initial(practice),practiceLatest:latest(practice),exp,service,gaps,cycle:cy?{id:cy.id,status:cy.status,target:cy.target,goal:cy.goal}:null};
+ return {out,practice,delivery,deliveryLatest:delivery.at(-1)||null,outInitial:initial(out),outLatest:latest(out),practiceInitial:initial(practice),practiceLatest:latest(practice),exp,service,gaps,cycle:cy?{id:cy.id,status:cy.status,target:cy.target,goal:cy.goal}:null};
 }
 function create(c,a){
  ok(available(c)&&c.localReady&&c.planReady&&UCTBS_CONTEXT.ready(c.context)&&c.planContextVersion===c.context.version,'Confirm the direct-support agreement and context before defining a measurement plan.');
@@ -111,7 +114,7 @@ function transition(c,a,registry){
  const log=(event,detail)=>({label:c.id+' · '+event,detail:p.id+': '+detail});
  if(a.type==='monitor-sample'){
   ok(validWeek(a.week)&&has(phases,a.phase)&&has(sources,a.source)&&has(comparability,a.comparison),'Choose a valid week, phase, source and comparison status.');
-  ok(a.kind==='outcome'&&p.metric!=='none'||a.kind==='implementation'&&p.mode==='local','This sample is outside the measurement plan. Reuse coaching evidence rather than duplicate it.');
+  ok(a.kind==='delivery'||a.kind==='outcome'&&p.metric!=='none'||a.kind==='implementation'&&p.mode==='local','This sample is outside the measurement plan. Reuse coaching evidence rather than duplicate it.');
   const m=getMetric(p,a.kind),num=Number(a.num),den=Number(a.den);
   ok(a.num!==''&&a.num!=null&&a.den!==''&&a.den!=null&&Number.isInteger(num)&&Number.isInteger(den)&&num>=0&&num<=100000&&den>=1&&den<=100000&&(m.unit!=='%'||num<=den),'Use whole nonnegative counts and a positive denominator. Percentage numerators cannot exceed the denominator.');
   const rows=p.samples.filter(x=>x.kind===a.kind);
@@ -144,7 +147,7 @@ function review(c,a,registry){
  if(c.status==='maintenance')ok(['maintain','intensify'].includes(a.decision),'Maintain the relationship or return to review; do not initiate new direct support here.');
  if(a.decision==='fade'){ok(p.contextVersion===c.context.version&&UCTBS_CONTEXT.ready(c.context),'Review the changed context and confirm the current measurement plan before fading.');ok(a.quality==='adequate','Confirm sufficient evidence for this fading decision; otherwise gather more or reconsider scope.');ok(a.sustain===true,'Confirm ongoing local responsibility, review routines and re-entry.');}
  const e=evidence(c,p,registry);
- const latestWeek=Math.max(0,...e.out.map(x=>x.week),...e.practice.map(x=>x.week),...p.experience.map(x=>x.week),...p.work.map(x=>x.week),...(coaching(c,p)?.contacts||[]).map(x=>x.week),...p.reviews.map(x=>x.week));
+ const latestWeek=Math.max(0,...e.out.map(x=>x.week),...e.practice.map(x=>x.week),...e.delivery.map(x=>x.week),...p.experience.map(x=>x.week),...p.work.map(x=>x.week),...(coaching(c,p)?.contacts||[]).map(x=>x.week),...p.reviews.map(x=>x.week));
  ok(Number(a.week)>=latestWeek,'Choose a review week at or after the latest evidence and prior decision.');
  const record={week:Number(a.week),decision:a.decision,rationale:a.rationale,quality:a.quality,nextStep:a.nextStep,owner:a.owner,cadence:a.cadence,contextVersion:c.context.version,planRevision:currentRevision(c),snapshot:snap(e)};
  p.reviews.push(record);
@@ -169,7 +172,7 @@ function planForm(c){
 }
 function sampleForm(c,p,kind){
  const m=getMetric(p,kind);
- return form('monitor-sample',c,p,'<h4>Record '+(kind==='outcome'?'outcome':'separate local practice')+' evidence</h4><input type="hidden" id="mon-kind" value="'+kind+'"/>'+grid(select('mon-week','Demo week',weeks)+select('mon-phase','Measurement phase',phases)+select('mon-source','Information source',sources)+select('mon-comparison','Comparison conditions',comparability)+input('mon-num',m.num,0,100000,1)+input('mon-den',m.den,1,100000,1)),'Record aggregate sample');
+ return form('monitor-sample',c,p,'<h4>Record '+(kind==='outcome'?'outcome':kind==='delivery'?'Center delivery fidelity':'separate local practice')+' evidence</h4><input type="hidden" id="mon-kind" value="'+kind+'"/>'+grid(select('mon-week','Demo week',weeks)+select('mon-phase','Measurement phase',phases)+select('mon-source','Information source',sources)+select('mon-comparison','Comparison conditions',comparability)+input('mon-num',m.num,0,100000,1)+input('mon-den',m.den,1,100000,1)),'Record aggregate sample');
 }
 function expForm(c,p){return form('monitor-experience',c,p,'<h4>Record partner and capacity feedback</h4>'+grid(select('mon-week','Demo week',weeks)+select('mon-capacity','Local capacity',capacity)+select('mon-acceptability','Partner acceptability / usefulness',experience)+select('mon-feasibility','Feasibility',feasibility)+select('mon-access','Access and participation',access)),'Record sample feedback');}
 function workForm(c,p){return form('monitor-work',c,p,'<h4>Record separate Center work</h4><p class="helper">Do not re-enter coaching contact time. Non-coaching direct commitments and indirect work are logged as person-minutes, distinct from elapsed coaching contact minutes. No financial estimate is inferred.</p>'+grid(select('mon-week','Demo week',weeks)+select('mon-work-type','Work type',workTypes)+input('mon-minutes','Actual simulated person-minutes',0,1440,1)+select('mon-delivery-status','Delivery status (non-coaching direct only)',[['','Not applicable'],...deliveryStatuses],'',false))+confirm('mon-confirm','Confirm this time is not recorded elsewhere.'),'Record sample service effort');}
@@ -179,12 +182,12 @@ function reviewForm(c,p){
 }
 function overview(c,p,e){
  const m=getMetric(p,'outcome'),pm=p.mode==='coach'?{...localMetric}:localMetric;
- const fields=[['Outcome indicator',m?.label||'Not applicable'],['Initial outcome',m?sampleSummary(e.outInitial,m):'Not applicable'],['Latest outcome',m?sampleSummary(e.outLatest,m):'Not applicable'],['Implementation evidence',label(modes,p.mode)],['Initial practice sample',p.mode==='none'?'Not applicable':sampleSummary(e.practiceInitial,pm)],['Latest practice sample',p.mode==='none'?'Not applicable':sampleSummary(e.practiceLatest,pm)],['Local capacity',label(capacity,e.exp?.capacity)],['Partner experience',label(experience,e.exp?.acceptability)],['Feasibility',label(feasibility,e.exp?.feasibility)],['Access',label(access,e.exp?.access)],['Center coaching contacts delivered',e.service.centerContacts?e.service.centerDelivered+' / '+e.service.centerContacts:'No Center contacts logged'],['Other direct commitments delivered',e.service.noncoach?e.service.noncoachDelivered+' / '+e.service.noncoach:'No commitments logged']];
+ const fields=[['Outcome indicator',m?.label||'Not applicable'],['Initial outcome',m?sampleSummary(e.outInitial,m):'Not applicable'],['Latest outcome',m?sampleSummary(e.outLatest,m):'Not applicable'],['Implementation evidence',label(modes,p.mode)],['Initial practice sample',p.mode==='none'?'Not applicable':sampleSummary(e.practiceInitial,pm)],['Latest practice sample',p.mode==='none'?'Not applicable':sampleSummary(e.practiceLatest,pm)],['Local capacity',label(capacity,e.exp?.capacity)],['Partner experience',label(experience,e.exp?.acceptability)],['Feasibility',label(feasibility,e.exp?.feasibility)],['Access',label(access,e.exp?.access)],['Center coaching contacts delivered',e.service.centerContacts?e.service.centerDelivered+' / '+e.service.centerContacts:'No Center contacts logged'],['Other direct commitments delivered',e.service.noncoach?e.service.noncoachDelivered+' / '+e.service.noncoach:'No commitments logged'],['Center delivery fidelity check',sampleSummary(e.deliveryLatest,deliveryMetric)]];
  return '<dl class="profile">'+fields.map(([k,v])=>field(k,v)).join('')+'</dl><h4>Evidence caveats for team discussion</h4>'+(e.gaps.length?'<ul class="monitor-caveats">'+e.gaps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'<p class="helper">No automatically identified evidence gaps. Still review quality and context; this is not a validation result.</p>');
 }
 function snapshotHtml(r,p){
  const e=r.snapshot,m=getMetric(p,'outcome');
- return '<details class="context-group"><summary>Week '+r.week+' · '+esc(label(reviewDecisions,r.decision))+'</summary><p><strong>Evidence judgment:</strong> '+esc(label(quality,r.quality))+'</p><p>'+esc(r.rationale)+'</p><dl class="profile">'+field('Initial outcome',m?sampleSummary(e.outInitial,m):'Not applicable')+field('Latest outcome',m?sampleSummary(e.outLatest,m):'Not applicable')+field('Latest practice',p.mode==='none'?'Not applicable':sampleSummary(e.practiceLatest,localMetric))+field('Local capacity',label(capacity,e.exp?.capacity))+field('Partner feedback',label(experience,e.exp?.acceptability))+field('Feasibility',label(feasibility,e.exp?.feasibility))+field('Access',label(access,e.exp?.access))+field('Center contact minutes (elapsed)',e.service.centerMinutes)+field('Separate work (person-minutes)',e.service.otherPersonMinutes)+field('Next action',label(nextSteps,r.nextStep))+field('Follow-up',label(owners,r.owner)+' · '+label(cadences,r.cadence))+'</dl><p class="helper">Recorded context v'+r.contextVersion+' · agreement revision '+r.planRevision+'. Snapshot retains '+e.out.length+' outcome and '+e.practice.length+' practice samples as of this decision.</p><details class="context-group"><summary>Recorded outcome samples</summary>'+(m?chart(e.out,m,p.target):'<p>Not applicable.</p>')+'</details><details class="context-group"><summary>Recorded practice samples</summary>'+chart(e.practice,localMetric,p.mode==='coach'?e.cycle?.target??null:p.implementationTarget)+'</details>'+(e.gaps.length?'<ul class="monitor-caveats">'+e.gaps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+'</details>';
+ return '<details class="context-group"><summary>Week '+r.week+' · '+esc(label(reviewDecisions,r.decision))+'</summary><p><strong>Evidence judgment:</strong> '+esc(label(quality,r.quality))+'</p><p>'+esc(r.rationale)+'</p><dl class="profile">'+field('Initial outcome',m?sampleSummary(e.outInitial,m):'Not applicable')+field('Latest outcome',m?sampleSummary(e.outLatest,m):'Not applicable')+field('Latest practice',p.mode==='none'?'Not applicable':sampleSummary(e.practiceLatest,localMetric))+field('Local capacity',label(capacity,e.exp?.capacity))+field('Partner feedback',label(experience,e.exp?.acceptability))+field('Feasibility',label(feasibility,e.exp?.feasibility))+field('Access',label(access,e.exp?.access))+field('Center delivery fidelity',sampleSummary(e.deliveryLatest,deliveryMetric))+field('Center contact minutes (elapsed)',e.service.centerMinutes)+field('Separate work (person-minutes)',e.service.otherPersonMinutes)+field('Next action',label(nextSteps,r.nextStep))+field('Follow-up',label(owners,r.owner)+' · '+label(cadences,r.cadence))+'</dl><p class="helper">Recorded context v'+r.contextVersion+' · agreement revision '+r.planRevision+'. Snapshot retains '+e.out.length+' outcome and '+e.practice.length+' practice samples as of this decision.</p><details class="context-group"><summary>Recorded outcome samples</summary>'+(m?chart(e.out,m,p.target):'<p>Not applicable.</p>')+'</details><details class="context-group"><summary>Recorded practice samples</summary>'+chart(e.practice,localMetric,p.mode==='coach'?e.cycle?.target??null:p.implementationTarget)+ '</details><details class="context-group"><summary>Recorded Center delivery fidelity checks</summary>'+chart(e.delivery,deliveryMetric,null)+'</details>'+(e.gaps.length?'<ul class="monitor-caveats">'+e.gaps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+'</details>';
 }
 function detail(c,ui,registry){
  const ps=plans(c),p=ps.find(x=>x.id===ui.planId)||current(c)||ps.at(-1);
@@ -211,10 +214,11 @@ function detail(c,ui,registry){
  }
  if(tab==='delivery'){
   h+='<h3>Local capacity and partner experience</h3>'+ (p.experience.length?'<ol class="history">'+p.experience.slice().reverse().map(x=>'<li><strong>Week '+x.week+'</strong><small>'+esc(label(capacity,x.capacity)+' · '+label(experience,x.acceptability))+'</small><small>'+esc(label(feasibility,x.feasibility)+' · '+label(access,x.access))+'</small></li>').join('')+'</ol>':'<p class="helper">Not yet recorded.</p>');
-  if(editable&&ui.deliveryForm!=='work')h+=expForm(c,p);
+  if(editable&&(!ui.deliveryForm||ui.deliveryForm==='experience'))h+=expForm(c,p);
   h+='<h3>Center delivery and resource effort</h3><dl class="profile">'+field('Center coaching contacts delivered',e.service.centerContacts?e.service.centerDelivered+' / '+e.service.centerContacts:'None logged')+field('Center coaching elapsed minutes',e.service.centerMinutes)+field('Non-coaching commitments delivered',e.service.noncoach?e.service.noncoachDelivered+' / '+e.service.noncoach:'None logged')+field('Separately recorded person-minutes',e.service.otherPersonMinutes)+'</dl><p class="helper">Elapsed coaching time and staff person-time have different units; do not add them. Center contact counts exclude local-coach-only records and reflect logged records, not all scheduled contacts. Local-only records remain in the coaching workspace. No cost-effectiveness or service-quality claim is inferred.</p>';
   h+=p.work.length?'<ol class="history">'+p.work.slice().reverse().map(x=>'<li><strong>Week '+x.week+' · '+esc(label(workTypes,x.type))+' · '+x.minutes+' person-min</strong>'+(x.status?'<small>'+esc(label(deliveryStatuses,x.status))+'</small>':'')+'</li>').join('')+'</ol>':'<p class="helper">No separate work records.</p>';
-  if(editable){h+='<div class="actions"><button type="button" class="secondary" data-monitor-delivery-form="work">Record separate work</button><button type="button" class="secondary" data-monitor-delivery-form="experience">Record partner feedback</button></div>';if(ui.deliveryForm==='work')h+=workForm(c,p);}
+  h+='<h3>Center support delivery fidelity</h3><p class="helper">Review whether the agreed support components were actually delivered, including appropriate adaptations. This is not educator fidelity or evidence of impact; define the applicable components for the engagement.</p>'+chart(e.delivery,deliveryMetric,null);
+  if(editable){h+='<div class="actions"><button type="button" class="secondary" data-monitor-delivery-form="work">Record separate work</button><button type="button" class="secondary" data-monitor-delivery-form="experience">Record partner feedback</button><button type="button" class="secondary" data-monitor-delivery-form="fidelity">Record Center delivery fidelity</button></div>';if(ui.deliveryForm==='work')h+=workForm(c,p);if(ui.deliveryForm==='fidelity')h+=sampleForm(c,p,'delivery');}
  }
  if(tab==='review'){h+=overview(c,p,e);if(editable)h+=reviewForm(c,p);h+='<h3>Decision history · preserved evidence snapshots</h3>'+(p.reviews.length?p.reviews.slice().reverse().map(r=>snapshotHtml(r,p)).join(''):'<p class="helper">No integrated reviews recorded yet.</p>');}
  return h+'</div>';
