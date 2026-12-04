@@ -32,7 +32,7 @@ const barriers=[['knowledge','Knowledge or understanding'],['skill','Skill fluen
 const owners=[['educator','Participating educator'],['coach','Designated local coach / specialist'],['team','Designated school team lead'],['admin','Designated administrator'],['district','District / charter lead'],['family','Participating family-school team']];
 const cadence=[['weekly','Weekly check-in'],['biweekly','Every two weeks'],['monthly','Monthly'],['agreed','Other mutually agreed timing']];
 const modes=[['onsite','In person'],['virtual','Virtual'],['async','Asynchronous / indirect support']];
-const staff=[['behavior','Behavior specialist'],['education','Educational specialist'],['team','Interdisciplinary team'],['local','Local coach with Center support']];
+const staff=[['behavior','Behavior specialist'],['education','Educational specialist'],['team','Interdisciplinary team'],['local','Local coach only (local record)']];
 const contacts=[['delivered','Delivered as planned'],['adapted','Delivered with adaptation'],['missed','Not delivered / reschedule']];
 const feedback=[['strength','Identify a specific strength and reinforce effective practice'],['model','Model or rehearse the agreed practice again'],['adjust','Collaboratively adjust a barrier or feasibility issue'],['data','Review implementation evidence together'],['local','Local lead practices or takes the next step'],['followup','Clarify or reschedule the next contact']];
 const sources=[['direct','Authorized observation / practice demonstration (simulated)'],['local','Existing local implementation summary (simulated)'],['report','Partner self-report (simulated)']];
@@ -44,6 +44,7 @@ const rationales=[['practice','Implementation evidence and feasibility'],['respo
 const maintenanceRoutines=[['data','Local lead reviews agreed practice and outcome information'],['coaching','Local coach provides periodic practice feedback'],['onboard','Local team maintains onboarding and team routines'],['family','Family-school team reviews agreed routines and communication']];
 const touchpoints=[['2weeks','In two demo weeks'],['month','In one demo month'],['quarter','In one demo quarter'],['agreed','At another mutually agreed check-in']];
 const reentry=[['fidelity','Agreed practice becomes inconsistent'],['outcomes','Relevant outcomes change or support is no longer a fit'],['capacity','Staffing, capacity or priorities change'],['any','Partner requests help or any of the above changes']];
+const touchpointSignals=[['none','No new re-entry concern reported'],...reentry];
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const label=(list,key)=>list.find(x=>x[0]===key)?.[1]||'Not selected';
 const ok=(cond,msg)=>{if(!cond)throw Error(msg);};
@@ -96,7 +97,7 @@ function transition(c,a,registry){
  ok(cycle,'Choose a coaching cycle.');
  if(a.type==='coach-touchpoint'){
   ok(c.status==='maintenance'&&cycle.status==='completed'&&cycle.sustain,'Maintenance touchpoints require a completed cycle with an agreed sustainability plan.');
-  ok(validWeek(a.week)&&has(outcomeSignals,a.outcome)&&has(capacitySignals,a.capacity)&&has(reentry,a.signal),'Choose a sample week, response, capacity and re-entry condition.');
+  ok(validWeek(a.week)&&has(outcomeSignals,a.outcome)&&has(capacitySignals,a.capacity)&&has(touchpointSignals,a.signal),'Choose a sample week, response, capacity and re-entry condition.');
   cycle.touchpoints.push({week:Number(a.week),outcome:a.outcome,capacity:a.capacity,signal:a.signal,request:a.request===true});
   return log('Maintenance touchpoint',label(outcomeSignals,a.outcome)+'; '+label(capacitySignals,a.capacity)+(a.request?' · Partner requests renewed team review.':' · Continue the agreed relationship.'));
  }
@@ -117,13 +118,13 @@ function transition(c,a,registry){
  ok(mutable(c,cycle),'The engagement or context changed. Reconfirm the support agreement and cycle alignment before recording new coaching work.');
  if(a.type==='coach-contact'){
   ok(validWeek(a.week)&&has(methods(c),a.strategy)&&has(modes,a.mode)&&has(staff,a.staff)&&has(contacts,a.status)&&has(feedback,a.feedback),'Choose a valid fictional contact and next step.');
-  const minutes=Number(a.minutes);ok(Number.isInteger(minutes)&&minutes>=0&&minutes<=240&&(a.status==='missed'?minutes===0:minutes>0),'Enter actual simulated contact minutes (1–240 for delivered, 0 if missed).');
+  const minutes=Number(a.minutes);ok(a.minutes!==''&&a.minutes!=null&&Number.isInteger(minutes)&&minutes>=0&&minutes<=240&&(a.status==='missed'?minutes===0:minutes>0),'Enter actual simulated contact minutes (1–240 for delivered, 0 if missed).');
   cycle.contacts.push({week:Number(a.week),strategy:a.strategy,mode:a.mode,staff:a.staff,status:a.status,minutes,feedback:a.feedback});return log('Contact recorded',label(strategies,a.strategy)+'; '+label(contacts,a.status)+'; '+minutes+' minutes.');
  }
  if(a.type==='coach-observe'){
   ok(validWeek(a.week)&&has(phases,a.phase)&&has(sources,a.source),'Choose a week, measure phase and information source.');
   const total=Number(a.total),correct=Number(a.correct);
-  ok(Number.isInteger(total)&&total>=1&&total<=100&&Number.isInteger(correct)&&correct>=0&&correct<=total,'Use whole counts: 1–100 applicable opportunities and 0–total implemented.');
+  ok(a.correct!==''&&a.correct!=null&&Number.isInteger(total)&&total>=1&&total<=100&&Number.isInteger(correct)&&correct>=0&&correct<=total,'Use whole counts: 1–100 applicable opportunities and 0–total implemented.');
   if(a.phase==='baseline')ok(!cycle.observations.some(o=>o.phase==='followup'&&o.week<=Number(a.week)),'Initial samples must precede follow-up samples in the demo timeline.');
   if(a.phase==='followup')ok(!cycle.observations.some(o=>o.phase==='baseline'&&o.week>=Number(a.week)),'Follow-up samples must follow initial samples in the demo timeline.');
   cycle.observations.push({week:Number(a.week),phase:a.phase,source:a.source,correct,total});return log('Practice sample recorded',correct+'/'+total+' applicable opportunities; '+pct({correct,total})+'% ('+label(sources,a.source)+').');
@@ -146,7 +147,7 @@ function transition(c,a,registry){
  }
  throw Error('Unknown coaching action.');
 }
-function sustainReady(c){const cycles=c.coachingCycles||[];if(!cycles.length)return true;if(activeCycle(c))return false;const latest=cycles[cycles.length-1];return latest.status==='completed'&&latest.sustain?.confirmed&&current(c,latest);}
+function sustainReady(c){const cycles=c.coachingCycles||[];if(!cycles.length)return true;if(activeCycle(c))return false;const latest=cycles[cycles.length-1];return latest.status==='archived'||(latest.status==='completed'&&latest.sustain?.confirmed&&current(c,latest));}
 function workload(c){return (c.coachingCycles||[]).reduce((sum,cy)=>sum+cy.contacts.filter(x=>x.status!=='missed'&&x.staff!=='local').reduce((n,x)=>n+x.minutes,0),0);}
 function select(id,title,options,value='',placeholder=true){return '<label for="'+id+'">'+esc(title)+'<select id="'+id+'"'+(placeholder?' required':'')+'>'+(placeholder?'<option value="">Choose…</option>':'')+options.map(x=>'<option value="'+esc(x[0])+'"'+(String(x[0])===String(value)?' selected':'')+'>'+esc(x[1])+'</option>').join('')+'</select></label>';}
 const weekOpts=Array.from({length:12},(_,i)=>[i+1,'Demo week '+(i+1)]);
@@ -180,21 +181,21 @@ function contactForm(c,cy){return form('coach-contact',c,cy,'<h3>Record a suppor
 function observeForm(c,cy){return form('coach-observe',c,cy,'<h3>Record a practice sample</h3><p class="helper">Measure: '+esc(goalFor(cy)?.[2])+'. No student-level data.</p>'+grid(select('cc-week','Demo week',weekOpts)+select('cc-phase','Phase',phases)+select('cc-source','Information source',sources)+'<label>Applicable opportunities / steps<input id="cc-total" type="number" min="1" max="100" step="1" required value="10"/></label><label>Implemented as agreed<input id="cc-correct" type="number" min="0" max="100" step="1" required value="8"/></label>'),'Record practice sample');}
 function reviewForm(c,cy){return form('coach-review',c,cy,'<h3>Collaborative cycle review</h3><p class="helper">Interpret implementation separately from educational outcomes and local capacity. Review decisions do not automatically change Center assistance intensity.</p>'+grid(select('cc-week','Demo week',weekOpts)+select('cc-outcome','Educational outcome signal',outcomeSignals)+select('cc-capacity','Local capacity signal',capacitySignals)+select('cc-decision','Cycle decision',decisions)+select('cc-rationale','Decision rationale',rationales)+select('cc-stance','Next Center role',roles,cy.stance)+select('cc-strategy','Next strategy within scope',methods(c),cy.strategy))+confirm('cc-confirm','Simulate a collaborative review of evidence, preferences, limitations and the next step.'),'Record sample review');}
 function sustainForm(c,cy){return form('coach-sustain',c,cy,'<h3>Plan for sustained local implementation</h3>'+grid(select('cc-owner','Responsible local role',owners,cy.sustain?.owner||cy.owner)+select('cc-routine','Ongoing local routine',maintenanceRoutines,cy.sustain?.routine)+select('cc-touchpoint','Next Center touchpoint',touchpoints,cy.sustain?.touchpoint)+select('cc-reentry','When to seek more help',reentry,cy.sustain?.reentry))+confirm('cc-confirm','Simulate agreement on ownership, continuing data or support routines, touchpoint and re-entry.'),'Record sustainability plan');}
-function touchpointForm(c,cy){return form('coach-touchpoint',c,cy,'<h3>Record a maintenance touchpoint</h3>'+grid(select('cc-week','Demo week',weekOpts)+select('cc-outcome','Educational outcome signal',outcomeSignals)+select('cc-capacity','Local capacity signal',capacitySignals)+select('cc-reentry','Re-entry consideration',reentry))+'<label class="field-label"><input id="cc-request" type="checkbox"/> Partner requests renewed team review (return via the engagement; no automatic intensification).</label>','Record sample touchpoint');}
+function touchpointForm(c,cy){return form('coach-touchpoint',c,cy,'<h3>Record a maintenance touchpoint</h3>'+grid(select('cc-week','Demo week',weekOpts)+select('cc-outcome','Educational outcome signal',outcomeSignals)+select('cc-capacity','Local capacity signal',capacitySignals)+select('cc-reentry','Re-entry consideration',touchpointSignals))+'<label class="field-label"><input id="cc-request" type="checkbox"/> Partner requests renewed team review (return via the engagement; no automatic intensification).</label>','Record sample touchpoint');}
 function detail(c,ui,registry){
  const cycles=c.coachingCycles||[];
  const cy=cycles.find(x=>x.id===ui.cycleId)||activeCycle(c)||cycles.at(-1);
  const tab=ui.tab||'overview';
  const open=activeCycle(c);
- const status=c.status==='active'?'Active assistance':c.status==='maintenance'?'Maintenance':c.status==='review'?'Team review':'Follow-up';
+ const status=c.status==='active'?'Active assistance':c.status==='maintenance'?'Maintenance':c.status==='connected'?'Connected':c.status==='review'?'Team review':'Follow-up';
  let html='<div class="case-detail"><div class="case-title"><h3>'+esc(c.id+' · '+c.title)+'</h3><span class="tag">'+esc(status)+'</span></div><dl class="profile">'+field('Center lead',c.lead)+field('Practice area',label(C.areas,c.supportPlan.area))+field('Agreed delivery methods',c.supportPlan.methods.map(m=>label(C.methods,m)).join('; '))+field('Initial role',label(roles,c.supportPlan.stance))+'</dl>'+UCTBS_PLANNER.summary(c.supportPlan,registry,c.resourceRecommendations)+'<div class="actions"><button type="button" class="secondary" data-coach-return="'+esc(c.id)+'">Return to engagement</button><button type="button" class="secondary" data-context-open="'+esc(c.id)+'" data-context-kind-open="engagement">Open context profile</button></div>';
- if(c.status==='active'&&!open&&(!cy||ui.newCycle)){html+=startForm(c);if(!cycles.length)return html+'</div>';}
+ if(c.status==='active'&&eligible(c)&&!open&&(!cy||ui.newCycle)){html+=startForm(c);if(!cycles.length)return html+'</div>';}
  if(!cy)return html+'<p class="helper">No cycle history for this engagement.</p></div>';
  html+='<div class="form-grid">'+select('coach-cycle-filter','Coaching cycle',cycles.map(x=>[x.id,x.id+' · '+phaseLabel[x.status]]),cy.id,false)+'</div>';
- const editable=cy.status==='open'&&mutable(c,cy);
+ const editable=cy.status==='open'&&eligible(c)&&mutable(c,cy);
  const active=c.status==='active';
- if(cy.status==='open'&&!editable){html+='<p class="rule-note">This cycle is paused for new coaching records until the current engagement, context and agreed scope are aligned. Historical records remain available.</p>';if(active&&c.localReady&&c.planReady){html+='<div class="actions">'+button('coach-align',c,cy,'Confirm cycle still fits',true)+button('coach-archive',c,cy,'Archive and replace cycle',true)+'</div>';}}
- if(active&&!open&&!ui.newCycle)html+='<div class="actions"><button type="button" data-coach-new>Open another cycle</button></div>';
+ if(cy.status==='open'&&!editable){html+='<p class="rule-note">This cycle is paused for new coaching records until the current engagement, context and agreed scope are aligned. Historical records remain available.</p>';if(active&&eligible(c)&&c.localReady&&c.planReady){html+='<div class="actions">'+button('coach-align',c,cy,'Confirm cycle still fits',true)+button('coach-archive',c,cy,'Archive cycle without claiming success',true)+'</div>';}}
+ if(active&&eligible(c)&&!open&&!ui.newCycle)html+='<div class="actions"><button type="button" data-coach-new>Open another cycle</button></div>';
  const tabs=[['overview','Cycle & contacts'],['practice','Practice samples'],['review','Review & decisions'],['sustain','Sustain & touchpoints']];
  html+='<div class="coach-tabs catalog-switch" role="group" aria-label="Coaching cycle sections">'+tabs.map(([id,title])=>'<button type="button" class="secondary" data-coach-tab="'+id+'" aria-pressed="'+(tab===id)+'">'+esc(title)+'</button>').join('')+'</div>';
  const g=goalFor(cy),lastReview=cy.reviews.at(-1);
@@ -209,20 +210,20 @@ function detail(c,ui,registry){
  }else if(tab==='review'){
   html+='<h3>Review practice, outcomes and local capacity</h3>'+chart(cy);
   html+=cy.reviews.length?'<ol class="history">'+cy.reviews.slice().reverse().map(x=>'<li><strong>Week '+x.week+' · '+esc(label(decisions,x.decision))+'</strong><small>Outcome: '+esc(label(outcomeSignals,x.outcome))+' · Capacity: '+esc(label(capacitySignals,x.capacity))+'</small><small>'+esc(label(rationales,x.rationale)+' · '+label(roles,x.stance)+' · '+label(strategies,x.strategy))+'</small></li>').join('')+'</ol>':'<p class="helper">No collaborative reviews recorded.</p>';
-  if(lastReview?.decision==='review')html+='<p class="rule-note">Bring this scope or intensity question back to weekly team review using the engagement. Continue only within the current agreement.</p>';
+  if(lastReview?.decision==='review')html+='<p class="rule-note">Bring this scope or intensity question back to weekly team review. No automatic intensity change.</p>'+(c.status==='active'?'<div class="actions"><button type="button" class="secondary" data-coach-team-review="'+esc(c.id)+'">Return engagement to weekly review</button></div>':'');
   if(editable)html+=reviewForm(c,cy);
  }else{
   html+='<h3>Sustain the relationship</h3>';
   html+=cy.sustain?'<dl class="profile">'+field('Local owner',label(owners,cy.sustain.owner))+field('Ongoing routine',label(maintenanceRoutines,cy.sustain.routine))+field('Next touchpoint',label(touchpoints,cy.sustain.touchpoint))+field('Re-entry conditions',label(reentry,cy.sustain.reentry))+'</dl>':'<p class="helper">No agreed sustainability plan yet.</p>';
   if(editable)html+=sustainForm(c,cy);
-  if(cy.touchpoints.length)html+='<h3>Maintenance touchpoint history</h3><ol class="history">'+cy.touchpoints.slice().reverse().map(x=>'<li><strong>Week '+x.week+' · '+esc(label(outcomeSignals,x.outcome))+'</strong><small>'+esc(label(capacitySignals,x.capacity)+' · '+label(reentry,x.signal)+(x.request?' · Renewed team review requested':''))+'</small></li>').join('')+'</ol>';
-  if(c.status==='maintenance'&&cy.status==='completed'&&cy.sustain)html+=touchpointForm(c,cy);
+  if(cy.touchpoints.length)html+='<h3>Maintenance touchpoint history</h3><ol class="history">'+cy.touchpoints.slice().reverse().map(x=>'<li><strong>Week '+x.week+' · '+esc(label(outcomeSignals,x.outcome))+'</strong><small>'+esc(label(capacitySignals,x.capacity)+' · '+label(touchpointSignals,x.signal)+(x.request?' · Renewed team review requested':''))+'</small></li>').join('')+'</ol>';
+  if(c.status==='maintenance'&&eligible(c)&&cy.status==='completed'&&cy.sustain){html+=touchpointForm(c,cy);if(cy.touchpoints.at(-1)?.request)html+='<div class="actions"><button type="button" class="secondary" data-coach-team-review="'+esc(c.id)+'">Return engagement to weekly review</button></div>';}
  }
  html+='<details class="context-group"><summary>Cycle decision history</summary><ol class="history">'+cy.history.map(x=>'<li><strong>'+esc(x.event)+'</strong><small>'+esc(x.detail)+'</small></li>').join('')+'</ol></details>';
  return html+'</div>';
 }
 function render(cases,ui,registry){
- const all=cases.filter(c=>eligible(c)&&(['active','maintenance'].includes(c.status)||(c.coachingCycles||[]).length));
+ const all=cases.filter(c=>(c.coachingCycles||[]).length||(eligible(c)&&['active','maintenance'].includes(c.status)));
  const visible=all.filter(c=>!ui.filter||ui.filter==='all'||(ui.filter==='active'?c.status==='active':ui.filter==='maintenance'?c.status==='maintenance':!['active','maintenance'].includes(c.status)));
  const c=visible.find(x=>x.id===ui.id)||visible[0];
  const open=all.filter(x=>activeCycle(x)&&mutable(x,activeCycle(x))).length,paused=all.filter(x=>activeCycle(x)&&!mutable(x,activeCycle(x))).length;
