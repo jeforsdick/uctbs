@@ -72,7 +72,7 @@ function transition(state,a){
   return record('Workload link reviewed',a.change+' '+c.id+'; planning link only, not service authorization or staff-hours.');
  }
  if(a.type==='staff-goal'){
-  ok(comp(s,a.code),'Choose a role-appropriate competency.');ok(!active(s).some(g=>g.code===a.code),'An open development goal already exists for this competency.');
+  ok(comp(s,a.code),'Choose a role-appropriate competency.');ok(!s.goals.some(g=>g.status!=='completed'&&g.code===a.code),'An open or paused development goal already exists for this competency.');
   ok(validWeek(a.week)&&[1,2,3].includes(Number(a.target))&&has(supports,a.support)&&has(supervisors,a.owner)&&has(cadence,a.cadence)&&has(barriers,a.barrier),'Choose goal criterion, development strategy, barrier, mentor and check-in cadence.');
   ok(validResource(state,a.resource),'Choose a reviewed-in-demo resource or no resource.');
   ok(a.confirm===true,'Confirm a collaborative fictional goal and protected learning discussion.');
@@ -85,6 +85,7 @@ function transition(state,a){
   const g=a.goalId?goal(s,a.goalId):null;
   ok(!a.goalId||g&&g.code===a.code&&Number(a.week)>=g.opened,'Link evidence only to a matching goal and week.');
   const self=a.source==='self';
+  ok(typeof a.level==='string','Choose a sample level.');
   ok(self?a.level==='unknown':Object.hasOwn(levels,a.level)&&a.level!=='unknown','Self-reflection is not a competency rating; choose a level only for observed or reviewed evidence.');
   ok(self||has(supervisors,a.reviewer),'Choose an appropriate reviewing role.');
   ok(a.confirm===true,'Confirm a simulated evidence review; no real personnel or school records.');
@@ -114,12 +115,14 @@ function transition(state,a){
   const ev=a.evidenceId?s.evidence.find(e=>e.id===a.evidenceId):null;
   ok(!a.evidenceId||ev&&ev.code===g.code&&ev.goalId===g.id&&ev.week<=Number(a.week),'Choose a linked, same-competency sample recorded by the review week.');
   if(a.decision==='complete'){
+   ok(!a.replaceResource,'Update learning-resource links in a separate development review before completing the goal.');
    ok(ev&&reviewedEvidence(ev)&&Number(ev.level)>=g.target,'Goal completion needs a reviewed performance sample at the agreed illustrative criterion. Self-reflection or attendance alone is not sufficient.');
    ok(a.maintenance===true,'Confirm a continued learning touchpoint.');
-   if(g.target===3)ok(ev.second===true&&ev.source==='authentic','Generalization target requires a simulated authentic performance sample with a second-review check.');
+   if(g.target===3){ok(ev.second===true&&ev.source==='authentic','Generalization target requires a simulated authentic performance sample with a second-review check.');ok(s.evidence.some(x=>x.id!==ev.id&&x.goalId===g.id&&x.code===g.code&&x.source==='authentic'&&reviewedEvidence(x)&&Number(x.level)>=2&&x.week<ev.week),'Generalization requires another reviewed authentic practice sample from an earlier demo week.');}
    ok(!g.resource||!UCTBS_RESOURCE.held([g.resource],state.stewardship).length,'A linked reviewed resource is on hold. Revisit the resource before completing this goal.');
   }
   g.reviews.push({week:Number(a.week),decision:a.decision,support:a.support,next:a.next,owner:a.owner,cadence:a.cadence,evidence:ev?JSON.parse(JSON.stringify(ev)):null,maintenance:a.maintenance===true});
+  if(a.replaceResource===true){ok(validResource(state,a.resource),'Choose a currently reviewed resource or remove the link.');g.resource=a.resource?{id:a.resource,version:UCTBS_RESOURCE.entry(a.resource,state.stewardship).version}:null;}
   g.support=a.support;g.owner=a.owner;g.cadence=a.cadence;g.status=a.decision==='complete'?'completed':a.decision==='pause'?'paused':'open';
   return record('Development goal reviewed',g.id+' · '+label(goalDecisions,a.decision)+'; '+label(followups,a.next)+'.');
  }
@@ -143,7 +146,7 @@ function competencyView(state,s){
 function goalsView(state,s,ui){
  const cardsHtml=s.goals.map(g=>{const held=g.resource&&UCTBS_RESOURCE.held([g.resource],state.stewardship).length;return '<article class="partner"><div class="case-title"><h3>'+esc(g.id+' · '+comp(s,g.code)[1])+'</h3><span class="tag">'+esc(g.status)+'</span></div><dl class="profile">'+field('Illustrative criterion',levels[g.target])+field('Development support',label(supports,g.support))+field('Contextual barrier',label(barriers,g.barrier))+field('Mentor / check-in',label(supervisors,g.owner)+' · '+label(cadence,g.cadence))+(g.resource?field('Learning resource',nameResource(g.resource.id)+' · v'+g.resource.version+(held?' · HOLD':' · reviewed in demo')):'')+'</dl>'+g.reviews.slice().reverse().map(r=>'<p class="helper">'+esc('W'+r.week+' · '+label(goalDecisions,r.decision)+' · '+label(followups,r.next)+(r.evidence?' · evidence '+r.evidence.id:''))+'</p>').join('')+(held?'<p class="rule-note">Resource recommendation is held. Review before relying on it.</p>':'')+'</article>';}).join('');
  const candidates=s.goals.filter(g=>['open','paused'].includes(g.status));const g=candidates.find(x=>x.id===ui.goalId)||candidates[0];
- const rf=g?form('staff-review',s,'<h3>Review a development goal</h3>'+grid(select('staff-review-goal','Goal to review',candidates.map(x=>[x.id,x.id+' · '+comp(s,x.code)[1]]),g.id)+select('staff-week','Demo week',weeks)+select('staff-evidence','Linked evidence sample',s.evidence.filter(e=>e.goalId===g.id&&e.code===g.code).map(e=>[e.id,e.id+' · W'+e.week+' · '+label(evidenceTypes,e.source)+(e.source==='self'?'':' · '+levels[e.level])]),'',true)+select('staff-decision','Development decision',goalDecisions)+select('staff-support','Next development support',supports,g.support)+select('staff-next','Next action',followups)+select('staff-owner','Mentor / lead',supervisors,g.owner)+select('staff-cadence','Next check-in',cadence,g.cadence))+'<label class="field-label"><input type="checkbox" id="staff-maintenance"/> Agree to a continued learning touchpoint if completing this goal.</label>'+confirm('Simulate collaborative review, including evidence limitations.'),'Record sample goal review'):'<p class="helper">No open or paused goals to review.</p>';
+ const rf=g?form('staff-review',s,'<h3>Review a development goal</h3>'+grid(select('staff-review-goal','Goal to review',candidates.map(x=>[x.id,x.id+' · '+comp(s,x.code)[1]]),g.id)+select('staff-week','Demo week',weeks)+select('staff-evidence','Linked evidence sample',s.evidence.filter(e=>e.goalId===g.id&&e.code===g.code).map(e=>[e.id,e.id+' · W'+e.week+' · '+label(evidenceTypes,e.source)+(e.source==='self'?'':' · '+levels[e.level])]),'',true)+select('staff-decision','Development decision',goalDecisions)+select('staff-support','Next development support',supports,g.support)+select('staff-next','Next action',followups)+select('staff-owner','Mentor / lead',supervisors,g.owner)+select('staff-cadence','Next check-in',cadence,g.cadence)+select('staff-resource','Replacement learning resource (optional)',resourceOpts(state),'',true))+'<label class="field-label"><input type="checkbox" id="staff-replace-resource"/> Change the learning-resource link in this review (leave resource empty to remove it).</label><label class="field-label"><input type="checkbox" id="staff-maintenance"/> Agree to a continued learning touchpoint if completing this goal.</label>'+confirm('Simulate collaborative review, including evidence limitations.'),'Record sample goal review'):'<p class="helper">No open or paused goals to review.</p>';
  return '<h3>Individualized professional learning</h3><p>Choose goals with the specialist, match learning support to need, rehearse and review evidence. Completing a goal is not certification or graduation from supervision.</p>'+cardsHtml+(s.goals.length?'':'<p class="helper">No development goals recorded yet.</p>')+'<div class="actions"><button type="button" class="secondary" data-staff-goal-form="new">Open new goal</button><button type="button" class="secondary" data-staff-goal-form="review">Review existing goal</button></div>'+(ui.goalForm==='review'?rf:form('staff-goal',s,'<h3>Open a collaborative development goal</h3>'+grid(select('staff-week','Demo week',weeks)+select('staff-code','Competency',compOpts(s))+select('staff-target','Illustrative demonstration criterion',[[1,levels[1]],[2,levels[2]],[3,levels[3]]],2)+select('staff-support','Development strategy',supports)+select('staff-barrier','Contextual barrier',barriers)+select('staff-owner','Development mentor',supervisors)+select('staff-cadence','Check-in cadence',cadence)+select('staff-resource','Reviewed-in-demo learning resource',resourceOpts(state),'',true))+confirm('Simulate agreement on the skill, practice opportunity, support and protected time.'),'Open sample development goal'));
 }
 function supervisionView(s){
@@ -166,7 +169,7 @@ function render(state,ui={}){
 function read(form){
  const v=k=>document.getElementById('staff-'+k)?.value||'';
  const checked=k=>!!document.getElementById('staff-'+k)?.checked;
- return {type:form.dataset.type,id:form.dataset.id,week:v('week'),code:v('code'),target:v('target'),support:v('support'),barrier:v('barrier'),owner:v('owner'),cadence:v('cadence'),resource:v('resource'),goalId:v('review-goal')||v('goal'),source:v('source'),level:v('level'),reviewer:v('reviewer'),second:checked('second'),next:v('next'),minutes:v('minutes'),status:v('status'),evidenceId:v('evidence'),decision:v('decision'),maintenance:checked('maintenance'),caseId:v('case'),change:v('change'),confirm:checked('confirm')};
+ return {type:form.dataset.type,id:form.dataset.id,week:v('week'),code:v('code'),target:v('target'),support:v('support'),barrier:v('barrier'),owner:v('owner'),cadence:v('cadence'),resource:v('resource'),goalId:v('review-goal')||v('goal'),source:v('source'),level:v('level'),reviewer:v('reviewer'),second:checked('second'),next:v('next'),minutes:v('minutes'),status:v('status'),evidenceId:v('evidence'),decision:v('decision'),maintenance:checked('maintenance'),replaceResource:checked('replace-resource'),caseId:v('case'),change:v('change'),confirm:checked('confirm')};
 }
 return {initial,aggregate,transition,render,read,comps,validCase};
 })();
