@@ -91,3 +91,18 @@
 .monitor-caveats{margin:10px 0 20px;padding:12px 12px 12px 30px;border-left:3px solid var(--honey);background:var(--sand);font-size:14px}
 .monitor-caveats li{padding:3px 0}
 .coach-bar-row strong{overflow-wrap:anywhere}
+
+/* Organizational analytics: descriptive, denominator-aware summary tables. */
+.analytics-filters{margin:16px 0;padding:15px;background:var(--wash);border:1px solid var(--line);border-radius:5px}
+.analytics-table{width:100%;border-collapse:collapse;font-size:13px;min-width:420px}
+.analytics-table th,.analytics-table td{text-align:left;padding:10px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+.analytics-table th{background:var(--wash);font-weight:700;font-size:12px}
+.analytics-table td{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.analytics-bars{margin:16px 0 22px;padding:12px;border:1px solid var(--line);border-radius:5px;background:var(--wash)}
+.analytics-bar-row{display:grid;grid-template-columns:minmax(140px,1.4fr) minmax(50px,1fr) minmax(28px,45px);gap:10px;align-items:center;margin:11px 0;font-size:13px}
+.analytics-bar-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.analytics-indicators .context-group summary{overflow-wrap:anywhere}
+.analytics-indicators .context-group summary .tag{margin-left:6px;white-space:normal}
+.analytics-indicators .context-group p{font-size:14px}
+.analytics-audit-form{margin:16px 0 24px}
+@media(max-width:480px){.analytics-bar-row{grid-template-columns:minmax(100px,1.4fr) minmax(40px,1fr) 27px;gap:6px;font-size:12px}.analytics-bars{padding:9px}.analytics-filters{padding:10px}.analytics-table{min-width:360px}}
