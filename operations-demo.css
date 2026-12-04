@@ -106,3 +106,11 @@
 .analytics-indicators .context-group p{font-size:14px}
 .analytics-audit-form{margin:16px 0 24px}
 @media(max-width:480px){.analytics-bar-row{grid-template-columns:minmax(100px,1.4fr) minmax(40px,1fr) 27px;gap:6px;font-size:12px}.analytics-bars{padding:9px}.analytics-filters{padding:10px}.analytics-table{min-width:360px}}
+
+/* Fictional professional development, separate from service-performance analytics. */
+.staff-form{margin:16px 0 22px}
+.staff-form input[type=number]{display:block;width:100%;min-height:44px;margin-top:5px;padding:8px;border:1px solid #b8c2b6;border-radius:4px;background:white;color:var(--ink);font:inherit}
+.staff-form select{max-width:100%;min-width:0}
+.staff-form .form-grid{align-items:start}
+.staff-form .form-grid label{min-width:0;overflow-wrap:anywhere}
+.context-group>summary .tag{display:inline-block;margin-left:6px;white-space:normal;max-width:100%;font-size:11px}
