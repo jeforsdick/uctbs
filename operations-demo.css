@@ -66,3 +66,21 @@
 .context-review .actions{margin-top:15px;margin-bottom:10px}
 @media(max-width:800px){.context-group{padding:0 10px}.context-metrics>div{padding:9px}.context-metrics strong{font-size:22px}}
 @media(max-width:380px){.context-metrics span{font-size:11px}.context-summary .case-title{flex-wrap:wrap}}
+
+/* Coaching cycle: evidence samples and hands-on service records. */
+.coach-tabs{margin-top:22px}
+.coach-form{margin-bottom:18px}
+.coach-form input[type=number]{display:block;width:100%;min-height:44px;margin-top:5px;padding:8px;border:1px solid #b8c2b6;border-radius:4px;font:inherit;background:white;color:var(--ink)}
+.coach-chart{margin:18px 0;padding:12px;border:1px solid var(--line);border-radius:5px;background:var(--wash)}
+.coach-bar-row{display:grid;grid-template-columns:minmax(90px,1fr) minmax(90px,2fr) 49px;align-items:center;gap:10px;margin:12px 0;font-size:13px}
+.coach-bar-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.coach-track{height:17px;background:#e4e9e2;position:relative;border-radius:2px}
+.coach-fill{height:100%;background:#536d50;border-radius:2px}
+.coach-fill.baseline{background:#a4ab91}
+.coach-track i{height:25px;border-left:2px dashed #705327;position:absolute;top:-4px;transform:translateX(-1px)}
+.coach-scroll{overflow-x:auto;margin:10px 0 20px}
+.coach-table{width:100%;border-collapse:collapse;font-size:13px;min-width:490px}
+.coach-table th,.coach-table td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.coach-table th{background:var(--wash);font-size:12px}
+.coach-table td:nth-child(3),.coach-table td:nth-child(4){font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:480px){.coach-bar-row{grid-template-columns:77px minmax(65px,1fr) 42px;gap:6px;font-size:12px}.coach-chart{padding:9px}}
