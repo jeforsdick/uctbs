@@ -61,6 +61,20 @@ Discuss one question at a time. Do not silently implement policy before approval
 7. **Funding and equity.** If appropriations cannot support demand, determine permissible cost-sharing, subsidy/waiver, partner agreements and expansion decisions; actual costs and funding terms need verification.
 8. **Governance and launch.** Identify the host, formal decision authority, data stewardship, privacy/accessibility requirements, research separation and approved platforms. No real data until authorized.
 
+## Founder discussion updates · working design decisions
+
+The following directions were explicitly discussed and affirmed in the founder-design conversation. These are working design choices, not institutional approvals or implemented workflow changes:
+
+- Review requests in receipt order as the default. Preserve the original receipt date while waiting; use available role-appropriate capacity rather than block every service behind an unrelated role bottleneck. Protect agreed commitments and maintain contact while waiting. Exact response expectations, exception rules and wait-list procedures remain open.
+- The proposed Implementation & Innovation Co-Director conducts initial review, gathers and presents relevant information, and facilitates the multidisciplinary Service Coordination and Data Review Committee. Administrative support may help with logistics. The committee collaboratively matches services and assigns leads.
+- Trust specialists to develop and adapt support within the agreed scope. The committee is a communication and collaborative problem-solving space; significant changes to intensity, staff time or scope return to it.
+- Maintain one overarching district/charter relationship with a primary implementation liaison who leads most of the work where feasible and draws on other specialists when expertise or capacity requires it. Allow separately scoped engagements underneath the relationship.
+- Implementation science is the primary driver. Work alongside partners to develop systems, materials and procedures that fit local context, with a continuing focus on local responsibility and sustainable implementation.
+- Use one shared living implementation plan; reuse existing district planning tools when useful and retain only brief necessary internal contact notes.
+- Evaluation framework: a proposed source-linked [measurement framework](evaluation-framework.html) now specifies 25 measure families, eight proportional protocols and a crosswalk to all 15 existing accountability indicators. No new mandatory battery, threshold, validation or budget change was approved. Pilot burden, instrument selection, actual data access and evaluation criteria remain open.
+
+The above clarifies the design discussion; the underlying intake, capacity reservation, waiting-list and version-history gaps identified in this review are not yet resolved by adding the evaluation reference.
+
 ## Recommended consolidation sequence
 
 1. Resolve decision 1 and the front-door responsibilities. Design the single request-to-commitment lifecycle, including waiting and re-entry.
