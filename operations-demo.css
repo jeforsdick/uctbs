@@ -84,3 +84,10 @@
 .coach-table th{background:var(--wash);font-size:12px}
 .coach-table td:nth-child(3),.coach-table td:nth-child(4){font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:480px){.coach-bar-row{grid-template-columns:77px minmax(65px,1fr) 42px;gap:6px;font-size:12px}.coach-chart{padding:9px}}
+
+/* Engagement-specific monitoring and evidence review. */
+.monitor-form{margin-bottom:18px}
+.monitor-form input[type=number]{display:block;width:100%;min-height:44px;margin-top:5px;padding:8px;border:1px solid #b8c2b6;border-radius:4px;font:inherit;background:white;color:var(--ink)}
+.monitor-caveats{margin:10px 0 20px;padding:12px 12px 12px 30px;border-left:3px solid var(--honey);background:var(--sand);font-size:14px}
+.monitor-caveats li{padding:3px 0}
+.coach-bar-row strong{overflow-wrap:anywhere}
