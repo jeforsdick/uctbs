@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.5",
+  "version": "2.6",
   "as_of": "2026-12-04",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -2795,6 +2795,582 @@
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-167"
+    },
+    {
+      "id": "UTL-01",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Brings together university expertise to help districts improve existing services, address capacity gaps and develop initiatives in classrooms, schools or districts.",
+      "source": "University of Utah · PACE · Partnership for Autism, Clinical Behavioral, and Educational Supports",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://ed-psych.utah.edu/labs-centers/",
+      "website_locations": [
+        "detail-utah-story.html#utl-01"
+      ],
+      "population_or_scope": "School and district assistance. Published scope includes general and special education; specific district agreements are not listed in this description.",
+      "limitations": "The lab directory confirms a published offering, not available capacity, active contracts or service outcomes.",
+      "follow_up": "Confirm current services and possible collaboration directly. A high-priority potential partner and a close service overlap. Compare service scope, funding, referral and staffing before proposing additional direct assistance.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-168"
+    },
+    {
+      "id": "UTL-02",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Describes general education consultation, Tier 1 and Tier 2 implementation-fidelity assessment, professional learning, sustainable programming and supervised graduate training.",
+      "source": "University of Utah · U-TTEC Lab · Behavior Response Support Team (BRST)",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://utahsmhc.org/school-behavioral-supports",
+      "website_locations": [
+        "detail-utah-story.html#utl-02"
+      ],
+      "population_or_scope": "School consultation and practitioner preparation. Published within the Utah School Mental Health Collaborative's U-TTEC research pages.",
+      "limitations": "Archived/research program description; confirm current operating scope and capacity directly.",
+      "follow_up": "Confirm current services and possible collaboration directly. Learn from the existing implementation and graduate-supervision model; clarify which service functions continue and where collaboration is useful.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-169"
+    },
+    {
+      "id": "UTL-03",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Offers needs assessments, evaluation, strategic planning, organizational capacity building, professional learning, communities of practice and leadership coaching.",
+      "source": "University of Utah · Utah Education Policy Center (UEPC)",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://uepc.utah.edu/",
+      "website_locations": [
+        "detail-utah-story.html#utl-03"
+      ],
+      "population_or_scope": "Research, evaluation and technical assistance. Existing partnerships with educational organizations across Utah and beyond.",
+      "limitations": "Official center description; specific terms, availability and authorization remain to be established.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore independent evaluation, shared learning, leadership development and joint needs-assessment work rather than duplicating general systems support.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-170"
+    },
+    {
+      "id": "UTL-04",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Offers ABA graduate preparation and special education licensure programs that include assessment, intervention, behavior support and applied experiences.",
+      "source": "University of Utah · Applied Behavior Analysis and special education preparation",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://education.utah.edu/departments-admissions/sped-degrees.php",
+      "website_locations": [
+        "detail-utah-story.html#utl-04"
+      ],
+      "population_or_scope": "Workforce preparation. University-based programs across several special education specializations.",
+      "limitations": "Degree and licensure pathways are not a statewide direct-service program.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore guest teaching, supervised placements, collaborative research and professional learning.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-171"
+    },
+    {
+      "id": "UTL-05",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Describes accessible teacher preparation for rural and remote Utah districts to improve recruitment, employment and retention of qualified special educators.",
+      "source": "University of Utah · ACRES-SD II · Alleviating Critical Rural Educator Shortages in Severe Disabilities",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://special-ed.utah.edu/grants/acres-sd-2.php",
+      "website_locations": [
+        "detail-utah-story.html#utl-05"
+      ],
+      "population_or_scope": "Rural workforce development. Designed around local district needs and flexible admissions.",
+      "limitations": "Published project description; grant term, current cohorts and available capacity need confirmation.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore behavioral coaching and local capacity-building aligned with existing rural preparation routes.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-172"
+    },
+    {
+      "id": "UTL-06",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Federal personnel-preparation project for adapted physical education, ABA and teachers of students with visual impairments. Lists scholarships for 2026–27 through 2028–29.",
+      "source": "University of Utah · Project ISPAAV",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://special-ed.utah.edu/grants/ispaav.php",
+      "website_locations": [
+        "detail-utah-story.html#utl-06"
+      ],
+      "population_or_scope": "Interdisciplinary personnel preparation. Interdisciplinary seminars, professional development and internships.",
+      "limitations": "Scholarships and cohorts are described by the university; no UCTBS arrangement is established.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore shared learning and future specialist pipelines while respecting grant purpose and requirements.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-173"
+    },
+    {
+      "id": "UTL-07",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Advertises fee-based consultation, observation, coaching, FBA and behavior intervention plan development, Tier 1–3 systems analysis and staff or family training.",
+      "source": "Utah State University · USU-BEST · Center for the School of the Future",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://cehhs.usu.edu/csf/bsct/usu-best",
+      "website_locations": [
+        "detail-utah-story.html#utl-07"
+      ],
+      "population_or_scope": "School-based behavior consultation. Published for Utah school leaders, educators and specialists.",
+      "limitations": "Do not infer the program has closed or is fully staffed; verify current rates, capacity and delivery.",
+      "follow_up": "Confirm current services and possible collaboration directly. Evaluate sponsored access, referrals, shared delivery or expansion of BEST before adding overlapping services.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-015"
+    },
+    {
+      "id": "UTL-08",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Provides workshops and short- and longer-term consultation; its intensive model builds district capacity to serve children with autism.",
+      "source": "Utah State University · ASSERT · Autism Support Services: Education, Research, and Training",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://cehhs.usu.edu/assert/for-professionals",
+      "website_locations": [
+        "detail-utah-story.html#utl-08"
+      ],
+      "population_or_scope": "Autism-focused training and consultation. The program page lists Granite, Nebo and Weber school districts as partners.",
+      "limitations": "Partner list reflects the published page, not independently confirmed current contracts.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore mutually complementary referrals, autism-specific professional learning and local practitioner training.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-174"
+    },
+    {
+      "id": "UTL-09",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Provides technical assistance and professional development at federal, state and local levels, including special education systems and policy implementation.",
+      "source": "Utah State University · TAESE · Institute for Disability Research, Policy & Practice",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://idrpp.usu.edu/about/divisions",
+      "website_locations": [
+        "detail-utah-story.html#utl-09"
+      ],
+      "population_or_scope": "Special education technical assistance. The institute describes a multistate technical-assistance portfolio.",
+      "limitations": "National technical-assistance description does not establish Utah K–12 behavior coaching availability.",
+      "follow_up": "Confirm current services and possible collaboration directly. Connect to established technical assistance and accessible-resource expertise; clarify Utah-specific scope.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-175"
+    },
+    {
+      "id": "UTL-10",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Offers clinical assessment, individualized intervention, caregiver training and consultation, with school- and home-based options.",
+      "source": "Utah State University · Behavior Support Services · Sorenson Center",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://cehhs.usu.edu/scce/services/behavior-support",
+      "website_locations": [
+        "detail-utah-story.html#utl-10"
+      ],
+      "population_or_scope": "Clinical behavioral services. Outpatient and intensive outpatient pathways under qualified clinical supervision.",
+      "limitations": "Clinical services are not equivalent to schoolwide systems coaching; eligibility, coverage and capacity vary.",
+      "follow_up": "Confirm current services and possible collaboration directly. Develop appropriate clinical referrals and clarify the distinction between educational implementation support and treatment.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-176"
+    },
+    {
+      "id": "UTL-11",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "The July 2026 CITES organizational chart lists positive behavior support within its education support division, alongside professional development and education research functions.",
+      "source": "Brigham Young University · CITES · Positive Behavior Support Initiative",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://autism.byu.edu/cites/leadership/organization",
+      "website_locations": [
+        "detail-utah-story.html#utl-11"
+      ],
+      "population_or_scope": "Research and district partnership. CITES supports the BYU–Public School Partnership.",
+      "limitations": "The organizational chart confirms a listed initiative, not current consultation availability or program outcomes.",
+      "follow_up": "Confirm current services and possible collaboration directly. Invite collaboration on schoolwide and classroom behavior practices, resource dissemination and research.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-177"
+    },
+    {
+      "id": "UTL-12",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Yearlong coaching training for district-selected educators and university personnel, informed by Jim Knight's work.",
+      "source": "Brigham Young University · Instructional Coaching Academy",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://byupartnership.org/instructional-coaching-academy",
+      "website_locations": [
+        "detail-utah-story.html#utl-12"
+      ],
+      "population_or_scope": "Job-embedded professional development. Operates through the BYU–Public School Partnership.",
+      "limitations": "Participation is district-selected; confirm curriculum, access, costs and capacity.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore collaboration on behavioral coaching competencies rather than assuming Utah needs a duplicate coaching academy.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-178"
+    },
+    {
+      "id": "UTL-13",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "A 2023 peer-reviewed pilot investigated Class-Wide Function-Related Intervention Teams with four alternative high school teachers.",
+      "source": "Brigham Young University · CW-FIT classroom behavior research",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://scholarsarchive.byu.edu/facpub/7644/",
+      "website_locations": [
+        "detail-utah-story.html#utl-13"
+      ],
+      "population_or_scope": "Applied research. Illustrates the university's applied research on positive behavior support and teacher implementation.",
+      "limitations": "Small A–B pilot, not a statewide effectiveness estimate or evidence of an ongoing service program.",
+      "follow_up": "Confirm current services and possible collaboration directly. Share research, practical examples and appropriate implementation resources with Utah schools.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-179"
+    },
+    {
+      "id": "UTL-14",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Fall 2026 course description includes routines, expectations, function-based thinking, LRBI, trauma-informed practices and school practicum.",
+      "source": "Southern Utah University · Creating and Managing Behavior in the Learning Environments",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://my.suu.edu/syllabus/202630/SPED-4120-30I/",
+      "website_locations": [
+        "detail-utah-story.html#utl-14"
+      ],
+      "population_or_scope": "Teacher preparation. Teacher preparation with applied school experience.",
+      "limitations": "Course description documents preparation, not a dedicated regional behavioral consultation program.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore shared classroom behavior competencies and local mentoring opportunities in southern Utah.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-180"
+    },
+    {
+      "id": "UTL-15",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Describes school district and educator training, family education, resource coordination and autism-related transition programming.",
+      "source": "Utah Valley University · Melisa Nellesen Center for Autism",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.uvu.edu/autism/about.html",
+      "website_locations": [
+        "detail-utah-story.html#utl-15"
+      ],
+      "population_or_scope": "Educator and family training. Objectives include university, district, family and community collaboration.",
+      "limitations": "Autism-specific mission; confirm actual training availability and participant access.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore complementary learning and referral pathways for autism and family support.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-181"
+    },
+    {
+      "id": "UTL-16",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Prepares elementary and mild/moderate special educators with repeated field placements and opportunities for reflective practice and networking.",
+      "source": "Weber State University · Elementary and Special Education",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.weber.edu/majors/elementary-special-education.html",
+      "website_locations": [
+        "detail-utah-story.html#utl-16"
+      ],
+      "population_or_scope": "Educator preparation. Practicum and student-teaching placements provide applied experience.",
+      "limitations": "Preparation pathway, not a confirmed external school behavior-coaching service.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore behavior-support coursework alignment, guest teaching, mentoring and placement partnerships.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-182"
+    },
+    {
+      "id": "UTL-17",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Includes classroom management, behavior supports in inclusive classrooms and multiple special education practicums.",
+      "source": "Utah Tech University · Special Education Program",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://education.utahtech.edu/special-education/",
+      "website_locations": [
+        "detail-utah-story.html#utl-17"
+      ],
+      "population_or_scope": "Educator preparation. School district partnerships may provide paid employment opportunities while students train.",
+      "limitations": "Confirm current courses and agreements; no direct UCTBS partnership or districtwide service established.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore southern Utah workforce preparation, applied experience and links with regional partners.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-183"
+    },
+    {
+      "id": "UTL-18",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Snow's 2025 plan describes a 2024 agreement with UVU for a joint elementary teacher-preparation pathway at Ephraim.",
+      "source": "Snow College and Utah Valley University · Joint elementary education pathway",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://helpdesk.snow.edu/offices/administration/reinvestment2025/",
+      "website_locations": [
+        "detail-utah-story.html#utl-18"
+      ],
+      "population_or_scope": "Rural teacher pipeline. Snow provides associate-level preparation and UVU the bachelor's-level and certification pathway described in the plan.",
+      "limitations": "Plan documents the agreement and historical cohort timeline; verify present enrollment and services.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore how behavior support competencies can reach rural teacher candidates through existing pathways.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-184"
+    },
+    {
+      "id": "UTL-19",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Offers two-year education preparation for transfer into elementary, early childhood or special education programs.",
+      "source": "Salt Lake Community College · Education Department and transfer preparation",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.slcc.edu/education/index.aspx",
+      "website_locations": [
+        "detail-utah-story.html#utl-19"
+      ],
+      "population_or_scope": "Educator preparation. Transfer pathways to four-year institutions.",
+      "limitations": "Associate program does not itself lead to professional teacher licensure.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore foundational learning before students enter licensure programs.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-185"
+    },
+    {
+      "id": "UTL-20",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Graduate licensure pathway includes classroom management, differentiated teaching and extensive K–12 classroom experience.",
+      "source": "Westminster University · Master of Arts in Teaching",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://catalog.westminsteru.edu/current/graduate/programs/education-programs/master-of-arts-in-teaching.html",
+      "website_locations": [
+        "detail-utah-story.html#utl-20"
+      ],
+      "population_or_scope": "Educator preparation. School-based practice is part of program preparation.",
+      "limitations": "Published curriculum, not evidence of direct external behavior-support services.",
+      "follow_up": "Confirm current services and possible collaboration directly. Invite collaboration on professional preparation and applied behavior-support learning.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-186"
+    },
+    {
+      "id": "UTL-21",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Partners with educators and researchers to identify, study, curate and disseminate effective practices statewide.",
+      "source": "USBE · ULEAD Education and statewide clearinghouse",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.schools.utah.gov/ulead/about",
+      "website_locations": [
+        "detail-utah-story.html#utl-21"
+      ],
+      "population_or_scope": "Research-practice coordination. The clearinghouse is an established statewide knowledge-sharing mechanism.",
+      "limitations": "Published mission; utilization and behavior-specific coverage require assessment.",
+      "follow_up": "Confirm current services and possible collaboration directly. Link to ULEAD resources and coordinate dissemination rather than create a competing clearinghouse.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-187"
+    },
+    {
+      "id": "UTL-22",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "The repository lists joint U of U/USU research on teacher retention through classroom management and SUU research on coaching in trauma-informed classroom management.",
+      "source": "ULEAD · University of Utah · USU · SUU · Classroom management research in Utah",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.schools.utah.gov/ulead/repository/index",
+      "website_locations": [
+        "detail-utah-story.html#utl-22"
+      ],
+      "population_or_scope": "Documented research collaboration. Existing public research products establish collaboration across university and state settings.",
+      "limitations": "Repository listing establishes project existence, not ongoing funding, delivery or effects.",
+      "follow_up": "Confirm current services and possible collaboration directly. Connect researchers and practitioners; share applied findings and identify implementation or follow-up opportunities.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-188"
+    },
+    {
+      "id": "UTL-23",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Cooperative statewide preparation of educators and specialists supporting children with sensory impairments, including via distance education.",
+      "source": "University of Utah and Utah State University · Multi-University Consortium for Teacher Preparation in Sensory Impairments",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://special-ed.utah.edu/consortium/",
+      "website_locations": [
+        "detail-utah-story.html#utl-23"
+      ],
+      "population_or_scope": "Joint workforce development. Formal collaboration between the two special education departments.",
+      "limitations": "Sensory-impairment preparation is a distinct mission, not a general behavior-support service.",
+      "follow_up": "Confirm current services and possible collaboration directly. Study the institutional arrangements as a potential precedent for complementary behavioral workforce development.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-189"
+    },
+    {
+      "id": "UTL-24",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "The accepted-partners directory lists employer and instruction partners, including LEAs, Snow, SLCC, Utah, USU, UVU, Weber and Western Governors University.",
+      "source": "USBE · districts, charters and colleges · Utah Registered Apprenticeship Program for Teachers (U-RAPT)",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.schools.utah.gov/licensing/urapt/partners",
+      "website_locations": [
+        "detail-utah-story.html#utl-24"
+      ],
+      "population_or_scope": "Statewide workforce partnership. Provides an existing cross-institution pathway to paid, practice-based teacher preparation.",
+      "limitations": "Partner list is dynamic; verify program stage, role and current terms.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore behavior-support competencies within existing apprenticeship and mentoring infrastructure.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-190"
+    },
+    {
+      "id": "UTL-25",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Connects high school students to paid classroom experience and preparation for a degree and K–12 teaching license, including elementary and special education options.",
+      "source": "Salt Lake City School District · SLCC · University of Utah · TRAC Teacher Youth Apprenticeship",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://education.utah.edu/news/u-joins-trac.php",
+      "website_locations": [
+        "detail-utah-story.html#utl-25"
+      ],
+      "population_or_scope": "Multi-institution workforce pathway. Published three-institution partnership.",
+      "limitations": "Published initiative description, not an outcome evaluation or open UCTBS training placement.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore early exposure to effective classroom support and mentoring without creating a separate pipeline.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-191"
+    },
+    {
+      "id": "UTL-26",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Established in 1984, the partnership describes five school districts and university teacher-preparation units working together on educational improvement.",
+      "source": "BYU and public school districts · BYU–Public School Partnership",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://byupartnership.org/about-us",
+      "website_locations": [
+        "detail-utah-story.html#utl-26"
+      ],
+      "population_or_scope": "Longstanding institutional collaboration. An existing regional university-district partnership with leadership and professional learning functions.",
+      "limitations": "The published five-district description is not a verified current service count or statewide coverage assessment.",
+      "follow_up": "Confirm current services and possible collaboration directly. Learn from its longevity, shared governance and collaboration model; coordinate with CITES and existing district leadership.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-192"
+    },
+    {
+      "id": "UTL-27",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Publishes Tier 1 behavior support training, Tier 2/3 training and PBIS-related learning for regional educators.",
+      "source": "Northeastern Utah Educational Services (NUES) · Regional behavior and PBIS professional development",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.nucenter.org/services/professional-development/region-professional-development/",
+      "website_locations": [
+        "detail-utah-story.html#utl-27"
+      ],
+      "population_or_scope": "Regional shared services. Regional member LEAs access shared professional learning.",
+      "limitations": "Confirm eligibility, schedules, available staff and sustained coaching capacity.",
+      "follow_up": "Confirm current services and possible collaboration directly. Coordinate regionally and avoid duplicating established training and coaching.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-193"
+    },
+    {
+      "id": "UTL-28",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Describes regional service areas and school/district membership, with responsibilities varying according to local needs.",
+      "source": "CUES · NUES · SEDC · SESC · Utah's four Regional Education Service Agencies",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.nucenter.org/about-nues/regional-education-service-agencies/",
+      "website_locations": [
+        "detail-utah-story.html#utl-28"
+      ],
+      "population_or_scope": "Regional educational infrastructure. Four regional agencies already serve rural school systems; specific offerings differ.",
+      "limitations": "Directory membership and services change; not evidence of uniform behavioral support across all four agencies.",
+      "follow_up": "Confirm current services and possible collaboration directly. Use existing regional relationships to explore access, shared specialist capacity and local referral routes.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-194"
+    },
+    {
+      "id": "UTL-29",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Published model includes consultation, individualized behavior planning, classroom observation, data reviews, fidelity checks and fading.",
+      "source": "Granite School District · General Education Behavior Specialists",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.graniteschools.org/ccr/general-education-behavior-specialists/",
+      "website_locations": [
+        "detail-utah-story.html#utl-29"
+      ],
+      "population_or_scope": "Local behavior consultation and implementation. Local support for general education students and school teams.",
+      "limitations": "Published service model may not reflect current staffing or service configuration; verify directly.",
+      "follow_up": "Confirm current services and possible collaboration directly. Invite sharing of approved resources and district-level implementation lessons; avoid replacing local staff.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-195"
+    },
+    {
+      "id": "UTL-30",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Publishes its PBIS framework, behavioral instructional priorities and district team.",
+      "source": "Canyons School District · District PBIS Team",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.canyonsdistrict.org/pbis/",
+      "website_locations": [
+        "detail-utah-story.html#utl-30"
+      ],
+      "population_or_scope": "Schoolwide behavioral systems. Integrates behavioral supports within a district systems approach.",
+      "limitations": "Published framework and team list do not establish implementation fidelity or outcomes.",
+      "follow_up": "Confirm current services and possible collaboration directly. Learn from districtwide implementation and coaching; share lessons with permission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-196"
+    },
+    {
+      "id": "UTL-31",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Describes collaborative classroom support, positive routines and behavior practices, and short-term targeted assistance when appropriate.",
+      "source": "Davis School District · Behavior Support Team",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://www.davis.k12.ut.us/page/behavior-support-team",
+      "website_locations": [
+        "detail-utah-story.html#utl-31"
+      ],
+      "population_or_scope": "Classroom-based support. Local student and family resources team with behavior specialists.",
+      "limitations": "Service description does not establish current caseload, staffing capacity or results.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore district-led local workforce development, referrals and sharing practical resources.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-197"
+    },
+    {
+      "id": "UTL-32",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Publishes school consultation, educator learning and assistance with data-informed individualized behavior plans.",
+      "source": "Jordan School District · Jordan Behavior Assistance Team (JBAT)",
+      "publication_date": "Published institutional description; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://behavior.jordandistrict.org/",
+      "website_locations": [
+        "detail-utah-story.html#utl-32"
+      ],
+      "population_or_scope": "Consultation and professional learning. District-based services and training pathways.",
+      "limitations": "Confirm actual access, capacity and response times; no evaluation of outcomes implied.",
+      "follow_up": "Confirm current services and possible collaboration directly. Explore shared resources, cross-district learning and complementary assistance when requested.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-198"
     }
   ],
   "source_inventory": [
@@ -3075,7 +3651,8 @@
         "USU-BEST service description"
       ],
       "pages": [
-        "utah-story.html"
+        "utah-story.html",
+        "detail-utah-story.html"
       ],
       "cited_urls": [
         "https://cehhs.usu.edu/csf/bsct/usu-best"
@@ -5545,6 +6122,502 @@
       "status": "inspected",
       "reviewed_on": "2026-12-04",
       "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-168",
+      "url": "https://ed-psych.utah.edu/labs-centers/",
+      "website_labels": [
+        "University of Utah · PACE · Partnership for Autism, Clinical Behavioral, and Educational Supports"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://ed-psych.utah.edu/labs-centers/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-169",
+      "url": "https://utahsmhc.org/school-behavioral-supports",
+      "website_labels": [
+        "University of Utah · U-TTEC Lab · Behavior Response Support Team (BRST)"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://utahsmhc.org/school-behavioral-supports"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-170",
+      "url": "https://uepc.utah.edu/",
+      "website_labels": [
+        "University of Utah · Utah Education Policy Center (UEPC)"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://uepc.utah.edu/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-171",
+      "url": "https://education.utah.edu/departments-admissions/sped-degrees.php",
+      "website_labels": [
+        "University of Utah · Applied Behavior Analysis and special education preparation"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://education.utah.edu/departments-admissions/sped-degrees.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-172",
+      "url": "https://special-ed.utah.edu/grants/acres-sd-2.php",
+      "website_labels": [
+        "University of Utah · ACRES-SD II · Alleviating Critical Rural Educator Shortages in Severe Disabilities"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://special-ed.utah.edu/grants/acres-sd-2.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-173",
+      "url": "https://special-ed.utah.edu/grants/ispaav.php",
+      "website_labels": [
+        "University of Utah · Project ISPAAV"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://special-ed.utah.edu/grants/ispaav.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-174",
+      "url": "https://cehhs.usu.edu/assert/for-professionals",
+      "website_labels": [
+        "Utah State University · ASSERT · Autism Support Services: Education, Research, and Training"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://cehhs.usu.edu/assert/for-professionals"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-175",
+      "url": "https://idrpp.usu.edu/about/divisions",
+      "website_labels": [
+        "Utah State University · TAESE · Institute for Disability Research, Policy & Practice"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://idrpp.usu.edu/about/divisions"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-176",
+      "url": "https://cehhs.usu.edu/scce/services/behavior-support",
+      "website_labels": [
+        "Utah State University · Behavior Support Services · Sorenson Center"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://cehhs.usu.edu/scce/services/behavior-support"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-177",
+      "url": "https://autism.byu.edu/cites/leadership/organization",
+      "website_labels": [
+        "Brigham Young University · CITES · Positive Behavior Support Initiative"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://autism.byu.edu/cites/leadership/organization"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-178",
+      "url": "https://byupartnership.org/instructional-coaching-academy",
+      "website_labels": [
+        "Brigham Young University · Instructional Coaching Academy"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://byupartnership.org/instructional-coaching-academy"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-179",
+      "url": "https://scholarsarchive.byu.edu/facpub/7644/",
+      "website_labels": [
+        "Brigham Young University · CW-FIT classroom behavior research"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://scholarsarchive.byu.edu/facpub/7644/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-180",
+      "url": "https://my.suu.edu/syllabus/202630/SPED-4120-30I/",
+      "website_labels": [
+        "Southern Utah University · Creating and Managing Behavior in the Learning Environments"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://my.suu.edu/syllabus/202630/SPED-4120-30I/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-181",
+      "url": "https://www.uvu.edu/autism/about.html",
+      "website_labels": [
+        "Utah Valley University · Melisa Nellesen Center for Autism"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.uvu.edu/autism/about.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-182",
+      "url": "https://www.weber.edu/majors/elementary-special-education.html",
+      "website_labels": [
+        "Weber State University · Elementary and Special Education"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.weber.edu/majors/elementary-special-education.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-183",
+      "url": "https://education.utahtech.edu/special-education/",
+      "website_labels": [
+        "Utah Tech University · Special Education Program"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://education.utahtech.edu/special-education/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-184",
+      "url": "https://helpdesk.snow.edu/offices/administration/reinvestment2025/",
+      "website_labels": [
+        "Snow College and Utah Valley University · Joint elementary education pathway"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://helpdesk.snow.edu/offices/administration/reinvestment2025/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-185",
+      "url": "https://www.slcc.edu/education/index.aspx",
+      "website_labels": [
+        "Salt Lake Community College · Education Department and transfer preparation"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.slcc.edu/education/index.aspx"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-186",
+      "url": "https://catalog.westminsteru.edu/current/graduate/programs/education-programs/master-of-arts-in-teaching.html",
+      "website_labels": [
+        "Westminster University · Master of Arts in Teaching"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://catalog.westminsteru.edu/current/graduate/programs/education-programs/master-of-arts-in-teaching.html"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-187",
+      "url": "https://www.schools.utah.gov/ulead/about",
+      "website_labels": [
+        "USBE · ULEAD Education and statewide clearinghouse"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.schools.utah.gov/ulead/about"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-188",
+      "url": "https://www.schools.utah.gov/ulead/repository/index",
+      "website_labels": [
+        "ULEAD · University of Utah · USU · SUU · Classroom management research in Utah"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.schools.utah.gov/ulead/repository/index"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-189",
+      "url": "https://special-ed.utah.edu/consortium/",
+      "website_labels": [
+        "University of Utah and Utah State University · Multi-University Consortium for Teacher Preparation in Sensory Impairments"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://special-ed.utah.edu/consortium/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-190",
+      "url": "https://www.schools.utah.gov/licensing/urapt/partners",
+      "website_labels": [
+        "USBE · districts, charters and colleges · Utah Registered Apprenticeship Program for Teachers (U-RAPT)"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.schools.utah.gov/licensing/urapt/partners"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-191",
+      "url": "https://education.utah.edu/news/u-joins-trac.php",
+      "website_labels": [
+        "Salt Lake City School District · SLCC · University of Utah · TRAC Teacher Youth Apprenticeship"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://education.utah.edu/news/u-joins-trac.php"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-192",
+      "url": "https://byupartnership.org/about-us",
+      "website_labels": [
+        "BYU and public school districts · BYU–Public School Partnership"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://byupartnership.org/about-us"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-193",
+      "url": "https://www.nucenter.org/services/professional-development/region-professional-development/",
+      "website_labels": [
+        "Northeastern Utah Educational Services (NUES) · Regional behavior and PBIS professional development"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.nucenter.org/services/professional-development/region-professional-development/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-194",
+      "url": "https://www.nucenter.org/about-nues/regional-education-service-agencies/",
+      "website_labels": [
+        "CUES · NUES · SEDC · SESC · Utah's four Regional Education Service Agencies"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.nucenter.org/about-nues/regional-education-service-agencies/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-195",
+      "url": "https://www.graniteschools.org/ccr/general-education-behavior-specialists/",
+      "website_labels": [
+        "Granite School District · General Education Behavior Specialists"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.graniteschools.org/ccr/general-education-behavior-specialists/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-196",
+      "url": "https://www.canyonsdistrict.org/pbis/",
+      "website_labels": [
+        "Canyons School District · District PBIS Team"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.canyonsdistrict.org/pbis/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-197",
+      "url": "https://www.davis.k12.ut.us/page/behavior-support-team",
+      "website_labels": [
+        "Davis School District · Behavior Support Team"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.davis.k12.ut.us/page/behavior-support-team"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-198",
+      "url": "https://behavior.jordandistrict.org/",
+      "website_labels": [
+        "Jordan School District · Jordan Behavior Assistance Team (JBAT)"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://behavior.jordandistrict.org/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
     }
   ]
 }
