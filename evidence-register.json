@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.7",
+  "version": "2.8",
   "as_of": "2026-12-04",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -23,7 +23,7 @@
       "website_locations": [
         "index.html#two-minute-summary",
         "executive-summary.html",
-        "evidence.html#utah",
+        "utah-story.html#utah",
         "detail-evidence.html#utah"
       ],
       "population_or_scope": "Responding Utah LEA leaders; behavior and mental health.",
@@ -44,7 +44,7 @@
       "website_locations": [
         "index.html#two-minute-summary",
         "executive-summary.html",
-        "evidence.html#utah",
+        "utah-story.html#utah",
         "detail-evidence.html#utah"
       ],
       "population_or_scope": "Responding LEAs; behavior and mental health.",
@@ -63,7 +63,7 @@
       "locator": "Printed p. 21; PDF p. 22",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=22",
       "website_locations": [
-        "evidence.html#utah",
+        "utah-story.html#utah",
         "utah-story.html#existing"
       ],
       "population_or_scope": "LEA respondents to partnership questions.",
@@ -82,8 +82,8 @@
       "locator": "Printed p. 40; PDF p. 41",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41",
       "website_locations": [
-        "evidence.html#next-steps",
-        "utah-story.html#recommendations"
+        "detail-evidence.html#next-steps",
+        "detail-utah-story.html#recommendations"
       ],
       "population_or_scope": "Recommendations of the commissioned report.",
       "limitations": "Not an endorsement of UCTBS or proof that a new center is necessary.",
@@ -193,7 +193,7 @@
       "locator": "Figure 8, p. 16; participants pp. 6–7",
       "url": "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=16",
       "website_locations": [
-        "evidence.html#utah",
+        "utah-story.html#utah",
         "detail-evidence.html#retention"
       ],
       "population_or_scope": "1,383 valid responses across the report, from departures July 1, 2024–July 31, 2025; Figure 8 item respondents.",
@@ -212,7 +212,7 @@
       "locator": "Printed pp. 6–7",
       "url": "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=6",
       "website_locations": [
-        "evidence.html#retention"
+        "detail-evidence.html#retention"
       ],
       "population_or_scope": "Educators leaving LEA employment.",
       "limitations": "Historical rate is context, not an estimate of behavior-attributable attrition.",
@@ -230,7 +230,7 @@
       "locator": "Website cites printed pp. 7, 15, 21, 35–38",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=8",
       "website_locations": [
-        "evidence.html#utah"
+        "utah-story.html#utah"
       ],
       "population_or_scope": "Survey and focus group participants.",
       "limitations": "Quote and remaining qualitative summaries need page-specific comparison.",
@@ -466,7 +466,7 @@
       "locator": "Figure 4, printed p. 8; PDF p. 11",
       "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA1100/RRA1108-12/RAND_RRA1108-12.pdf#page=11",
       "website_locations": [
-        "evidence.html#national"
+        "detail-evidence.html#national"
       ],
       "population_or_scope": "Weighted U.S. public K–12 teacher survey; 1,454 answered stressor item.",
       "limitations": "Descriptive, self-reported. Not behavior-attributable burnout.",
@@ -484,7 +484,7 @@
       "locator": "Figure 1, printed p. 3; PDF p. 6",
       "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4400/RRA4404-2/RAND_RRA4404-2.pdf#page=6",
       "website_locations": [
-        "evidence.html#national"
+        "detail-evidence.html#national"
       ],
       "population_or_scope": "2026 survey: 829 public K–12 teachers and 498 comparison adults; item n varies.",
       "limitations": "Weighted descriptive comparison, not causal; do not imply statistical significance without tests.",
@@ -979,7 +979,7 @@
       "locator": "Regional agency directory and services; NUES behavior analysis services",
       "url": "https://mynues.org/about-nues/regional-education-service-agencies/",
       "website_locations": [
-        "utah-story.html#prov-04"
+        "detail-utah-story.html#prov-04"
       ],
       "population_or_scope": "Regional member districts and charter schools; NUES describes limited assistance outside its region when available. Request and pricing arrangements differ and need confirmation.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
@@ -997,7 +997,7 @@
       "locator": "Applied Behavior Analysis graduate program; College of Education community engagement",
       "url": "https://special-ed.utah.edu/graduate/grad-specializations/grad-aba.php",
       "website_locations": [
-        "utah-story.html#prov-05"
+        "detail-utah-story.html#prov-05"
       ],
       "population_or_scope": "University admissions and coursework requirements; field placements and collaborative projects subject to agreements. Other universities' offerings require individual review.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
@@ -1015,7 +1015,7 @@
       "locator": "Collaborative overview and service model",
       "url": "https://utahsmhc.org/usmhc-introduction",
       "website_locations": [
-        "utah-story.html#prov-06"
+        "detail-utah-story.html#prov-06"
       ],
       "population_or_scope": "School and community partnerships across Utah. The Collaborative provides a contact pathway; eligibility, cost and current service capacity need confirmation.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
@@ -1052,7 +1052,7 @@
       "locator": "UtABA overview; Education and networking",
       "url": "https://www.ut-aba.org/",
       "website_locations": [
-        "utah-story.html#prov-08"
+        "detail-utah-story.html#prov-08"
       ],
       "population_or_scope": "Association events and membership; some webinars and CE credits are free for members. Other registration terms vary.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
@@ -1089,7 +1089,7 @@
       "locator": "Selected Utah district and school initiatives; Granite investment",
       "url": "economic-impact.html#local-initiatives",
       "website_locations": [
-        "utah-story.html#prov-10"
+        "detail-utah-story.html#prov-10"
       ],
       "population_or_scope": "Local processes, service eligibility, staffing and availability differ by LEA. See the selected examples on Economic Impact; a statewide inventory is not yet complete.",
       "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
@@ -1388,7 +1388,7 @@
       "locator": "Needs assessment and evaluation sections",
       "url": "impact.html#five-years",
       "website_locations": [
-        "evidence.html#upcoming-needs-assessment",
+        "utah-story.html#upcoming-needs-assessment",
         "impact.html#indicators",
         "impact.html#five-years",
         "economic-impact.html#economic-study"
@@ -1632,7 +1632,7 @@
       "website_locations": [
         "our-model.html#advisory-council",
         "proposed-team.html#leadership-routines",
-        "evidence.html#upcoming-needs-assessment"
+        "utah-story.html#upcoming-needs-assessment"
       ],
       "population_or_scope": "Proposed council members, educators, families, students, LEAs, providers and host partners.",
       "limitations": "Illustrative composition, terms and cadence; no membership, appointments, approvals or statistical representativeness. Formal governance remains distinct. Confirm applicable participation, accessibility and meeting/records procedures.",
@@ -2129,7 +2129,7 @@
       "locator": "Printed p. 6, Figure 1",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=7",
       "website_locations": [
-        "evidence.html#utah",
+        "utah-story.html#utah",
         "detail-evidence.html#utah"
       ],
       "population_or_scope": "November 2024 LEA survey.",
@@ -2148,7 +2148,7 @@
       "locator": "Printed p. 23, Figure 18",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=24",
       "website_locations": [
-        "evidence.html#access",
+        "utah-story.html#access",
         "detail-evidence.html#rural-access"
       ],
       "population_or_scope": "Responding LEAs; agree/strongly agree.",
@@ -2167,7 +2167,7 @@
       "locator": "Printed pp. 23–24, Figure 19",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=25",
       "website_locations": [
-        "evidence.html#access",
+        "utah-story.html#access",
         "detail-evidence.html#rural-access"
       ],
       "population_or_scope": "Responding LEAs; agree/strongly agree.",
@@ -3453,7 +3453,7 @@
         "RAND, 2024 State of the American Teacher Survey, Figure 4 (pp. 8–10)"
       ],
       "pages": [
-        "evidence.html"
+        "utah-story.html"
       ],
       "cited_urls": [
         "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA1100/RRA1108-12/RAND_RRA1108-12.pdf#page=11"
@@ -3469,7 +3469,7 @@
         "RAND, 2026 State of the American Teacher Survey, Figure 1 and p. 4"
       ],
       "pages": [
-        "evidence.html"
+        "utah-story.html"
       ],
       "cited_urls": [
         "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4400/RRA4404-2/RAND_RRA4404-2.pdf#page=6"
@@ -3497,7 +3497,6 @@
         "2025 Landscape Analysis recommendations (printed p. 40)"
       ],
       "pages": [
-        "evidence.html",
         "utah-story.html",
         "economic-impact.html",
         "funding.html",
@@ -3532,7 +3531,7 @@
         "USBE educator exit survey · pp. 15–17"
       ],
       "pages": [
-        "evidence.html",
+        "utah-story.html",
         "economic-impact.html"
       ],
       "cited_urls": [
