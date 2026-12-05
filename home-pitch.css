@@ -11,7 +11,7 @@ main.proposal-home{max-width:1150px}
 .pitch-carousel button:focus-visible,.pitch-card-link:focus-visible,.pitch-text-link:focus-visible{outline:3px solid var(--clay-dark);outline-offset:4px}
 .pitch-slide{min-width:0;min-height:440px}
 .pitch-slide h1,.pitch-slide h2{font:650 clamp(36px,4.4vw,61px)/1.1 var(--font-heading);letter-spacing:-.04em;max-width:1100px;margin:0 0 25px;text-wrap:balance;color:var(--heading)}
-.pitch-accent{color:var(--forest-dark)}
+.pitch-accent{color:#356b47}
 .pitch-slide-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.03fr);align-items:center;gap:46px}
 .pitch-slide-copy .lead{font-size:clamp(19px,2vw,23px);line-height:1.45;margin:0 0 14px}
 .pitch-slide-copy p{font-size:17px;line-height:1.65;margin:0 0 16px}
