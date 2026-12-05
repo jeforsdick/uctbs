@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.3",
+  "version": "2.4",
   "as_of": "2026-12-04",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -496,72 +496,76 @@
       "id": "RES-03",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "SWPBIS trial in 37 elementary schools: 12,344 children, four school years; adjusted odds of office referral 0.67 in intervention versus comparison schools.",
+      "claim": "Improved several teacher-rated behavioral and social-emotional outcomes; adjusted odds of an office discipline referral were 0.67 in intervention schools.",
       "source": "Bradshaw, Waasdorp & Leaf, Pediatrics",
       "publication_date": "2012",
       "locator": "Abstract, Results; full-text results",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23071207/",
       "website_locations": [
-        "evidence.html#research"
+        "evidence.html#research",
+        "detail-evidence.html#research-pbis"
       ],
-      "population_or_scope": "Group-randomized elementary school trial.",
-      "limitations": "Odds are not an absolute probability reduction; result does not predict UCTBS impact.",
-      "follow_up": "Clarify existing '33% less likely' wording as 33% lower adjusted odds at next content revision.",
-      "reviewed_on": "2026-12-02",
+      "population_or_scope": "Cluster randomized effectiveness trial. 37 elementary schools; 12,344 children; four school years.",
+      "limitations": "Foundational older study; the odds ratio is not a 33% reduction in probability. Elementary sample; not a Center effect.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-005"
     },
     {
       "id": "RES-04",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "A review of 28 single-case articles found improved teacher adherence with implementation strategies beyond baseline and initial group training.",
+      "claim": "Implementation strategies improved adherence beyond baseline and initial group training alone; more behavior change techniques were associated with larger effects.",
       "source": "Merle et al., Journal of School Psychology",
       "publication_date": "2022",
       "locator": "Published abstract; 28 articles, 122 effect sizes",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35190070/",
       "website_locations": [
-        "evidence.html#research"
+        "evidence.html#research",
+        "detail-evidence.html#research-coaching"
       ],
-      "population_or_scope": "General education teacher use of evidence-based social-emotional-behavioral practices.",
-      "limitations": "Single-case meta-analysis; not evidence of effects of UCTBS. Abstract-level check.",
-      "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "population_or_scope": "Single-case meta-analysis. 28 articles, 122 effect sizes, 15 strategies.",
+      "limitations": "Single-case effect metrics should not be compared directly with group trial effects.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-006"
     },
     {
       "id": "RES-05",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Teacher coaching meta-analysis of 60 causal studies found positive effects on instruction and achievement, with smaller effects in larger programs.",
+      "claim": "Pooled effects were 0.49 SD on instruction and 0.18 SD on achievement; larger programs had smaller effects on average.",
       "source": "Kraft, Blazar & Hogan, Review of Educational Research",
       "publication_date": "2018",
       "locator": "Published abstract; 88(4), 547–588",
       "url": "https://doi.org/10.3102/0034654318759268",
       "website_locations": [
-        "evidence.html#research"
+        "evidence.html#research",
+        "detail-evidence.html#research-coaching"
       ],
-      "population_or_scope": "Much evidence from early and elementary literacy coaching.",
-      "limitations": "Not all behavior-specific; extrapolation and scale-up require care. Abstract-level check.",
-      "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "population_or_scope": "Meta-analysis of causal designs. 60 studies; many focused on early and elementary literacy.",
+      "limitations": "Not predominantly behavioral coaching; no direct inference to Utah or Center-scale effects.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-007"
     },
     {
       "id": "RES-06",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Family-school interventions meta-analysis included 117 group-design studies and found positive social-behavioral and mental health effects.",
+      "claim": "Positive pooled effects on social-behavioral competence (0.332) and mental health (0.391); relational and structural components were associated with outcomes.",
       "source": "Sheridan et al., Review of Educational Research",
       "publication_date": "2019",
       "locator": "Published abstract; 89(2)",
       "url": "https://doi.org/10.3102/0034654318825437",
       "website_locations": [
-        "evidence.html#research"
+        "evidence.html#research",
+        "detail-evidence.html#research-family"
       ],
-      "population_or_scope": "Children and family-school interventions across varied settings.",
-      "limitations": "Context and components vary; does not validate UCTBS family services. Abstract-level check.",
-      "follow_up": "",
-      "reviewed_on": "2026-12-02",
+      "population_or_scope": "Group-design meta-analysis. 117 studies; 592 effect sizes.",
+      "limitations": "Varied interventions and communities; component associations are not causal tests.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
       "source_id": "SRC-008"
     },
     {
@@ -2199,7 +2203,7 @@
       "id": "RES-10",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Among 3,011 schools, the largest differences in sustained schoolwide PBIS fidelity were at the state level.",
+      "claim": "The largest differences in sustained fidelity were observed at the state level; school characteristics and speed of initial implementation were smaller predictors.",
       "source": "McIntosh et al., Predictors of Sustained Implementation of School-Wide PBIS",
       "publication_date": "2016",
       "locator": "Published abstract",
@@ -2207,11 +2211,12 @@
       "website_locations": [
         "evidence.html#why-sustain",
         "detail-evidence.html#sustainability-research",
-        "proposed-team.html"
+        "proposed-team.html",
+        "detail-evidence.html#research-sustainability"
       ],
-      "population_or_scope": "Multilevel extant data on PBIS schools.",
-      "limitations": "Observational; does not establish which statewide organization causes improvement.",
-      "follow_up": "",
+      "population_or_scope": "Multilevel observational analysis. 3,011 schools implementing SWPBIS across multiple years.",
+      "limitations": "Observational, selected implementing schools; cannot establish causation or which state model is optimal.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-136"
     },
@@ -2219,7 +2224,7 @@
       "id": "RES-11",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Three-year prospective study: early fidelity, team data use and district adoption predicted sustained Tier 1 implementation.",
+      "claim": "Early fidelity, team data use and district adoption predicted later Tier 1 fidelity.",
       "source": "McIntosh et al., Factors Predicting Sustained Implementation of a Universal Behavior Support Framework",
       "publication_date": "2018",
       "locator": "Published abstract",
@@ -2227,11 +2232,12 @@
       "website_locations": [
         "evidence.html#why-sustain",
         "detail-evidence.html#sustainability-research",
-        "proposed-team.html"
+        "proposed-team.html",
+        "detail-evidence.html#research-sustainability"
       ],
-      "population_or_scope": "860 schools across 14 states.",
-      "limitations": "Predictive, not causal; Tier 1 focus.",
-      "follow_up": "",
+      "population_or_scope": "Prospective observational study. 860 schools across 14 states over three years.",
+      "limitations": "Predictive relationships, not causal tests of specific implementation strategies.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-137"
     },
@@ -2239,18 +2245,19 @@
       "id": "RES-12",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Behavior support training meta-analysis identified 49 single-case studies; 33 designs met WWC standards with or without reservations.",
+      "claim": "Training improved teacher and student outcomes across the measured domains; ongoing coaching appeared in 20 studies.",
       "source": "Samudre et al., A Meta-Analysis on Behavioral Support Training and General Education Teacher Implementation",
       "publication_date": "2024 (online 2023)",
       "locator": "Published abstract",
       "url": "https://doi.org/10.1177/00144029231172175",
       "website_locations": [
         "evidence.html#why-sustain",
-        "detail-evidence.html#research"
+        "detail-evidence.html#research",
+        "detail-evidence.html#research-learning"
       ],
-      "population_or_scope": "General education teacher implementation studies.",
-      "limitations": "No pooled effect claimed here; not Center-scale evidence.",
-      "follow_up": "",
+      "population_or_scope": "Single-case meta-analysis. 49 studies; 33 designs met WWC standards with or without reservations.",
+      "limitations": "Heterogeneous packages and designs; effect sizes are not comparable to group trials.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-138"
     },
@@ -2258,18 +2265,19 @@
       "id": "RES-13",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Meta-analysis of 17 studies found positive generalization outcomes; in-context training and behavioral skills training contributed to generalization.",
+      "claim": "Reported positive generalization outcomes, with in-context training and behavioral skills training associated with generalization.",
       "source": "LaBrot et al., School-based consultation and coaching for promoting teachers’ generalized outcomes",
       "publication_date": "2024",
       "locator": "Published abstract",
       "url": "https://doi.org/10.1016/j.jsp.2024.101379",
       "website_locations": [
         "evidence.html#why-sustain",
-        "detail-evidence.html#research"
+        "detail-evidence.html#research",
+        "detail-evidence.html#research-coaching"
       ],
-      "population_or_scope": "School-based consultation and coaching studies.",
-      "limitations": "Heterogeneous studies; not evidence of statewide costs or impact.",
-      "follow_up": "",
+      "population_or_scope": "Meta-analysis. 17 consultation and coaching studies.",
+      "limitations": "Heterogeneous, small-scale studies; associations between features and outcomes are not causal component tests.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-139"
     },
@@ -2291,6 +2299,510 @@
       "follow_up": "Contact NUES and other regional providers during needs assessment.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-140"
+    },
+    {
+      "id": "RES-14",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Schoolwide PBIS was associated with reduced discipline and improved academic achievement; pooled effects were small to medium.",
+      "source": "Lee & Gage, Updating and expanding systematic reviews and meta-analyses on the effects of school-wide positive behavior interventions and supports (Psychology in the Schools)",
+      "publication_date": "2020",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1002/pits.22336",
+      "website_locations": [
+        "detail-evidence.html#research-pbis"
+      ],
+      "population_or_scope": "Systematic review and meta-analysis. 29 group-design studies (7 randomized trials, 22 quasi-experiments) in the US and Europe.",
+      "limitations": "Effects vary by implementation and outcome; does not evaluate the proposed Center.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-141"
+    },
+    {
+      "id": "RES-15",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Suspensions decreased (g = −0.86); no significant overall effect on office discipline referrals.",
+      "source": "Gage, Whitford, & Katsiyannis, A review of schoolwide positive behavior interventions and supports as a framework for reducing disciplinary exclusions (Journal of Special Education)",
+      "publication_date": "2018",
+      "locator": "Published abstract / accessible article",
+      "url": "https://eric.ed.gov/?id=EJ1193813",
+      "website_locations": [
+        "detail-evidence.html#research-pbis"
+      ],
+      "population_or_scope": "Systematic review and meta-analysis. 4 group experimental studies, 90 schools.",
+      "limitations": "Small study pool; different discipline outcomes need separate interpretation.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-142"
+    },
+    {
+      "id": "RES-16",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Schools receiving the equity-focused adaptation had reductions in disparities and Black students’ referral rates compared with minimal changes in controls.",
+      "source": "McIntosh et al., Equity-focused PBIS approach reduces racial inequities in school discipline: A randomized controlled trial (School Psychology)",
+      "publication_date": "2021",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1037/spq0000466",
+      "website_locations": [
+        "detail-evidence.html#research-pbis"
+      ],
+      "population_or_scope": "Randomized matched-school trial. 8 elementary schools with discipline disparities affecting Black students.",
+      "limitations": "Small, selected sample; targeted adaptation, not automatic effects of PBIS alone.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-143"
+    },
+    {
+      "id": "RES-17",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "CICO showed a moderate pooled effect across student outcomes (g = 0.42); elementary effects exceeded middle school effects.",
+      "source": "Park & Blair, Check-in/Check-out implementation in schools: a meta-analysis of group design studies (Education and Treatment of Children)",
+      "publication_date": "2020",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1007/s43494-020-00030-2",
+      "website_locations": [
+        "detail-evidence.html#research-student"
+      ],
+      "population_or_scope": "Meta-analysis. 6 group-design studies; 146 students.",
+      "limitations": "Small evidence base; not a universal match for every student or setting.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-144"
+    },
+    {
+      "id": "RES-18",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Function-based interventions improved student behavior across several inclusive settings.",
+      "source": "Walker, Chung, & Bonnet, Function-based intervention in inclusive school settings: A meta-analysis (Journal of Positive Behavior Interventions)",
+      "publication_date": "2018",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/1098300717718350",
+      "website_locations": [
+        "detail-evidence.html#research-student"
+      ],
+      "population_or_scope": "Single-case meta-analysis. 27 studies involving students with disabilities in inclusive school settings.",
+      "limitations": "Single-case literature and variation in assessment, interventions and participants.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-145"
+    },
+    {
+      "id": "RES-19",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Self-management interventions improved classroom behavior; single-case evidence also indicated academic benefits.",
+      "source": "Smith, Thompson, & Maynard, Self-management interventions for reducing challenging behaviors among school-age students: A systematic review (Campbell Systematic Reviews)",
+      "publication_date": "2022",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1002/cl2.1223",
+      "website_locations": [
+        "detail-evidence.html#research-student"
+      ],
+      "population_or_scope": "Systematic review and meta-analysis. School-age students; single-case and group designs, largely US elementary settings.",
+      "limitations": "Methodological limitations in single-case studies; few group-design studies. No evidence of adult-life outcomes here.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-146"
+    },
+    {
+      "id": "RES-20",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Describes state leadership functions, national partnerships and the development of local training, coaching and evaluation capacity to support scale-up and sustainment.",
+      "source": "Kittelman, Lewis, Goodman, & Powers, Leveraging state-level partnerships to scale-up positive behavioral interventions and supports in U.S. schools (Prevention Science)",
+      "publication_date": "2026",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1007/s11121-026-01915-1",
+      "website_locations": [
+        "detail-evidence.html#research-state"
+      ],
+      "population_or_scope": "Descriptive and qualitative study with recommendations. Structured interviews with 12 state leadership team members, plus examples and authors’ experience.",
+      "limitations": "Illustrative partnerships and interviews, not a controlled comparison of organizational models.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-147"
+    },
+    {
+      "id": "RES-21",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Describes the development of PBIS, implementation drivers, scale-up and sustainability considerations.",
+      "source": "Sugai & Horner, Sustaining and scaling positive behavioral interventions and supports: Implementation drivers, outcomes, and considerations (Exceptional Children)",
+      "publication_date": "2020",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/0014402919855331",
+      "website_locations": [
+        "detail-evidence.html#research-state"
+      ],
+      "population_or_scope": "Historical and conceptual synthesis. PBIS implementation experience across more than 26,000 schools at the time of writing.",
+      "limitations": "Descriptive national experience; not a causal evaluation of a center.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-148"
+    },
+    {
+      "id": "RES-22",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "38 provided FBA guidance and 37 provided BIP guidance; most guidance was rated inadequate on the authors’ technical-adequacy rubric.",
+      "source": "de Boer, Iovannone, Bateman, & Chan, A review of state-level guidance for implementing functional behavior assessments and behavior intervention plans (Remedial and Special Education)",
+      "publication_date": "2025",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/07419325251359970",
+      "website_locations": [
+        "detail-evidence.html#research-state"
+      ],
+      "population_or_scope": "Document review (online first). 56 US states and territories; publicly available FBA/BIP guidance.",
+      "limitations": "Document quality is not observed practice or Utah-specific capacity. Recheck publication issue before formal submission.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-149"
+    },
+    {
+      "id": "RES-23",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "The SISTER project produced 75 school-adapted implementation strategies.",
+      "source": "Cook, Lyon, Locke, Waltz, & Powell, Adapting a compilation of implementation strategies to advance school-based implementation research and practice (Prevention Science)",
+      "publication_date": "2019",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1007/s11121-019-01017-1",
+      "website_locations": [
+        "detail-evidence.html#research-implementation"
+      ],
+      "population_or_scope": "Iterative taxonomy adaptation. Seven-step adaptation of the ERIC strategy compilation to educational settings.",
+      "limitations": "A strategy taxonomy is not proof that each strategy works or a validated matching algorithm.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-150"
+    },
+    {
+      "id": "RES-24",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Identified 33 strategies; more research addressed universal than targeted or intensive interventions.",
+      "source": "Figas et al., Implementation strategies for multi-component school behavioral health interventions: a scoping review (Implementation Science Communications)",
+      "publication_date": "2026",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1186/s43058-026-01119-2",
+      "website_locations": [
+        "detail-evidence.html#research-implementation"
+      ],
+      "population_or_scope": "Scoping review; accepted early-access version. 78 empirical peer-reviewed articles from 2011–2024.",
+      "limitations": "Maps the distribution of research, not comparative effectiveness; accepted version may change during production.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-151"
+    },
+    {
+      "id": "RES-25",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Methods generally followed structured steps and involved stakeholders; detailed matching guidance was often missing.",
+      "source": "Vis et al., Applied methods for matching implementation strategies to determinants: a scoping review of scientific and grey literature, and qualitative exploration of practice experiences (Implementation Science)",
+      "publication_date": "2026",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1186/s13012-025-01477-w",
+      "website_locations": [
+        "detail-evidence.html#research-implementation"
+      ],
+      "population_or_scope": "Scoping review and qualitative interviews. 58 scientific articles, 10 grey literature documents and 15 implementation practitioners.",
+      "limitations": "Cross-sector evidence including Netherlands practitioners, not a school-specific validation study.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-152"
+    },
+    {
+      "id": "RES-26",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Competing responsibilities and responding to problem behavior were frequent barriers; reteaching and scheduling were common proposed strategies.",
+      "source": "Collier-Meek, Sanetti, & Boyle, Barriers to implementing classroom management and behavior support plans: An exploratory investigation (Psychology in the Schools)",
+      "publication_date": "2019",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1002/pits.22127",
+      "website_locations": [
+        "detail-evidence.html#research-fit"
+      ],
+      "population_or_scope": "Exploratory implementation-planning study. 33 teachers using classroom management or behavior support plans.",
+      "limitations": "Teacher-reported barriers in a small sample; not statewide prevalence.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-153"
+    },
+    {
+      "id": "RES-27",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Inconsistent staff implementation, insufficient resources and perceived limitations of plans were prominent reported barriers.",
+      "source": "Robertson, Kokina, & Moore, Barriers to implementing behavior intervention plans: Results of a statewide survey (Journal of Positive Behavior Interventions)",
+      "publication_date": "2020",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/1098300720908013",
+      "website_locations": [
+        "detail-evidence.html#research-fit"
+      ],
+      "population_or_scope": "Statewide survey. More than 600 teachers.",
+      "limitations": "Self-report from one state; beliefs about causes do not establish intervention ineffectiveness.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-154"
+    },
+    {
+      "id": "RES-28",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Following contextual-fit enhancement, fidelity increased and student problem behavior decreased; teachers rated the process favorably.",
+      "source": "Monzalve & Horner, The impact of the contextual fit enhancement protocol on behavior support plan fidelity and student behavior (Behavioral Disorders)",
+      "publication_date": "2021",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/0198742920953497",
+      "website_locations": [
+        "detail-evidence.html#research-fit"
+      ],
+      "population_or_scope": "Concurrent multiple-baseline design. 4 participants implementing behavior support plans.",
+      "limitations": "Small single-case study; cannot estimate effects of adaptation at state scale.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-155"
+    },
+    {
+      "id": "RES-29",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training.",
+      "source": "Lloyd et al., Function-based interventions in K–8 general education settings: A focus on teacher implementation (Elementary School Journal)",
+      "publication_date": "2019",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1086/703114",
+      "website_locations": [
+        "detail-evidence.html#research-fit"
+      ],
+      "population_or_scope": "Literature review. 34 studies; 70 students and interventions.",
+      "limitations": "Review of reporting practices; not an estimate of current Utah implementation.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-156"
+    },
+    {
+      "id": "RES-30",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Coaching improved observed behavior management (d = 0.60) and engagement (d = 0.41); teachers reported greater support. Teacher stress did not change.",
+      "source": "Reddy, Shernoff, & Lekwa, A randomized controlled trial of instructional coaching in high-poverty urban schools: Examining teacher practices and student outcomes (Journal of School Psychology)",
+      "publication_date": "2021",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1016/j.jsp.2021.04.001",
+      "website_locations": [
+        "detail-evidence.html#research-coaching"
+      ],
+      "population_or_scope": "Waitlist-controlled randomized trial. 106 teachers and 2,195 students in 14 urban elementary schools.",
+      "limitations": "Specific coaching model and setting; teacher-rated outcomes differ from observed outcomes.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-157"
+    },
+    {
+      "id": "RES-31",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Prompting and feedback each showed modest functional relations with practice use and classroom disruption; combining them did not consistently add benefit.",
+      "source": "Massar, Horner, Kittelman, & Conley, Mechanisms of effective coaching: Using prompting and performance feedback to improve teacher and student outcomes (Journal of Positive Behavior Interventions)",
+      "publication_date": "2023",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/10983007221133524",
+      "website_locations": [
+        "detail-evidence.html#research-coaching"
+      ],
+      "population_or_scope": "Counterbalanced concurrent multiple-baseline designs. 7 teachers.",
+      "limitations": "Small single-case sample; no universal optimum coaching package.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-158"
+    },
+    {
+      "id": "RES-32",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Models commonly used group training at the universal level and coaching at targeted or intensive levels; specific supports and decision processes varied.",
+      "source": "Bloomfield, Fox, & Leif, Multi-tiered systems of educator professional development: A systematic literature review of responsive, tiered professional development models (Journal of Positive Behavior Interventions)",
+      "publication_date": "2024",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/10983007231224028",
+      "website_locations": [
+        "detail-evidence.html#research-learning"
+      ],
+      "population_or_scope": "Systematic literature review. 20 published studies.",
+      "limitations": "Does not establish a single optimal tiered model, thresholds or statewide effectiveness.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-159"
+    },
+    {
+      "id": "RES-33",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Identifies a limited body of evidence on training practicing teachers in functional assessment and function-based intervention.",
+      "source": "Dutt, Chen, & Nair, Training in-service teachers in functional behavior assessment and function-based interventions: A scoping review (Journal of Behavioral Education)",
+      "publication_date": "2025",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1007/s10864-024-09555-7",
+      "website_locations": [
+        "detail-evidence.html#research-learning"
+      ],
+      "population_or_scope": "Scoping review with quality appraisal. 9 studies met inclusion criteria after screening.",
+      "limitations": "Small included evidence base; no comparative estimate from the abstract.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-160"
+    },
+    {
+      "id": "RES-34",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Documents teaming configurations and practices and interventions reported at Tiers 2 and 3.",
+      "source": "Nese, Kittelman, Strickland-Cohen, & McIntosh, Examining teaming and Tier 2 and 3 practices within a PBIS framework (Journal of Positive Behavior Interventions)",
+      "publication_date": "2023",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/10983007211051090",
+      "website_locations": [
+        "detail-evidence.html#research-sustainability"
+      ],
+      "population_or_scope": "Exploratory survey. School and district PBIS teams representing 718 US schools.",
+      "limitations": "Self-report and descriptive evidence; does not demonstrate the effect of a particular team structure.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-065"
+    },
+    {
+      "id": "RES-35",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Coached local staff facilitated the PTR model with high fidelity; teacher plan implementation and student behavior improved.",
+      "source": "Ayres, Blair, & Kwak, Coaching school-based professionals to facilitate implementation of Prevent-Teach-Reinforce with teachers for students with externalizing behavior (Journal of Positive Behavior Interventions)",
+      "publication_date": "2026",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/10983007251335913",
+      "website_locations": [
+        "detail-evidence.html#research-sustainability"
+      ],
+      "population_or_scope": "Nonconcurrent multiple-baseline design. 3 school-based professionals; 6 teacher-student dyads in 3 schools.",
+      "limitations": "Small sample and specific intervention; does not establish statewide scalability or maintenance through turnover.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-161"
+    },
+    {
+      "id": "RES-36",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Burnout dimensions were positively associated with intentions to quit; satisfaction was negatively associated. The two jointly accounted for 27% of variance in intentions in the modeled analysis.",
+      "source": "Madigan & Kim, Towards an understanding of teacher attrition: A meta-analysis of burnout, job satisfaction, and teachers’ intentions to quit (Teaching and Teacher Education)",
+      "publication_date": "2021",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1016/j.tate.2021.103425",
+      "website_locations": [
+        "detail-evidence.html#research-wellbeing"
+      ],
+      "population_or_scope": "Meta-analysis. Research on burnout, job satisfaction and teacher intentions to quit.",
+      "limitations": "Intentions are not actual turnover; associations do not establish intervention effects.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-162"
+    },
+    {
+      "id": "RES-37",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Coach-delivered well-being support was followed by reductions in workload-related stress and improved classroom-management implementation.",
+      "source": "Larson, Cook, Fiat, & Lyon, Stressed teachers don’t make good implementers: Examining the interplay between stress reduction and intervention fidelity (School Mental Health)",
+      "publication_date": "2018",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1007/s12310-018-9250-y",
+      "website_locations": [
+        "detail-evidence.html#research-wellbeing"
+      ],
+      "population_or_scope": "Multiple-baseline study. 4 elementary teachers experiencing high work-related stress.",
+      "limitations": "Small, selected sample; specialized program, not general coaching.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-163"
+    },
+    {
+      "id": "RES-38",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Proposes research on potentially modifiable burnout factors and their relationship to fidelity.",
+      "source": "Garwood, Special educator burnout and fidelity in implementing behavior support plans: A call to action (Journal of Emotional and Behavioral Disorders)",
+      "publication_date": "2023",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1177/10634266221099242",
+      "website_locations": [
+        "detail-evidence.html#research-wellbeing"
+      ],
+      "population_or_scope": "Position paper. Special educators serving students with or at risk for emotional and behavioral disorders.",
+      "limitations": "Conceptual argument, not a new empirical evaluation.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-164"
+    },
+    {
+      "id": "RES-39",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Positive effects on student social-behavioral competence, mental health and achievement, and on parent practices, attitudes and relationships.",
+      "source": "Smith et al., The effects of consultation-based family-school engagement on student and parent outcomes: A meta-analysis (Journal of Educational and Psychological Consultation)",
+      "publication_date": "2021",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1080/10474412.2020.1749062",
+      "website_locations": [
+        "detail-evidence.html#research-family"
+      ],
+      "population_or_scope": "Meta-analysis. Consultation-based family-school engagement studies.",
+      "limitations": "Different intervention formats; not an evaluation of UCTBS or Utah Parent Center partnership.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-165"
+    },
+    {
+      "id": "RES-40",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Coaching improved observed behavior management in the combined analysis. Paired coaching saved coach time but produced only modest school-level cost savings. Neither model showed sustained effects at one year.",
+      "source": "Pas, Kaihoi, Debnam, & Bradshaw, Is it more effective or efficient to coach teachers in pairs or individually? A comparison of teacher and student outcomes and coaching costs (Journal of School Psychology)",
+      "publication_date": "2022",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1016/j.jsp.2022.03.004",
+      "website_locations": [
+        "detail-evidence.html#research-cost"
+      ],
+      "population_or_scope": "Randomized trial and cost comparison. 252 teachers in 18 elementary and middle schools; one-year follow-up.",
+      "limitations": "Specific coaching model; follow-up null findings warrant caution about lasting effects.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-166"
+    },
+    {
+      "id": "RES-41",
+      "category": "Research evidence",
+      "status": "confirmed",
+      "claim": "Estimated societal resource costs were $48.16 per student annually; most costs occurred at schools.",
+      "source": "Lindstrom Johnson, Alfonso, Pas, Debnam, & Bradshaw, Scaling up positive behavioral interventions and supports: Costs and their distribution across state, districts, and schools (School Psychology Review)",
+      "publication_date": "2020",
+      "locator": "Published abstract / accessible article",
+      "url": "https://doi.org/10.1080/2372966X.2020.1777831",
+      "website_locations": [
+        "detail-evidence.html#research-cost"
+      ],
+      "population_or_scope": "Ingredients-based cost analysis. Costs across school, district and state levels in the studied PBIS implementation.",
+      "limitations": "Study-specific historical dollars and resource assumptions; not a Utah budget, savings estimate or price quote.",
+      "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-167"
     }
   ],
   "source_inventory": [
@@ -2399,14 +2911,15 @@
         "Bradshaw, Waasdorp & Leaf (2012), Pediatrics"
       ],
       "pages": [
-        "evidence.html"
+        "evidence.html",
+        "detail-evidence.html"
       ],
       "cited_urls": [
         "https://pubmed.ncbi.nlm.nih.gov/23071207/"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Published abstract checked via indexed record"
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-006",
@@ -2417,14 +2930,15 @@
       ],
       "pages": [
         "evidence.html",
-        "coaching-academy.html"
+        "coaching-academy.html",
+        "detail-evidence.html"
       ],
       "cited_urls": [
         "https://pubmed.ncbi.nlm.nih.gov/35190070/"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Published abstract and indexed full-text record reviewed."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-007",
@@ -2435,14 +2949,15 @@
       ],
       "pages": [
         "evidence.html",
-        "coaching-academy.html"
+        "coaching-academy.html",
+        "detail-evidence.html"
       ],
       "cited_urls": [
         "https://doi.org/10.3102/0034654318759268"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Published abstract and ERIC record reviewed; scope and scale-up limitations retained."
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-008",
@@ -2451,14 +2966,15 @@
         "Sheridan et al. (2019), Review of Educational Research"
       ],
       "pages": [
-        "evidence.html"
+        "evidence.html",
+        "detail-evidence.html"
       ],
       "cited_urls": [
         "https://doi.org/10.3102/0034654318825437"
       ],
       "status": "inspected",
-      "reviewed_on": "2026-12-02",
-      "review_note": "Publisher abstract examined"
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-009",
@@ -3401,14 +3917,15 @@
         "Examining Teaming and Tier 2 and 3 Practices Within a PBIS Framework"
       ],
       "pages": [
-        "proposed-team.html"
+        "proposed-team.html",
+        "detail-evidence.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/10983007211051090"
       ],
-      "status": "pending",
-      "reviewed_on": null,
-      "review_note": "Listed on existing proposal; exact claims and current accessibility still require review."
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-066",
@@ -4542,7 +5059,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract: multilevel analysis of 3,011 schools; greatest differences in sustained fidelity at state level. Observational."
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-137",
@@ -4560,7 +5077,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract: three-year prospective study, 860 schools in 14 states; predictive associations, not causal comparisons."
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-138",
@@ -4577,7 +5094,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract: 49 single-case studies; 33 designs meeting WWC standards with or without reservations. Online 2023, issue 2024."
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-139",
@@ -4594,7 +5111,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "PubMed abstract and author order reviewed; 17 studies, positive generalization outcomes. DOI and PMID 39645339."
+      "review_note": "Published abstract or accessible article checked in targeted research expansion; see linked research synthesis for interpretation limits."
     },
     {
       "id": "SRC-140",
@@ -4612,6 +5129,438 @@
       "status": "inspected",
       "reviewed_on": "2026-12-04",
       "review_note": "Current provider page lists behavior analysis and educator coaching. Actual capacity and terms unverified."
+    },
+    {
+      "id": "SRC-141",
+      "url": "https://doi.org/10.1002/pits.22336",
+      "website_labels": [
+        "Lee & Gage (2020)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1002/pits.22336"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-142",
+      "url": "https://eric.ed.gov/?id=EJ1193813",
+      "website_labels": [
+        "Gage, Whitford, & Katsiyannis (2018)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://eric.ed.gov/?id=EJ1193813"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-143",
+      "url": "https://doi.org/10.1037/spq0000466",
+      "website_labels": [
+        "McIntosh et al. (2021)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1037/spq0000466"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-144",
+      "url": "https://doi.org/10.1007/s43494-020-00030-2",
+      "website_labels": [
+        "Park & Blair (2020)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1007/s43494-020-00030-2"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-145",
+      "url": "https://doi.org/10.1177/1098300717718350",
+      "website_labels": [
+        "Walker, Chung, & Bonnet (2018)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/1098300717718350"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-146",
+      "url": "https://doi.org/10.1002/cl2.1223",
+      "website_labels": [
+        "Smith, Thompson, & Maynard (2022)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1002/cl2.1223"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-147",
+      "url": "https://doi.org/10.1007/s11121-026-01915-1",
+      "website_labels": [
+        "Kittelman, Lewis, Goodman, & Powers (2026)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1007/s11121-026-01915-1"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-148",
+      "url": "https://doi.org/10.1177/0014402919855331",
+      "website_labels": [
+        "Sugai & Horner (2020)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/0014402919855331"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-149",
+      "url": "https://doi.org/10.1177/07419325251359970",
+      "website_labels": [
+        "de Boer, Iovannone, Bateman, & Chan (2025)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/07419325251359970"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-150",
+      "url": "https://doi.org/10.1007/s11121-019-01017-1",
+      "website_labels": [
+        "Cook, Lyon, Locke, Waltz, & Powell (2019)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1007/s11121-019-01017-1"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-151",
+      "url": "https://doi.org/10.1186/s43058-026-01119-2",
+      "website_labels": [
+        "Figas et al. (2026)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1186/s43058-026-01119-2"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-152",
+      "url": "https://doi.org/10.1186/s13012-025-01477-w",
+      "website_labels": [
+        "Vis et al. (2026)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1186/s13012-025-01477-w"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-153",
+      "url": "https://doi.org/10.1002/pits.22127",
+      "website_labels": [
+        "Collier-Meek, Sanetti, & Boyle (2019)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1002/pits.22127"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-154",
+      "url": "https://doi.org/10.1177/1098300720908013",
+      "website_labels": [
+        "Robertson, Kokina, & Moore (2020)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/1098300720908013"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-155",
+      "url": "https://doi.org/10.1177/0198742920953497",
+      "website_labels": [
+        "Monzalve & Horner (2021)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/0198742920953497"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-156",
+      "url": "https://doi.org/10.1086/703114",
+      "website_labels": [
+        "Lloyd et al. (2019)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1086/703114"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-157",
+      "url": "https://doi.org/10.1016/j.jsp.2021.04.001",
+      "website_labels": [
+        "Reddy, Shernoff, & Lekwa (2021)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1016/j.jsp.2021.04.001"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-158",
+      "url": "https://doi.org/10.1177/10983007221133524",
+      "website_labels": [
+        "Massar, Horner, Kittelman, & Conley (2023)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/10983007221133524"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-159",
+      "url": "https://doi.org/10.1177/10983007231224028",
+      "website_labels": [
+        "Bloomfield, Fox, & Leif (2024)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/10983007231224028"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-160",
+      "url": "https://doi.org/10.1007/s10864-024-09555-7",
+      "website_labels": [
+        "Dutt, Chen, & Nair (2025)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1007/s10864-024-09555-7"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-161",
+      "url": "https://doi.org/10.1177/10983007251335913",
+      "website_labels": [
+        "Ayres, Blair, & Kwak (2026)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/10983007251335913"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-162",
+      "url": "https://doi.org/10.1016/j.tate.2021.103425",
+      "website_labels": [
+        "Madigan & Kim (2021)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1016/j.tate.2021.103425"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-163",
+      "url": "https://doi.org/10.1007/s12310-018-9250-y",
+      "website_labels": [
+        "Larson, Cook, Fiat, & Lyon (2018)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1007/s12310-018-9250-y"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-164",
+      "url": "https://doi.org/10.1177/10634266221099242",
+      "website_labels": [
+        "Garwood (2023)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1177/10634266221099242"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-165",
+      "url": "https://doi.org/10.1080/10474412.2020.1749062",
+      "website_labels": [
+        "Smith et al. (2021)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1080/10474412.2020.1749062"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-166",
+      "url": "https://doi.org/10.1016/j.jsp.2022.03.004",
+      "website_labels": [
+        "Pas, Kaihoi, Debnam, & Bradshaw (2022)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1016/j.jsp.2022.03.004"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+    },
+    {
+      "id": "SRC-167",
+      "url": "https://doi.org/10.1080/2372966X.2020.1777831",
+      "website_labels": [
+        "Lindstrom Johnson, Alfonso, Pas, Debnam, & Bradshaw (2020)"
+      ],
+      "pages": [
+        "detail-evidence.html"
+      ],
+      "cited_urls": [
+        "https://doi.org/10.1080/2372966X.2020.1777831"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
     }
   ]
 }
