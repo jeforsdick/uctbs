@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.6",
+  "version": "2.7",
   "as_of": "2026-12-04",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -2800,7 +2800,7 @@
       "id": "UTL-01",
       "category": "Utah history",
       "status": "confirmed",
-      "claim": "Brings together university expertise to help districts improve existing services, address capacity gaps and develop initiatives in classrooms, schools or districts.",
+      "claim": "Co-directed by Keith Radley and Kate Helbig, PACE helps districts strengthen services, address capacity gaps and develop initiatives at classroom, school or district level.",
       "source": "University of Utah · PACE · Partnership for Autism, Clinical Behavioral, and Educational Supports",
       "publication_date": "Published institutional description; reviewed 2026-12-04",
       "locator": "Original linked source",
@@ -2808,7 +2808,7 @@
       "website_locations": [
         "detail-utah-story.html#utl-01"
       ],
-      "population_or_scope": "School and district assistance. Published scope includes general and special education; specific district agreements are not listed in this description.",
+      "population_or_scope": "School and district assistance. Educational Psychology's published lab directory describes support inside and outside special education; specific district agreements are not identified in the description.",
       "limitations": "The lab directory confirms a published offering, not available capacity, active contracts or service outcomes.",
       "follow_up": "Confirm current services and possible collaboration directly. A high-priority potential partner and a close service overlap. Compare service scope, funding, referral and staffing before proposing additional direct assistance.",
       "reviewed_on": "2026-12-04",
@@ -3371,6 +3371,78 @@
       "follow_up": "Confirm current services and possible collaboration directly. Explore shared resources, cross-district learning and complementary assistance when requested.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-198"
+    },
+    {
+      "id": "UTL-33",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Keith Radley's faculty grant record lists an Integrated Behavioral and Mental Health Supports contract with Granite School District, January 7, 2025 to June 30, 2026.",
+      "source": "University of Utah · Integrated Behavioral and Mental Health Supports · Granite School District",
+      "publication_date": "Listed contract, 2025–2026",
+      "locator": "Original linked source",
+      "url": "https://profiles.faculty.utah.edu/u0287217/grants",
+      "website_locations": [
+        "detail-utah-story.html#utl-33"
+      ],
+      "population_or_scope": "Documented university-district contract. A named contract between the university and Granite, listed by the faculty member; the record does not identify the participating classrooms or exact service model.",
+      "limitations": "Historical listed contract term, not evidence of an active contract in December 2026. Confirm scope, classroom program names, staffing and renewal directly.",
+      "follow_up": "Consult Educational Psychology and Granite to understand the classroom-level support model, results, continuation and opportunities for complementary assistance.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-199"
+    },
+    {
+      "id": "UTL-34",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "The 2018–2023 Dee Endowed Professorship impact report describes CLIMBS (Classroom Layered Individualized Mental-Health & Behavior Supports), then serving four Granite K–12 classrooms with significant behavior and mental health needs. The same report lists ASCEND (Salt Lake City School District), ABS+ (Canyons School District), ATLAS, Career Path High School, and consultation projects in Washington County and Davis.",
+      "source": "University of Utah · CLIMBS and related integrated school-support projects · U-TTEC Lab",
+      "publication_date": "September 2023",
+      "locator": "PDF p. 40, text only",
+      "url": "https://www.u-tteclab.com/uploads/5/4/0/0/54006015/dee_endowed_impact_report-final-sept._23_2023.pdf#page=40",
+      "website_locations": [
+        "detail-utah-story.html#utl-34"
+      ],
+      "population_or_scope": "Historical classroom and district partnership examples. Historical examples of integrated behavioral, educational and mental health support with Utah schools, documented in the report's 2022–2023 U-TTEC projects section.",
+      "limitations": "Historical program snapshot; present names, institutional arrangements, funding, staff and capacity require confirmation. PDF text was reviewed; page-image verification was unavailable.",
+      "follow_up": "Learn from the established university-school partnerships, distinguish classroom-based and mental health services from systemwide implementation coaching, and consult partners before developing overlapping supports.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-200"
+    },
+    {
+      "id": "UTL-35",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "A 2020 university article describes BRST as originating in a 2016 district request and operating in 12 elementary schools at that time, with faculty, staff and graduate students working alongside teachers and district personnel.",
+      "source": "University of Utah · Behavior Response Support Team (BRST) · Granite partnership history",
+      "publication_date": "2020",
+      "locator": "Original linked source",
+      "url": "https://attheu.utah.edu/facultystaff/brst/",
+      "website_locations": [
+        "detail-utah-story.html#utl-35"
+      ],
+      "population_or_scope": "Historical general education implementation assistance. A university-district collaboration that combined teacher support and graduate training in general education.",
+      "limitations": "2020 snapshot, not a current service count or independent outcome evaluation. This historical entry complements the existing BRST program description (UTL-02).",
+      "follow_up": "Examine the earlier support model, how services changed over time, and what a shared statewide structure could learn from this partnership.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-201"
+    },
+    {
+      "id": "UTL-36",
+      "category": "Utah history",
+      "status": "confirmed",
+      "claim": "Robert Frost Elementary's public staff directory identifies ARCHES upper- and lower-grade teachers.",
+      "source": "Granite School District · ARCHES · Robert Frost Elementary",
+      "publication_date": "Living directory; reviewed 2026-12-04",
+      "locator": "Original linked source",
+      "url": "https://schools.graniteschools.org/frost/directory/teachers/arches/",
+      "website_locations": [
+        "detail-utah-story.html#utl-36"
+      ],
+      "population_or_scope": "Documented local classroom program listing. A district school-level program label; the listing does not establish university involvement.",
+      "limitations": "Only the ARCHES program name and classroom staffing labels are confirmed. No verified BRIDGES description or direct link to the Radley contract has been established.",
+      "follow_up": "Clarify the classroom program's purpose and whether it receives university behavioral assistance, including whether BRIDGES is a related program.",
+      "reviewed_on": "2026-12-04",
+      "source_id": "SRC-202"
     }
   ],
   "source_inventory": [
@@ -6618,6 +6690,70 @@
       "status": "inspected",
       "reviewed_on": "2026-12-04",
       "review_note": "Official institutional or public program description (or linked research publication) checked. Actual current access, staffing, funding, scope and outcomes are not established by website review."
+    },
+    {
+      "id": "SRC-199",
+      "url": "https://profiles.faculty.utah.edu/u0287217/grants",
+      "website_labels": [
+        "University of Utah · Integrated Behavioral and Mental Health Supports · Granite School District"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://profiles.faculty.utah.edu/u0287217/grants"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Historical listed contract term, not evidence of an active contract in December 2026. Confirm scope, classroom program names, staffing and renewal directly."
+    },
+    {
+      "id": "SRC-200",
+      "url": "https://www.u-tteclab.com/uploads/5/4/0/0/54006015/dee_endowed_impact_report-final-sept._23_2023.pdf",
+      "website_labels": [
+        "University of Utah · CLIMBS and related integrated school-support projects · U-TTEC Lab"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://www.u-tteclab.com/uploads/5/4/0/0/54006015/dee_endowed_impact_report-final-sept._23_2023.pdf#page=40"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Historical impact report; text reviewed, PDF page-image verification unavailable."
+    },
+    {
+      "id": "SRC-201",
+      "url": "https://attheu.utah.edu/facultystaff/brst/",
+      "website_labels": [
+        "University of Utah · Behavior Response Support Team (BRST) · Granite partnership history"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://attheu.utah.edu/facultystaff/brst/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "2020 snapshot, not a current service count or independent outcome evaluation. This historical entry complements the existing BRST program description (UTL-02)."
+    },
+    {
+      "id": "SRC-202",
+      "url": "https://schools.graniteschools.org/frost/directory/teachers/arches/",
+      "website_labels": [
+        "Granite School District · ARCHES · Robert Frost Elementary"
+      ],
+      "pages": [
+        "detail-utah-story.html"
+      ],
+      "cited_urls": [
+        "https://schools.graniteschools.org/frost/directory/teachers/arches/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-04",
+      "review_note": "Only the ARCHES program name and classroom staffing labels are confirmed. No verified BRIDGES description or direct link to the Radley contract has been established."
     }
   ]
 }
