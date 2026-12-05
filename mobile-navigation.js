@@ -2,6 +2,22 @@
 (function(){
   'use strict';
   const mobile=window.matchMedia('(max-width:760px)');
+  // Match in-page navigation offsets to the actual sticky masthead height.
+  const masthead=document.querySelector('.site-header');
+  if(masthead){
+    const syncHeaderOffset=()=>{
+      const height=Math.ceil(masthead.getBoundingClientRect().height);
+      document.documentElement.style.setProperty('--uctbs-sticky-offset',(height+16)+'px');
+    };
+    syncHeaderOffset();
+    if(typeof ResizeObserver==='function'){
+      new ResizeObserver(syncHeaderOffset).observe(masthead);
+    }else{
+      window.addEventListener('resize',syncHeaderOffset,{passive:true});
+      window.addEventListener('load',syncHeaderOffset);
+      if(document.fonts&&document.fonts.ready)document.fonts.ready.then(syncHeaderOffset);
+    }
+  }
   function makeToggle(label,menuIcon){
     const button=document.createElement('button');
     button.type='button';button.className='uctbs-mobile-toggle';
