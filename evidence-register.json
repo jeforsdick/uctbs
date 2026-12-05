@@ -101,7 +101,7 @@
       "locator": "Figure 29, printed p. 33; PDF p. 34",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
       "website_locations": [
-        "economic-impact.html#utah-expenditures"
+        "detail-economic-impact.html#utah-expenditures"
       ],
       "population_or_scope": "LEAs providing expenditure data.",
       "limitations": "Self-report; outliers below $50 or above $3,000 per pupil excluded. Figure excludes non-behavior staff time; not statewide totals.",
@@ -119,7 +119,7 @@
       "locator": "Figure 29, printed p. 33; PDF p. 34",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
       "website_locations": [
-        "economic-impact.html#utah-expenditures"
+        "detail-economic-impact.html#utah-expenditures"
       ],
       "population_or_scope": "Included respondents grouped by size and urbanity.",
       "limitations": "Overlapping subgroups; do not sum or extrapolate averages.",
@@ -137,7 +137,7 @@
       "locator": "Printed p. 33; PDF p. 34, text above Figure 29",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=34",
       "website_locations": [
-        "economic-impact.html#utah-expenditures"
+        "detail-economic-impact.html#utah-expenditures"
       ],
       "population_or_scope": "Reporting districts; estimated employee compensation and time.",
       "limitations": "Resource cost estimate, not cash savings. Clarify reporting methods before combining figures.",
@@ -155,8 +155,8 @@
       "locator": "Figure 28, printed p. 32; PDF p. 33",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=33",
       "website_locations": [
-        "economic-impact.html#rural-staffing",
-        "our-model.html#collaboration"
+        "detail-economic-impact.html#rural-staffing",
+        "detail-our-model.html#collaboration"
       ],
       "population_or_scope": "FY2024 staffing expenditure respondents; personnel whose primary roles support behavior, including designated mental health and other roles.",
       "limitations": "One specialized LEA excluded. Survey averages; separate from Figure 29. No causal inference, efficiency ranking or projected savings.",
@@ -174,8 +174,8 @@
       "locator": "Printed pp. 29–32 and 40; PDF pp. 30–33 and 41",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=41",
       "website_locations": [
-        "funding.html#funding-eligibility",
-        "economic-impact.html#funding-barriers"
+        "detail-funding.html#funding-eligibility",
+        "detail-economic-impact.html#funding-barriers"
       ],
       "population_or_scope": "Responding LEAs and report recommendations.",
       "limitations": "Historical respondent experiences and report recommendations; not new spending authority or proof all LEAs experience identical barriers.",
@@ -248,7 +248,7 @@
       "locator": "Figure 27, printed p. 31; PDF p. 32",
       "url": "https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf#page=32",
       "website_locations": [
-        "economic-impact.html#funding-barriers"
+        "detail-economic-impact.html#funding-barriers"
       ],
       "population_or_scope": "November 2024 LEA survey; aggregate reported funding amounts across responding LEAs by source.",
       "limitations": "Not percentages of LEAs, current statutory restrictions, or all statewide funds. COVID relief reflects historical funding.",
@@ -266,7 +266,7 @@
       "locator": "PDF p. 2, Miscellaneous",
       "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf#page=2",
       "website_locations": [
-        "index.html#why-utah",
+        "utah-story.html#utah",
         "executive-summary.html",
         "economic-impact.html#utah-investment"
       ],
@@ -322,7 +322,7 @@
       "locator": "PDF p. 5, as cited",
       "url": "https://www.utah.gov/pmn/files/1432431.pdf#page=5",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "District planning.",
       "limitations": "Proposed staffing and reallocation; no new funding or implementation results established.",
@@ -340,7 +340,7 @@
       "locator": "Item 9(a), PDF p. 1 as cited",
       "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2202/besd/5943203/BEEA_Signed_Agreement_2526.pdf#page=1",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "District agreement.",
       "limitations": "No separately quantified allocation asserted.",
@@ -358,7 +358,7 @@
       "locator": "Letter of Intent item 7 as cited",
       "url": "https://teacherquality.nctq.org/dmsView/Davis_School_District_%28Utah%29_-_Educators_Agreement_25-26",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "District agreement.",
       "limitations": "Collaboration commitment, not funding.",
@@ -376,7 +376,7 @@
       "locator": "Announcement body",
       "url": "https://www.canyonsdistrict.org/general-news/top-four/canyons-board-of-education-redeploys-district-staff-to-support-schools/",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "2024–25 staffing plan.",
       "limitations": "Historical redeployment; no comparable new allocation.",
@@ -394,7 +394,7 @@
       "locator": "PDF p. 1 as cited",
       "url": "https://www.utah.gov/pmn/files/1295829.pdf#page=1",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "District planning.",
       "limitations": "No dollar amount or completion inferred.",
@@ -412,7 +412,7 @@
       "locator": "PDF p. 11 as cited",
       "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4672/dsd/4744231/TSSA_West_Point_Elementary_2025_Approved_2024_June.pdf#page=11",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "School budget.",
       "limitations": "Budget allocation, not verified actual expense.",
@@ -430,7 +430,7 @@
       "locator": "Goal 13 as cited",
       "url": "https://sunset.provo.edu/parent-community/community-council/school-improvement-plan-2/",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "School budget.",
       "limitations": "Living webpage; archive dated version before external use.",
@@ -448,7 +448,7 @@
       "locator": "Goal 6 as cited",
       "url": "https://franklin.provo.edu/parent-community/community-council/current-school-improvement-plan/",
       "website_locations": [
-        "economic-impact.html#local-initiatives"
+        "detail-economic-impact.html#local-initiatives"
       ],
       "population_or_scope": "School budget.",
       "limitations": "Living webpage; planned cost, not actual expenditure.",
@@ -574,8 +574,8 @@
       "locator": "Estimating the costs of turnover; Table 1",
       "url": "https://learningpolicyinstitute.org/about-teacher-turnover-calculations-2024",
       "website_locations": [
-        "economic-impact.html#evidence",
-        "economic-impact.html#scenario"
+        "detail-economic-impact.html#evidence",
+        "detail-economic-impact.html#scenario"
       ],
       "population_or_scope": "Five studies, nine districts; size bands <10k, 10k–50k, >50k students.",
       "limitations": "Not Utah-specific; actual costs vary. Not savings or an effect estimate.",
@@ -593,7 +593,7 @@
       "locator": "Published abstract; volume 48, issue 3",
       "url": "https://doi.org/10.1177/0198742920944850",
       "website_locations": [
-        "economic-impact.html#evidence"
+        "detail-economic-impact.html#evidence"
       ],
       "population_or_scope": "Mixed-methods cost analysis, 77 schools.",
       "limitations": "Context-dependent costs; does not establish UCTBS savings. Abstract-level check.",
@@ -611,7 +611,7 @@
       "locator": "Abstract and outcomes; confirm final issue",
       "url": "https://doi.org/10.1177/1098300709334798",
       "website_locations": [
-        "economic-impact.html#evidence"
+        "detail-economic-impact.html#evidence"
       ],
       "population_or_scope": "Elementary school trial.",
       "limitations": "Not independent evidence of a statewide center; check overlap with 2012 publication.",
@@ -629,7 +629,7 @@
       "locator": "PDF pp. 3–4",
       "url": "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf#page=3",
       "website_locations": [
-        "national-models.html#idaho"
+        "detail-national-models.html#idaho"
       ],
       "population_or_scope": "Selected participating school and district teams.",
       "limitations": "Dated program description; verify current cohort terms before comparison.",
@@ -647,7 +647,7 @@
       "locator": "PDF p. 4",
       "url": "https://idahotc.com/Portals/0/ResourceFiles/422/ITBS_Information_Packet_2025.pdf#page=4",
       "website_locations": [
-        "national-models.html#idaho"
+        "detail-national-models.html#idaho"
       ],
       "population_or_scope": "Applicants and participating schools.",
       "limitations": "Program requirements, not outcome evidence.",
@@ -665,7 +665,7 @@
       "locator": "PDF p. 1, Budget",
       "url": "https://idahotc.com/Portals/0/ResourceFiles/670/Idaho%20SESTA%20FY26%20Q1%20Report.pdf",
       "website_locations": [
-        "national-models.html#investment"
+        "detail-national-models.html#investment"
       ],
       "population_or_scope": "Entire SESTA program across two institutions.",
       "limitations": "Not ITBS-only budget, not actual annual expenditures.",
@@ -683,7 +683,7 @@
       "locator": "PDF p. 1, Overall Summary and Training",
       "url": "https://idahotc.com/Portals/0/ResourceFiles/670/Idaho%20SESTA%20FY26%20Q1%20Report.pdf",
       "website_locations": [
-        "national-models.html#investment"
+        "detail-national-models.html#investment"
       ],
       "population_or_scope": "Reported quarterly program activity.",
       "limitations": "Reach and satisfaction, not verified student outcomes.",
@@ -699,10 +699,10 @@
       "source": "Official program webpages and published materials",
       "publication_date": "Dates vary",
       "locator": "Standardized comparison and linked source records",
-      "url": "national-models.html#national-comparison",
+      "url": "detail-national-models.html#national-comparison",
       "website_locations": [
-        "national-models.html#national-comparison",
-        "national-models.html#other-states"
+        "detail-national-models.html#national-comparison",
+        "detail-national-models.html#other-states"
       ],
       "population_or_scope": "Selected organizational precedents.",
       "limitations": "Current budgets, staffing, terms and comparative effectiveness not established.",
@@ -720,7 +720,7 @@
       "locator": "ITBS program; 2025 packet, pp. 3–4; FY26 Q1 report; BEACON Leadership",
       "url": "https://idahotc.com/itbs",
       "website_locations": [
-        "national-models.html#national-idaho"
+        "detail-national-models.html#national-idaho"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
       "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. $3,707,390 in FY26 annual allocations for all SESTA, not ITBS alone (October 31, 2025 report). ITBS-specific amount unknown.",
@@ -738,7 +738,7 @@
       "locator": "Organization, funding and goals; Staff roles and advisory board; 2026 district application; District partner cohorts",
       "url": "https://behavioralliance.org/about-us/",
       "website_locations": [
-        "national-models.html#national-south-carolina"
+        "detail-national-models.html#national-south-carolina"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
       "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
@@ -756,7 +756,7 @@
       "locator": "Project home and funding statement; District coaching; Staff roster; Annual report series",
       "url": "https://flpbis.cbcs.usf.edu/",
       "website_locations": [
-        "national-models.html#national-florida"
+        "detail-national-models.html#national-florida"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
       "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
@@ -774,7 +774,7 @@
       "locator": "MDE overview; Funding mechanisms; July 2022 catalog, printed pp. 6–7; Staff directory; Data system",
       "url": "https://www.michigan.gov/mde/services/school-performance-supports/mtss/content/mimtss-technical-assistance-center",
       "website_locations": [
-        "national-models.html#national-michigan"
+        "detail-national-models.html#national-michigan"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
       "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified; do not infer the Center's budget from its funding sources.",
@@ -792,7 +792,7 @@
       "locator": "Partnership history; Management team; New-team requirements; Provider and funding acknowledgement",
       "url": "https://www.pbismaryland.org/aboutpbismd",
       "website_locations": [
-        "national-models.html#national-maryland"
+        "detail-national-models.html#national-maryland"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
       "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
@@ -810,7 +810,7 @@
       "locator": "BEST services; VTPBIS staff and funding; 2025 report, pp. 3–6; 2026 institute registration",
       "url": "https://cdci.w3.uvm.edu/blog/services/current-cdci-projects/the-building-effective-supports-for-teaching-best-project/",
       "website_locations": [
-        "national-models.html#national-vermont"
+        "detail-national-models.html#national-vermont"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
       "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified; institute fee is not a total operating budget.",
@@ -828,7 +828,7 @@
       "locator": "Organization and funded roles; Draft agreement, pp. 1–2; Annual report series",
       "url": "https://pbismissouri.org/what-is-swpbs/",
       "website_locations": [
-        "national-models.html#national-missouri"
+        "detail-national-models.html#national-missouri"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
       "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
@@ -883,8 +883,8 @@
       "url": "https://schools.utah.gov/studentdataprivacy/data-agreements/data-agreements/data_agreement_pdfs/USBE240082IAA%20Utah%20State%20University%20PE.pdf#page=1",
       "website_locations": [
         "utah-story.html#investments",
-        "funding.html#funding-pathways",
-        "our-model.html#governance"
+        "detail-funding.html#funding-pathways",
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Specific state-university agreement.",
       "limitations": "Historical agreement ceiling, not verified spending, available funding, renewal or USU-BEST funding. No procurement or funding determination for UCTBS.",
@@ -904,7 +904,7 @@
       "website_locations": [
         "utah-story.html#existing",
         "utah-story.html#provider-comparison",
-        "our-model.html#collaboration"
+        "detail-our-model.html#collaboration"
       ],
       "population_or_scope": "Selected provider descriptions.",
       "limitations": "Official descriptions do not establish statewide availability, effectiveness, partnerships or unmet demand. The full provider inventory is not yet complete.",
@@ -1087,7 +1087,7 @@
       "source": "Local education agencies · districts and charter schools · Selected Utah district and school initiatives",
       "publication_date": "Dates vary",
       "locator": "Selected Utah district and school initiatives; Granite investment",
-      "url": "economic-impact.html#local-initiatives",
+      "url": "detail-economic-impact.html#local-initiatives",
       "website_locations": [
         "detail-utah-story.html#prov-10"
       ],
@@ -1107,7 +1107,7 @@
       "locator": "Kathleen Strickland-Cohen contributor entry",
       "url": "https://basicfba.com/about-us/",
       "website_locations": [
-        "proposed-team.html#work"
+        "detail-proposed-team.html#work"
       ],
       "population_or_scope": "Resource developer credits.",
       "limitations": "Page's faculty rank may be outdated; verify rank independently. Do not claim sole ownership of website.",
@@ -1125,7 +1125,7 @@
       "locator": "Resource page and suggested citation",
       "url": "https://www.pbis.org/resource/a-systematic-approach-for-fading-tier-2-supports-for-students",
       "website_locations": [
-        "proposed-team.html#work"
+        "detail-proposed-team.html#work"
       ],
       "population_or_scope": "Published national practice guidance.",
       "limitations": "Not a UCTBS publication or experimental test of the Center.",
@@ -1141,10 +1141,10 @@
       "source": "University profiles, author biographies, official publications and professional records",
       "publication_date": "Dates vary",
       "locator": "See team portfolio and source inventory",
-      "url": "proposed-team.html#leadership",
+      "url": "detail-proposed-team.html#leadership",
       "website_locations": [
-        "proposed-team.html#leadership",
-        "proposed-team.html#work",
+        "detail-proposed-team.html#leadership",
+        "detail-proposed-team.html#work",
         "executive-summary.html"
       ],
       "population_or_scope": "Selected public professional qualifications.",
@@ -1163,7 +1163,7 @@
       "locator": "Award project description",
       "url": "https://ies.ed.gov/use-work/awards/cico-high-school-evaluation-effective-tier-2-behavior-intervention-students-high-schools",
       "website_locations": [
-        "proposed-team.html#work"
+        "detail-proposed-team.html#work"
       ],
       "population_or_scope": "Funded research project separate from UCTBS.",
       "limitations": "Not a Center grant or funding commitment.",
@@ -1179,9 +1179,9 @@
       "source": "Project and professional records; forthcoming brief",
       "publication_date": "In development / 2026",
       "locator": "Portfolio entries",
-      "url": "proposed-team.html#work",
+      "url": "detail-proposed-team.html#work",
       "website_locations": [
-        "proposed-team.html#work"
+        "detail-proposed-team.html#work"
       ],
       "population_or_scope": "Reported applied work and unpublished scholarship.",
       "limitations": "Working title, authorship and training records subject to approval; no independently verified outcome claim.",
@@ -1200,7 +1200,7 @@
       "url": "our-model.html#rollout",
       "website_locations": [
         "our-model.html#rollout",
-        "proposed-team.html#work"
+        "detail-proposed-team.html#work"
       ],
       "population_or_scope": "Independent projects under development.",
       "limitations": "No demonstrated UCTBS effectiveness, approved deployment or IP transfer.",
@@ -1216,12 +1216,12 @@
       "source": "UCTBS illustrative budget tables and calculator",
       "publication_date": "Constant 2026 dollars",
       "locator": "Funding page, baseline operating scenario",
-      "url": "funding.html#budget",
+      "url": "detail-funding.html#budget",
       "website_locations": [
-        "index.html#founding-partnership",
+        "funding.html#founding-investment",
         "executive-summary.html",
-        "funding.html#budget",
-        "economic-impact.html#economic-impact"
+        "detail-funding.html#budget",
+        "detail-economic-impact.html#economic-impact"
       ],
       "population_or_scope": "Proposed five-year operating scenario.",
       "limitations": "Arithmetic only; not approved appropriation, actual expenditures or verified cost feasibility.",
@@ -1233,14 +1233,14 @@
       "id": "FIN-02",
       "category": "Financial planning",
       "status": "planning assumption",
-      "claim": "Full-time salary bases: $120k implementation co-director, $150k scientific co-director, $95k behavior specialist, $85k education specialist, $80k manager.",
+      "claim": "Full-time salary bases: $120k implementation director, $150k scientific director, $95k behavior specialist, $85k education specialist, $80k manager.",
       "source": "UCTBS role-based planning estimates",
       "publication_date": "2026 dollars",
       "locator": "Role-by-role compensation table",
-      "url": "funding.html#budget",
+      "url": "detail-funding.html#budget",
       "website_locations": [
-        "funding.html#budget",
-        "proposed-team.html#growth"
+        "detail-funding.html#budget",
+        "detail-proposed-team.html#growth"
       ],
       "population_or_scope": "Proposed roles.",
       "limitations": "Not approved compensation, employee offers or a formal salary survey.",
@@ -1256,9 +1256,9 @@
       "source": "UCTBS preliminary assumptions",
       "publication_date": "2026 dollars",
       "locator": "Cost assumptions and calculator",
-      "url": "funding.html#budget",
+      "url": "detail-funding.html#budget",
       "website_locations": [
-        "funding.html#budget"
+        "detail-funding.html#budget"
       ],
       "population_or_scope": "Illustrative budget assumptions.",
       "limitations": "Actual benefit eligibility, tuition, insurance, overhead base and rate vary; inflation excluded from baseline.",
@@ -1274,9 +1274,9 @@
       "source": "University job postings, NUES posting and institutional HR/OSP webpages",
       "publication_date": "2026 / current guidance",
       "locator": "See compensation benchmarks and source inventory",
-      "url": "funding.html#budget",
+      "url": "detail-funding.html#budget",
       "website_locations": [
-        "funding.html#budget"
+        "detail-funding.html#budget"
       ],
       "population_or_scope": "Comparable but nonidentical roles and potential funding arrangements.",
       "limitations": "Job ads may expire; rate applicability depends on employer and award.",
@@ -1294,8 +1294,8 @@
       "locator": "34 CFR § 300.704(b)(4)(i), (iii), (viii)",
       "url": "https://sites.ed.gov/idea/regs/b/g/300.704/b/4",
       "website_locations": [
-        "funding.html#funding-pathways",
-        "funding.html#funding-eligibility"
+        "detail-funding.html#funding-pathways",
+        "detail-funding.html#funding-eligibility"
       ],
       "population_or_scope": "Funds reserved under § 300.704(b)(1); applicable authorized state-level activities.",
       "limitations": "General regulatory provision verified, not an approval of UCTBS eligibility or an available Utah allocation. Applicable funding terms and state decisions still require review.",
@@ -1311,11 +1311,11 @@
       "source": "UCTBS proposed staffing and service plan",
       "publication_date": "December 2026",
       "locator": "Role table and annual milestones",
-      "url": "funding.html#phases",
+      "url": "detail-funding.html#phases",
       "website_locations": [
-        "funding.html#phases",
-        "proposed-team.html#growth",
-        "impact.html#five-years"
+        "detail-funding.html#phases",
+        "detail-proposed-team.html#growth",
+        "detail-impact.html#five-years"
       ],
       "population_or_scope": "Founding scenario.",
       "limitations": "No confirmed capacity, demand, employment or funding.",
@@ -1333,7 +1333,7 @@
       "locator": "Abstract and conceptual distinctions, pp. 65–76",
       "url": "https://doi.org/10.1007/s10488-010-0319-7",
       "website_locations": [
-        "impact.html#logic"
+        "detail-impact.html#logic"
       ],
       "population_or_scope": "Implementation science framework originally developed in mental health services.",
       "limitations": "UCTBS educational logic model is an adaptation, not a validated model.",
@@ -1351,7 +1351,7 @@
       "locator": "Official resource description and suggested citation",
       "url": "https://www.pbis.org/resource/tfi-3",
       "website_locations": [
-        "impact.html#indicators"
+        "detail-impact.html#indicators"
       ],
       "population_or_scope": "Schoolwide PBIS systems.",
       "limitations": "Not an individualized plan fidelity instrument; appropriateness and version need confirmation before use.",
@@ -1369,8 +1369,8 @@
       "locator": "Official guidance page",
       "url": "https://ies.ed.gov/use-work/standards-excellence-education-research-seer",
       "website_locations": [
-        "impact.html#accountability",
-        "economic-impact.html#economic-study"
+        "detail-impact.html#accountability",
+        "detail-economic-impact.html#economic-study"
       ],
       "population_or_scope": "General education research guidance.",
       "limitations": "Not certification of UCTBS study design; specific grant requirements vary.",
@@ -1386,12 +1386,12 @@
       "source": "UCTBS proposed research and evaluation framework",
       "publication_date": "December 2026",
       "locator": "Needs assessment and evaluation sections",
-      "url": "impact.html#five-years",
+      "url": "detail-impact.html#five-years",
       "website_locations": [
         "utah-story.html#upcoming-needs-assessment",
-        "impact.html#indicators",
-        "impact.html#five-years",
-        "economic-impact.html#economic-study"
+        "detail-impact.html#indicators",
+        "detail-impact.html#five-years",
+        "detail-economic-impact.html#economic-study"
       ],
       "population_or_scope": "Future Center and participating partners.",
       "limitations": "No data, approved study, causal estimates or secured data access.",
@@ -1430,7 +1430,7 @@
       "locator": "Sponsored project definition and signatory authority",
       "url": "https://osp.utah.edu/policies/handbook/overview/sponsored-project.php",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "Potential hosted project or service initiative; formal host classification and agreement approval required.",
@@ -1448,7 +1448,7 @@
       "locator": "Parts III.3–5",
       "url": "https://regulations.utah.edu/academics/rules/r6-001uaci.php",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "University authorization is distinct from sponsor funding. A sponsored initiative cannot bypass applicable approval requirements.",
@@ -1466,7 +1466,7 @@
       "locator": "Part II.4 and II.6",
       "url": "https://regulations.utah.edu/academics/rules/r6-001uaci.php",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "Specific to a formal University of Utah UACI, not all possible institutional homes.",
@@ -1484,7 +1484,7 @@
       "locator": "Part III.2.9",
       "url": "https://regulations.utah.edu/academics/6-001.php",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "No approval of faculty effort, title, credit or credentialing for UCTBS.",
@@ -1502,7 +1502,7 @@
       "locator": "Ownership and scope provisions in both policies",
       "url": "https://regulations.utah.edu/research/7-002.html",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "No legal conclusion about any specific pre-existing or future UCTBS asset.",
@@ -1520,7 +1520,7 @@
       "locator": "Official statute PDF page 1; Part 2 PDF p. 1",
       "url": "https://le.utah.gov/xcode/Title11/Chapter13/C11-13-S206_2026050620260506.pdf#page=1",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "General statutory provisions, not determination that UCTBS or proposed parties qualify.",
@@ -1538,7 +1538,7 @@
       "locator": "Exemption requirements for 501(c)(3) organizations",
       "url": "https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "No independent nonprofit or tax-exempt status exists for UCTBS.",
@@ -1554,13 +1554,13 @@
       "source": "UCTBS proposed institutional options",
       "publication_date": "December 2026",
       "locator": "Governance comparison and founding agreement checklist",
-      "url": "our-model.html#governance",
+      "url": "detail-our-model.html#governance",
       "website_locations": [
-        "our-model.html#governance"
+        "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
       "limitations": "A proposed working direction, not institutional approval, a finalized decision or secured funding.",
-      "follow_up": "Consult co-directors and partners; compare expansion of existing services, costs, authority and capacity before choosing.",
+      "follow_up": "Consult directors and partners; compare expansion of existing services, costs, authority and capacity before choosing.",
       "reviewed_on": null,
       "source_id": null
     },
@@ -1568,16 +1568,16 @@
       "id": "GOV-09",
       "category": "Evaluation & proposals",
       "status": "planning assumption",
-      "claim": "A proposed shared leadership charter divides scientific and implementation leadership, specifies routine and strategic decision routes, and protects both co-directors' research, development and professional contributions.",
+      "claim": "A proposed shared leadership charter divides scientific and implementation leadership, specifies routine and strategic decision routes, and protects both directors' research, development and professional contributions.",
       "source": "UCTBS proposed leadership charter",
       "publication_date": "December 2026",
       "locator": "Leadership charter, decision matrix, coordination and safeguards",
-      "url": "proposed-team.html#leadership-charter",
+      "url": "detail-proposed-team.html#leadership-charter",
       "website_locations": [
-        "proposed-team.html#leadership-charter",
-        "our-model.html#governance-authority"
+        "detail-proposed-team.html#leadership-charter",
+        "detail-our-model.html#governance-authority"
       ],
-      "population_or_scope": "Proposed co-directors, future Center staff and administrative host.",
+      "population_or_scope": "Proposed directors, future Center staff and administrative host.",
       "limitations": "Design proposal only. No agreed appointments, employment authority, supervision arrangements or institutional approval. Formal governance requirements remain applicable.",
       "follow_up": "Review with both proposed leaders and host; document actual job descriptions, delegation, review and escalation procedures.",
       "reviewed_on": null,
@@ -1591,10 +1591,10 @@
       "source": "UCTBS existing salary and funded effort table",
       "publication_date": "December 2026",
       "locator": "Role-based salary allocations and leadership effort table",
-      "url": "funding.html#budget",
+      "url": "detail-funding.html#budget",
       "website_locations": [
-        "funding.html#budget",
-        "proposed-team.html#leadership-effort"
+        "detail-funding.html#budget",
+        "detail-proposed-team.html#leadership-effort"
       ],
       "population_or_scope": "Five-year planning scenario; direct salary charges only.",
       "limitations": "Arithmetic check, not compensation approval or an actual appointment. Employer benefit and overhead costs are separate in the budget; faculty release, appointment basis and remaining effort require confirmation.",
@@ -1606,13 +1606,13 @@
       "id": "GOV-10",
       "category": "Evaluation & proposals",
       "status": "planning assumption",
-      "claim": "Illustrative protected-time allocations use 100% of each co-director's Center-funded effort, with explicit time for research, service development, innovation, partnerships, scientific quality and shared leadership.",
+      "claim": "Illustrative protected-time allocations use 100% of each director's Center-funded effort, with explicit time for research, service development, innovation, partnerships, scientific quality and shared leadership.",
       "source": "UCTBS proposed leadership effort allocation",
       "publication_date": "December 2026",
       "locator": "Illustrative protected-time allocations",
-      "url": "proposed-team.html#leadership-effort",
+      "url": "detail-proposed-team.html#leadership-effort",
       "website_locations": [
-        "proposed-team.html#leadership-effort"
+        "detail-proposed-team.html#leadership-effort"
       ],
       "population_or_scope": "Proposed steady-state workload distribution, not total employment or weekly hours.",
       "limitations": "No approved schedule or validated workload. Year 1 setup and staffing changes may require a different distribution.",
@@ -1624,14 +1624,14 @@
       "id": "GOV-11",
       "category": "Evaluation & proposals",
       "status": "planning assumption",
-      "claim": "The proposed statewide advisory council has 13 representative seats, with two-year renewable terms and two 90-minute meetings annually. Co-directors and operations personnel facilitate; invite external liaisons and guests as appropriate.",
+      "claim": "The proposed statewide advisory council has 13 representative seats, with two-year renewable terms and two 90-minute meetings annually. Directors and operations personnel facilitate; invite external liaisons and guests as appropriate.",
       "source": "UCTBS draft statewide advisory council charter",
       "publication_date": "December 2026",
       "locator": "Membership, scope, recruitment and meeting routines",
-      "url": "our-model.html#advisory-council",
+      "url": "detail-our-model.html#advisory-council",
       "website_locations": [
-        "our-model.html#advisory-council",
-        "proposed-team.html#leadership-routines",
+        "detail-our-model.html#advisory-council",
+        "detail-proposed-team.html#leadership-routines",
         "utah-story.html#upcoming-needs-assessment"
       ],
       "population_or_scope": "Proposed council members, educators, families, students, LEAs, providers and host partners.",
@@ -1648,10 +1648,10 @@
       "source": "UCTBS proposed stakeholder feedback and response process",
       "publication_date": "December 2026",
       "locator": "Advisory feedback cycle, example log and proposed monitoring fields",
-      "url": "our-model.html#advisory-feedback",
+      "url": "detail-our-model.html#advisory-feedback",
       "website_locations": [
-        "our-model.html#advisory-feedback",
-        "impact.html#accountability"
+        "detail-our-model.html#advisory-feedback",
+        "detail-impact.html#accountability"
       ],
       "population_or_scope": "Proposed operational feedback, stakeholder consultation and annual public accountability.",
       "limitations": "No collected stakeholder feedback or established procedures. Privacy, conflicts, research approvals and institutional authority require review; proposed monitoring fields are not validated instruments.",
@@ -1667,11 +1667,11 @@
       "source": "UCTBS proposed service catalog",
       "publication_date": "December 2026",
       "locator": "Service descriptions, audiences, access and delivery examples",
-      "url": "our-model.html#service-catalog",
+      "url": "detail-our-model.html#service-catalog",
       "website_locations": [
-        "our-model.html#service-catalog",
-        "funding.html#phases",
-        "impact.html#assistance"
+        "detail-our-model.html#service-catalog",
+        "detail-funding.html#phases",
+        "detail-impact.html#assistance"
       ],
       "population_or_scope": "Proposed statewide K–12 resources, learning and implementation assistance for educators, school and LEA teams, and families.",
       "limitations": "No established services, approved fees, capacity, participation or validated outcomes. Illustrative durations and formats are not commitments. Coaching Academy and research-stage tools require separate development and approval.",
@@ -1687,12 +1687,12 @@
       "source": "UCTBS proposed service delivery and safeguards",
       "publication_date": "December 2026",
       "locator": "Delivery roles, boundaries, practice areas and sustainability",
-      "url": "our-model.html#catalog-sustain",
+      "url": "detail-our-model.html#catalog-sustain",
       "website_locations": [
-        "our-model.html#catalog-delivery",
-        "our-model.html#catalog-sustain",
-        "proposed-team.html#staffing",
-        "impact.html#assistance"
+        "detail-our-model.html#catalog-delivery",
+        "detail-our-model.html#catalog-sustain",
+        "detail-proposed-team.html#staffing",
+        "detail-impact.html#assistance"
       ],
       "population_or_scope": "Future participating schools and LEAs, qualified staff and families.",
       "limitations": "No approved professional scope, protocols, data access or service agreements. Required services and individual student decisions remain with responsible teams. No crisis dispatch or independent clinical treatment.",
@@ -1711,7 +1711,7 @@
       "url": "our-model.html#intake-matching",
       "website_locations": [
         "our-model.html#intake-matching",
-        "proposed-team.html#leadership-charter"
+        "detail-proposed-team.html#leadership-charter"
       ],
       "population_or_scope": "Proposed K–12 technical assistance for educators, families, schools, LEAs and provider partners.",
       "limitations": "Not a live intake process, validated matching instrument or eligibility determination. No services, permissions, waiting times or data collection approved.",
@@ -1727,12 +1727,12 @@
       "source": "UCTBS proposed operational routing and capacity safeguards",
       "publication_date": "December 2026",
       "locator": "Matching routes, service plan and intake operations",
-      "url": "our-model.html#intake-operations",
+      "url": "detail-our-model.html#intake-operations",
       "website_locations": [
-        "our-model.html#matching-routes",
-        "our-model.html#intake-operations",
-        "funding.html#phases",
-        "impact.html#assistance"
+        "detail-our-model.html#matching-routes",
+        "detail-our-model.html#intake-operations",
+        "detail-funding.html#phases",
+        "detail-impact.html#assistance"
       ],
       "population_or_scope": "Future request routing, pilot partnerships and service demand monitoring.",
       "limitations": "No current data, approved prioritization policy, secure intake system or validated capacity model. Student-service obligations remain local; no crisis service or clinical treatment.",
@@ -1748,11 +1748,11 @@
       "source": "UCTBS proposed workload model",
       "publication_date": "December 2026",
       "locator": "Staff allocation, FTE capacity and role-specific safeguards",
-      "url": "funding.html#capacity-model",
+      "url": "detail-funding.html#capacity-model",
       "website_locations": [
-        "funding.html#capacity-model",
-        "proposed-team.html#growth",
-        "our-model.html#intake-operations"
+        "detail-funding.html#capacity-model",
+        "detail-proposed-team.html#growth",
+        "detail-our-model.html#intake-operations"
       ],
       "population_or_scope": "Proposed specialist workforce and service operations.",
       "limitations": "Planning assumptions only; no empirical productivity benchmark, approved work year, confirmed staffing or measured workload. Actual weekly availability, vacancies, travel, school calendars, role qualifications and host policies matter.",
@@ -1768,11 +1768,11 @@
       "source": "UCTBS staffing scenario and proposed service-unit arithmetic",
       "publication_date": "December 2026",
       "locator": "Baseline capacity table, workload units, example portfolios and calculator",
-      "url": "funding.html#capacity-portfolios",
+      "url": "detail-funding.html#capacity-portfolios",
       "website_locations": [
-        "funding.html#capacity-staffing",
-        "funding.html#capacity-portfolios",
-        "funding.html#capacity-calculator"
+        "detail-funding.html#capacity-staffing",
+        "detail-funding.html#capacity-portfolios",
+        "detail-funding.html#capacity-calculator"
       ],
       "population_or_scope": "Illustrative annual workload for funded behavior and educational implementation specialists.",
       "limitations": "Arithmetic check only; not confirmed delivery capacity, demand, cost per service or weekly feasibility. Example Year 2–3 counts align with existing illustrative ranges; Year 4–5 counts are not targets. No assumption of new revenue or budget changes.",
@@ -1827,7 +1827,7 @@
       "url": "https://idahotc.com/beaconleadership",
       "website_locations": [
         "coaching-academy.html#academy-purpose",
-        "national-models.html#idaho"
+        "detail-national-models.html#idaho"
       ],
       "population_or_scope": "Idaho school and LEA personnel with training and coaching roles.",
       "limitations": "No transfer of approval, funding, credit or evidence of effectiveness to Utah.",
@@ -1847,7 +1847,7 @@
       "website_locations": [
         "coaching-academy.html#academy-curriculum",
         "coaching-academy.html#academy-practice",
-        "our-model.html#coaching-academy"
+        "detail-our-model.html#coaching-academy"
       ],
       "population_or_scope": "Proposed school-based professional learning program within approved roles.",
       "limitations": "No approved enrollment, scope, curriculum, credit, credential, participant time or established evidence of effectiveness.",
@@ -1885,7 +1885,7 @@
       "url": "coaching-academy.html#academy-workload",
       "website_locations": [
         "coaching-academy.html#academy-workload",
-        "funding.html#capacity-calculator"
+        "detail-funding.html#capacity-calculator"
       ],
       "population_or_scope": "Illustrative cohort and existing five-year specialist model.",
       "limitations": "Arithmetic only. Development uses resource allocation; operations, leader time, expenses, hiring, calendar, continuing support and participant time need separate validation. No new revenue, approved pilot or budget change.",
@@ -2013,7 +2013,7 @@
       "website_locations": [
         "resource-governance.html#resource-rights",
         "resource-governance.html#resource-lifecycle",
-        "our-model.html#resource-stewardship"
+        "detail-our-model.html#resource-stewardship"
       ],
       "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "No IP transfer, blanket license, approved release or verified ownership.",
@@ -2034,7 +2034,7 @@
         "resource-governance.html#technology",
         "resource-governance.html#data-governance",
         "coaching-academy.html#academy-practice",
-        "impact.html#accountability"
+        "detail-impact.html#accountability"
       ],
       "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "No system selected, live data collection, data-sharing agreement or security verification.",
@@ -2070,9 +2070,9 @@
       "source": "UCTBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Operating allocation and reconciliation",
-      "url": "funding.html#financial-operations",
+      "url": "detail-funding.html#financial-operations",
       "website_locations": [
-        "funding.html#financial-operations"
+        "detail-funding.html#financial-operations"
       ],
       "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
       "limitations": "Arithmetic only. New suballocations are illustrative ceilings, not quotes or validated operating costs.",
@@ -2088,9 +2088,9 @@
       "source": "UCTBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Scenario table and calculator",
-      "url": "funding.html#financial-scenarios",
+      "url": "detail-funding.html#financial-scenarios",
       "website_locations": [
-        "funding.html#financial-scenarios"
+        "detail-funding.html#financial-scenarios"
       ],
       "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
       "limitations": "Arithmetic on selected assumptions; no forecast, funding request or allowable-cost determination. Overhead is modeled on all direct costs; actual base varies.",
@@ -2106,11 +2106,11 @@
       "source": "UCTBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Operating detail, coverage and validation matrix",
-      "url": "funding.html#financial-coverage",
+      "url": "detail-funding.html#financial-coverage",
       "website_locations": [
-        "funding.html#financial-coverage",
+        "detail-funding.html#financial-coverage",
         "coaching-academy.html#academy-workload",
-        "our-model.html#advisory-council",
+        "detail-our-model.html#advisory-council",
         "resource-governance.html#release-gates"
       ],
       "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
