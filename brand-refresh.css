@@ -257,3 +257,6 @@
 .site-header .nav-shell nav a.current,.site-header .nav-shell nav a[aria-current="page"]{font-weight:700}
 }
 @media screen and (max-width:760px){.site-header .status{padding:5px 16px;text-align:right;font-size:10px}.site-header .brand-row{padding-top:8px;padding-bottom:8px}}
+
+/* Shared headline accent, matched to the homepage pitch. */
+@media screen {main h1 .title-accent{color:#356b47}}
