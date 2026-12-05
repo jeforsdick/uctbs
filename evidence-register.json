@@ -268,7 +268,7 @@
       "website_locations": [
         "utah-story.html#utah",
         "executive-summary.html",
-        "economic-impact.html#utah-investment"
+        "impact.html#utah-investment"
       ],
       "population_or_scope": "Granite School District, 2026–27.",
       "limitations": "Allocation, not actual expenditures or total district behavior spending.",
@@ -286,7 +286,7 @@
       "locator": "PDF p. 1, Financial Compensation",
       "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf#page=1",
       "website_locations": [
-        "economic-impact.html#utah-investment"
+        "impact.html#utah-investment"
       ],
       "population_or_scope": "Granite teachers' salary adjustment.",
       "limitations": "Equal amounts do not prove a salary concession or causal trade-off.",
@@ -304,7 +304,7 @@
       "locator": "Slide/PDF p. 24",
       "url": "https://www.geaut.org/uploads/4/7/1/8/47181101/ta_presentation_2026_for_members.pdf#page=24",
       "website_locations": [
-        "economic-impact.html#utah-investment"
+        "impact.html#utah-investment"
       ],
       "population_or_scope": "GEA member presentation.",
       "limitations": "No renewal or actual implementation results established.",
@@ -3498,7 +3498,7 @@
       ],
       "pages": [
         "utah-story.html",
-        "economic-impact.html",
+        "impact.html#economic-impact",
         "funding.html",
         "our-model.html",
         "detail-evidence.html",
@@ -3532,7 +3532,7 @@
       ],
       "pages": [
         "utah-story.html",
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://schools.utah.gov/curr/reports/USBE%202024-25%20Educator%20Exit%20Survey%20Summary%20Report%20Published%20April%202026.pdf#page=16",
@@ -4782,7 +4782,7 @@
         "Signed GSD/GEA 2026–27 agreement, pp. 1–2"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf#page=2"
@@ -4798,7 +4798,7 @@
         "GEA negotiations presentation, slides 15 and 24"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://www.geaut.org/uploads/4/7/1/8/47181101/ta_presentation_2026_for_members.pdf#page=24"
@@ -4814,7 +4814,7 @@
         "April 21, 2026 board minutes"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://www.utah.gov/pmn/files/1432431.pdf#page=5"
@@ -4830,7 +4830,7 @@
         "Signed agreement, item 9(a)"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2202/besd/5943203/BEEA_Signed_Agreement_2526.pdf#page=1"
@@ -4846,7 +4846,7 @@
         "Educators' agreement, Letter of Intent item 7"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://teacherquality.nctq.org/dmsView/Davis_School_District_%28Utah%29_-_Educators_Agreement_25-26"
@@ -4862,7 +4862,7 @@
         "March 26, 2024 district announcement"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://www.canyonsdistrict.org/general-news/top-four/canyons-board-of-education-redeploys-district-staff-to-support-schools/"
@@ -4878,7 +4878,7 @@
         "June 17, 2025 study session minutes"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://www.utah.gov/pmn/files/1295829.pdf#page=1"
@@ -4894,7 +4894,7 @@
         "TSSA budget, p. 11"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4672/dsd/4744231/TSSA_West_Point_Elementary_2025_Approved_2024_June.pdf#page=11"
@@ -4910,7 +4910,7 @@
         "School improvement plan, Goal 13"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://sunset.provo.edu/parent-community/community-council/school-improvement-plan-2/"
@@ -4926,7 +4926,7 @@
         "School improvement plan, Goal 6"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://franklin.provo.edu/parent-community/community-council/current-school-improvement-plan/"
@@ -4942,7 +4942,7 @@
         "Learning Policy Institute · turnover methodology and cost estimates"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://learningpolicyinstitute.org/about-teacher-turnover-calculations-2024"
@@ -4958,7 +4958,7 @@
         "Bradshaw, Mitchell & Leaf (2010)"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/1098300709334798"
@@ -4974,7 +4974,7 @@
         "Bradshaw and colleagues (2020)"
       ],
       "pages": [
-        "economic-impact.html"
+        "impact.html#economic-impact"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/0198742920944850"
@@ -4991,7 +4991,7 @@
         "IES Standards for Excellence in Education Research"
       ],
       "pages": [
-        "economic-impact.html",
+        "impact.html#economic-impact",
         "impact.html"
       ],
       "cited_urls": [
