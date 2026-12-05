@@ -60,7 +60,7 @@
       const outer=document.createElement('div');table.before(outer);outer.appendChild(table);wrap=outer;
     }
     wrap.classList.add('uctbs-table-scroll');
-    const hint=document.createElement('p');hint.className='uctbs-scroll-hint';hint.id='uctbs-scroll-hint-'+(i+1);hint.textContent='Swipe left or right to see the full table.';wrap.before(hint);
+    const hint=document.createElement('p');hint.className='uctbs-scroll-hint';hint.id='uctbs-scroll-hint-'+(i+1);hint.textContent='Scroll horizontally to see the full table.';wrap.before(hint);
     const caption=table.querySelector('caption');
     const original={tab:wrap.getAttribute('tabindex'),role:wrap.getAttribute('role'),label:wrap.getAttribute('aria-label'),description:wrap.getAttribute('aria-describedby')};
     scrollers.push({wrap,hint,caption,original});
@@ -68,7 +68,7 @@
   function restore(el,attribute,value){if(value===null)el.removeAttribute(attribute);else el.setAttribute(attribute,value);}
   function refreshTables(){
     scrollers.forEach(({wrap,hint,caption,original})=>{
-      const overflow=mobile.matches&&wrap.clientWidth>0&&wrap.scrollWidth>wrap.clientWidth+2;
+      const overflow=wrap.clientWidth>0&&wrap.scrollWidth>wrap.clientWidth+2&&/auto|scroll/.test(getComputedStyle(wrap).overflowX);
       hint.classList.toggle('is-needed',overflow);
       if(overflow){wrap.setAttribute('tabindex','0');wrap.setAttribute('role','region');wrap.setAttribute('aria-label',caption?caption.textContent.trim():'Scrollable data table');wrap.setAttribute('aria-describedby',[original.description,hint.id].filter(Boolean).join(' '));}
       else{restore(wrap,'tabindex',original.tab);restore(wrap,'role',original.role);restore(wrap,'aria-label',original.label);restore(wrap,'aria-describedby',original.description);}

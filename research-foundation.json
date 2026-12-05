@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-04",
-  "scope": "Targeted narrative evidence expansion, not systematic review. User library consulted read-only; references independently checked against publisher or bibliographic abstracts and accessible article text. Library row IDs used only for internal provenance. Older studies retained selectively. Full-text appraisal pending; no inference of UCTBS effects.",
+  "reviewed_on": "2026-12-05",
+  "scope": "Targeted narrative evidence expansion, not systematic review. User library consulted read-only; references independently checked against publisher or bibliographic abstracts and accessible article text. Library row IDs used only for internal provenance. Older studies retained selectively. Full-text appraisal pending; no inference of UCTBS effects. Targeted December 5 verification corrections incorporated; no new comprehensive systematic review.",
   "domains": [
     {
       "id": "pbis",
@@ -108,8 +108,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/23071207/",
       "design": "Cluster randomized effectiveness trial",
       "scope": "37 elementary schools; 12,344 children; four school years.",
-      "finding": "Improved several teacher-rated behavioral and social-emotional outcomes; adjusted odds of an office discipline referral were 0.67 in intervention schools.",
-      "limit": "Foundational older study; the odds ratio is not a 33% reduction in probability. Elementary sample; not a Center effect.",
+      "finding": "Improved several teacher-rated behavioral and social-emotional outcomes; the adjusted odds ratio for an office discipline referral was 0.66 (95% CI 0.49–0.89). There was no significant effect on out-of-school suspension in this child-level analysis.",
+      "limit": "Foundational elementary-school trial; the odds ratio is not a reduction in probability or an estimate of UCTBS effects. The 2010 school-level analysis reported reductions in suspensions and referrals.",
       "implication": "Teach and reinforce prosocial skills within schoolwide systems."
     },
     {
@@ -304,7 +304,7 @@
       "url": "https://doi.org/10.1086/703114",
       "design": "Literature review",
       "scope": "34 studies; 70 students and interventions.",
-      "finding": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training.",
+      "finding": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training. Evidence was insufficient under the review’s full CEC quality criteria.",
       "limit": "Review of reporting practices; not an estimate of current Utah implementation.",
       "implication": "Measure both school implementation and the quality of UCTBS assistance."
     },
@@ -372,7 +372,7 @@
       "journal": "Journal of School Psychology",
       "title": "School-based consultation and coaching for promoting teachers' generalized outcomes: A meta-analysis",
       "url": "https://doi.org/10.1016/j.jsp.2024.101379",
-      "design": "Meta-analysis",
+      "design": "Single-case meta-analysis",
       "scope": "17 consultation and coaching studies.",
       "finding": "Reported positive generalization outcomes, with in-context training and behavioral skills training associated with generalization.",
       "limit": "Heterogeneous, small-scale studies; associations between features and outcomes are not causal component tests.",
@@ -401,7 +401,7 @@
       "title": "Multi-tiered systems of educator professional development: A systematic literature review of responsive, tiered professional development models",
       "url": "https://doi.org/10.1177/10983007231224028",
       "design": "Systematic literature review",
-      "scope": "20 published studies.",
+      "scope": "20 studies, including dissertations; 19 used single-case designs.",
       "finding": "Models commonly used group training at the universal level and coaching at targeted or intensive levels; specific supports and decision processes varied.",
       "limit": "Does not establish a single optimal tiered model, thresholds or statewide effectiveness.",
       "implication": "Match the intensity of adult support to need; evaluate progress and adjust intensity."
