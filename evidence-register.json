@@ -1,8 +1,8 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.8",
-  "as_of": "2026-12-04",
-  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
+  "version": "2.9",
+  "as_of": "2026-12-05",
+  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit. December 5 targeted audit rechecked the scientific-foundation publication records and selected headline claims; remaining pending claims and external source inventory are not a comprehensive new audit.",
   "status_definitions": {
     "confirmed": "Specified claim checked against primary document, official resource, or published abstract on the review date. Not a full methodological appraisal.",
     "calculation checked": "Arithmetic reproduced from proposal assumptions; no validation of funding or market costs.",
@@ -496,7 +496,7 @@
       "id": "RES-03",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Improved several teacher-rated behavioral and social-emotional outcomes; adjusted odds of an office discipline referral were 0.67 in intervention schools.",
+      "claim": "Improved several teacher-rated behavioral and social-emotional outcomes; the adjusted odds ratio for an office discipline referral was 0.66 (95% CI 0.49–0.89). There was no significant effect on out-of-school suspension in this child-level analysis.",
       "source": "Bradshaw, Waasdorp & Leaf, Pediatrics",
       "publication_date": "2012",
       "locator": "Abstract, Results; full-text results",
@@ -505,9 +505,9 @@
         "scientific-foundation.html#research-pbis"
       ],
       "population_or_scope": "Cluster randomized effectiveness trial. 37 elementary schools; 12,344 children; four school years.",
-      "limitations": "Foundational older study; the odds ratio is not a 33% reduction in probability. Elementary sample; not a Center effect.",
+      "limitations": "Foundational elementary-school trial; the odds ratio is not a reduction in probability or an estimate of UCTBS effects. The 2010 school-level analysis reported reductions in suspensions and referrals.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-005"
     },
     {
@@ -525,7 +525,7 @@
       "population_or_scope": "Single-case meta-analysis. 28 articles, 122 effect sizes, 15 strategies.",
       "limitations": "Single-case effect metrics should not be compared directly with group trial effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-006"
     },
     {
@@ -543,7 +543,7 @@
       "population_or_scope": "Meta-analysis of causal designs. 60 studies; many focused on early and elementary literacy.",
       "limitations": "Not predominantly behavioral coaching; no direct inference to Utah or Center-scale effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-007"
     },
     {
@@ -561,7 +561,7 @@
       "population_or_scope": "Group-design meta-analysis. 117 studies; 592 effect sizes.",
       "limitations": "Varied interventions and communities; component associations are not causal tests.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-008"
     },
     {
@@ -2212,7 +2212,7 @@
       "population_or_scope": "Multilevel observational analysis. 3,011 schools implementing SWPBIS across multiple years.",
       "limitations": "Observational, selected implementing schools; cannot establish causation or which state model is optimal.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-136"
     },
     {
@@ -2232,7 +2232,7 @@
       "population_or_scope": "Prospective observational study. 860 schools across 14 states over three years.",
       "limitations": "Predictive relationships, not causal tests of specific implementation strategies.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-137"
     },
     {
@@ -2251,7 +2251,7 @@
       "population_or_scope": "Single-case meta-analysis. 49 studies; 33 designs met WWC standards with or without reservations.",
       "limitations": "Heterogeneous packages and designs; effect sizes are not comparable to group trials.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-138"
     },
     {
@@ -2267,10 +2267,10 @@
         "scientific-foundation.html#research-coaching",
         "scientific-foundation.html#research"
       ],
-      "population_or_scope": "Meta-analysis. 17 consultation and coaching studies.",
+      "population_or_scope": "Single-case meta-analysis. 17 consultation and coaching studies.",
       "limitations": "Heterogeneous, small-scale studies; associations between features and outcomes are not causal component tests.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-139"
     },
     {
@@ -2307,7 +2307,7 @@
       "population_or_scope": "Systematic review and meta-analysis. 29 group-design studies (7 randomized trials, 22 quasi-experiments) in the US and Europe.",
       "limitations": "Effects vary by implementation and outcome; does not evaluate the proposed Center.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-141"
     },
     {
@@ -2325,7 +2325,7 @@
       "population_or_scope": "Systematic review and meta-analysis. 4 group experimental studies, 90 schools.",
       "limitations": "Small study pool; different discipline outcomes need separate interpretation.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-142"
     },
     {
@@ -2343,7 +2343,7 @@
       "population_or_scope": "Randomized matched-school trial. 8 elementary schools with discipline disparities affecting Black students.",
       "limitations": "Small, selected sample; targeted adaptation, not automatic effects of PBIS alone.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-143"
     },
     {
@@ -2361,7 +2361,7 @@
       "population_or_scope": "Meta-analysis. 6 group-design studies; 146 students.",
       "limitations": "Small evidence base; not a universal match for every student or setting.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-144"
     },
     {
@@ -2379,7 +2379,7 @@
       "population_or_scope": "Single-case meta-analysis. 27 studies involving students with disabilities in inclusive school settings.",
       "limitations": "Single-case literature and variation in assessment, interventions and participants.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-145"
     },
     {
@@ -2397,7 +2397,7 @@
       "population_or_scope": "Systematic review and meta-analysis. School-age students; single-case and group designs, largely US elementary settings.",
       "limitations": "Methodological limitations in single-case studies; few group-design studies. No evidence of adult-life outcomes here.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-146"
     },
     {
@@ -2415,7 +2415,7 @@
       "population_or_scope": "Descriptive and qualitative study with recommendations. Structured interviews with 12 state leadership team members, plus examples and authors’ experience.",
       "limitations": "Illustrative partnerships and interviews, not a controlled comparison of organizational models.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-147"
     },
     {
@@ -2433,7 +2433,7 @@
       "population_or_scope": "Historical and conceptual synthesis. PBIS implementation experience across more than 26,000 schools at the time of writing.",
       "limitations": "Descriptive national experience; not a causal evaluation of a center.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-148"
     },
     {
@@ -2451,7 +2451,7 @@
       "population_or_scope": "Document review (online first). 56 US states and territories; publicly available FBA/BIP guidance.",
       "limitations": "Document quality is not observed practice or Utah-specific capacity. Recheck publication issue before formal submission.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-149"
     },
     {
@@ -2469,7 +2469,7 @@
       "population_or_scope": "Iterative taxonomy adaptation. Seven-step adaptation of the ERIC strategy compilation to educational settings.",
       "limitations": "A strategy taxonomy is not proof that each strategy works or a validated matching algorithm.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-150"
     },
     {
@@ -2487,7 +2487,7 @@
       "population_or_scope": "Scoping review; accepted early-access version. 78 empirical peer-reviewed articles from 2011–2024.",
       "limitations": "Maps the distribution of research, not comparative effectiveness; accepted version may change during production.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-151"
     },
     {
@@ -2505,7 +2505,7 @@
       "population_or_scope": "Scoping review and qualitative interviews. 58 scientific articles, 10 grey literature documents and 15 implementation practitioners.",
       "limitations": "Cross-sector evidence including Netherlands practitioners, not a school-specific validation study.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-152"
     },
     {
@@ -2523,7 +2523,7 @@
       "population_or_scope": "Exploratory implementation-planning study. 33 teachers using classroom management or behavior support plans.",
       "limitations": "Teacher-reported barriers in a small sample; not statewide prevalence.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-153"
     },
     {
@@ -2541,7 +2541,7 @@
       "population_or_scope": "Statewide survey. More than 600 teachers.",
       "limitations": "Self-report from one state; beliefs about causes do not establish intervention ineffectiveness.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-154"
     },
     {
@@ -2559,14 +2559,14 @@
       "population_or_scope": "Concurrent multiple-baseline design. 4 participants implementing behavior support plans.",
       "limitations": "Small single-case study; cannot estimate effects of adaptation at state scale.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-155"
     },
     {
       "id": "RES-29",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training.",
+      "claim": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training. Evidence was insufficient under the review’s full CEC quality criteria.",
       "source": "Lloyd et al., Function-based interventions in K–8 general education settings: A focus on teacher implementation (Elementary School Journal)",
       "publication_date": "2019",
       "locator": "Published abstract / accessible article",
@@ -2577,7 +2577,7 @@
       "population_or_scope": "Literature review. 34 studies; 70 students and interventions.",
       "limitations": "Review of reporting practices; not an estimate of current Utah implementation.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-156"
     },
     {
@@ -2595,7 +2595,7 @@
       "population_or_scope": "Waitlist-controlled randomized trial. 106 teachers and 2,195 students in 14 urban elementary schools.",
       "limitations": "Specific coaching model and setting; teacher-rated outcomes differ from observed outcomes.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-157"
     },
     {
@@ -2613,7 +2613,7 @@
       "population_or_scope": "Counterbalanced concurrent multiple-baseline designs. 7 teachers.",
       "limitations": "Small single-case sample; no universal optimum coaching package.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-158"
     },
     {
@@ -2628,10 +2628,10 @@
       "website_locations": [
         "scientific-foundation.html#research-learning"
       ],
-      "population_or_scope": "Systematic literature review. 20 published studies.",
+      "population_or_scope": "Systematic literature review. 20 studies, including dissertations; 19 used single-case designs.",
       "limitations": "Does not establish a single optimal tiered model, thresholds or statewide effectiveness.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-159"
     },
     {
@@ -2649,7 +2649,7 @@
       "population_or_scope": "Scoping review with quality appraisal. 9 studies met inclusion criteria after screening.",
       "limitations": "Small included evidence base; no comparative estimate from the abstract.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-160"
     },
     {
@@ -2667,7 +2667,7 @@
       "population_or_scope": "Exploratory survey. School and district PBIS teams representing 718 US schools.",
       "limitations": "Self-report and descriptive evidence; does not demonstrate the effect of a particular team structure.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-065"
     },
     {
@@ -2685,7 +2685,7 @@
       "population_or_scope": "Nonconcurrent multiple-baseline design. 3 school-based professionals; 6 teacher-student dyads in 3 schools.",
       "limitations": "Small sample and specific intervention; does not establish statewide scalability or maintenance through turnover.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-161"
     },
     {
@@ -2703,7 +2703,7 @@
       "population_or_scope": "Meta-analysis. Research on burnout, job satisfaction and teacher intentions to quit.",
       "limitations": "Intentions are not actual turnover; associations do not establish intervention effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-162"
     },
     {
@@ -2721,7 +2721,7 @@
       "population_or_scope": "Multiple-baseline study. 4 elementary teachers experiencing high work-related stress.",
       "limitations": "Small, selected sample; specialized program, not general coaching.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-163"
     },
     {
@@ -2739,7 +2739,7 @@
       "population_or_scope": "Position paper. Special educators serving students with or at risk for emotional and behavioral disorders.",
       "limitations": "Conceptual argument, not a new empirical evaluation.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-164"
     },
     {
@@ -2757,7 +2757,7 @@
       "population_or_scope": "Meta-analysis. Consultation-based family-school engagement studies.",
       "limitations": "Different intervention formats; not an evaluation of UCTBS or Utah Parent Center partnership.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-165"
     },
     {
@@ -2775,7 +2775,7 @@
       "population_or_scope": "Randomized trial and cost comparison. 252 teachers in 18 elementary and middle schools; one-year follow-up.",
       "limitations": "Specific coaching model; follow-up null findings warrant caution about lasting effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-166"
     },
     {
@@ -2793,7 +2793,7 @@
       "population_or_scope": "Ingredients-based cost analysis. Costs across school, district and state levels in the studied PBIS implementation.",
       "limitations": "Study-specific historical dollars and resource assumptions; not a Utah budget, savings estimate or price quote.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-167"
     },
     {
