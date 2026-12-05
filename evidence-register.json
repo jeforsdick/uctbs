@@ -1,6 +1,6 @@
 {
   "title": "UCTBS Master Evidence Register",
-  "version": "2.4",
+  "version": "2.5",
   "as_of": "2026-12-04",
   "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
   "status_definitions": {
@@ -502,8 +502,7 @@
       "locator": "Abstract, Results; full-text results",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23071207/",
       "website_locations": [
-        "evidence.html#research",
-        "detail-evidence.html#research-pbis"
+        "scientific-foundation.html#research-pbis"
       ],
       "population_or_scope": "Cluster randomized effectiveness trial. 37 elementary schools; 12,344 children; four school years.",
       "limitations": "Foundational older study; the odds ratio is not a 33% reduction in probability. Elementary sample; not a Center effect.",
@@ -521,8 +520,7 @@
       "locator": "Published abstract; 28 articles, 122 effect sizes",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35190070/",
       "website_locations": [
-        "evidence.html#research",
-        "detail-evidence.html#research-coaching"
+        "scientific-foundation.html#research-coaching"
       ],
       "population_or_scope": "Single-case meta-analysis. 28 articles, 122 effect sizes, 15 strategies.",
       "limitations": "Single-case effect metrics should not be compared directly with group trial effects.",
@@ -540,8 +538,7 @@
       "locator": "Published abstract; 88(4), 547–588",
       "url": "https://doi.org/10.3102/0034654318759268",
       "website_locations": [
-        "evidence.html#research",
-        "detail-evidence.html#research-coaching"
+        "scientific-foundation.html#research-coaching"
       ],
       "population_or_scope": "Meta-analysis of causal designs. 60 studies; many focused on early and elementary literacy.",
       "limitations": "Not predominantly behavioral coaching; no direct inference to Utah or Center-scale effects.",
@@ -559,8 +556,7 @@
       "locator": "Published abstract; 89(2)",
       "url": "https://doi.org/10.3102/0034654318825437",
       "website_locations": [
-        "evidence.html#research",
-        "detail-evidence.html#research-family"
+        "scientific-foundation.html#research-family"
       ],
       "population_or_scope": "Group-design meta-analysis. 117 studies; 592 effect sizes.",
       "limitations": "Varied interventions and communities; component associations are not causal tests.",
@@ -2209,10 +2205,9 @@
       "locator": "Published abstract",
       "url": "https://doi.org/10.1177/1098300715599737",
       "website_locations": [
-        "evidence.html#why-sustain",
-        "detail-evidence.html#sustainability-research",
-        "proposed-team.html",
-        "detail-evidence.html#research-sustainability"
+        "scientific-foundation.html#research-sustainability",
+        "scientific-foundation.html#sustainability-research",
+        "proposed-team.html"
       ],
       "population_or_scope": "Multilevel observational analysis. 3,011 schools implementing SWPBIS across multiple years.",
       "limitations": "Observational, selected implementing schools; cannot establish causation or which state model is optimal.",
@@ -2230,10 +2225,9 @@
       "locator": "Published abstract",
       "url": "https://doi.org/10.3102/0013189X18776975",
       "website_locations": [
-        "evidence.html#why-sustain",
-        "detail-evidence.html#sustainability-research",
-        "proposed-team.html",
-        "detail-evidence.html#research-sustainability"
+        "scientific-foundation.html#research-sustainability",
+        "scientific-foundation.html#sustainability-research",
+        "proposed-team.html"
       ],
       "population_or_scope": "Prospective observational study. 860 schools across 14 states over three years.",
       "limitations": "Predictive relationships, not causal tests of specific implementation strategies.",
@@ -2251,9 +2245,8 @@
       "locator": "Published abstract",
       "url": "https://doi.org/10.1177/00144029231172175",
       "website_locations": [
-        "evidence.html#why-sustain",
-        "detail-evidence.html#research",
-        "detail-evidence.html#research-learning"
+        "scientific-foundation.html#research-learning",
+        "scientific-foundation.html#research"
       ],
       "population_or_scope": "Single-case meta-analysis. 49 studies; 33 designs met WWC standards with or without reservations.",
       "limitations": "Heterogeneous packages and designs; effect sizes are not comparable to group trials.",
@@ -2271,9 +2264,8 @@
       "locator": "Published abstract",
       "url": "https://doi.org/10.1016/j.jsp.2024.101379",
       "website_locations": [
-        "evidence.html#why-sustain",
-        "detail-evidence.html#research",
-        "detail-evidence.html#research-coaching"
+        "scientific-foundation.html#research-coaching",
+        "scientific-foundation.html#research"
       ],
       "population_or_scope": "Meta-analysis. 17 consultation and coaching studies.",
       "limitations": "Heterogeneous, small-scale studies; associations between features and outcomes are not causal component tests.",
@@ -2310,7 +2302,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1002/pits.22336",
       "website_locations": [
-        "detail-evidence.html#research-pbis"
+        "scientific-foundation.html#research-pbis"
       ],
       "population_or_scope": "Systematic review and meta-analysis. 29 group-design studies (7 randomized trials, 22 quasi-experiments) in the US and Europe.",
       "limitations": "Effects vary by implementation and outcome; does not evaluate the proposed Center.",
@@ -2328,7 +2320,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://eric.ed.gov/?id=EJ1193813",
       "website_locations": [
-        "detail-evidence.html#research-pbis"
+        "scientific-foundation.html#research-pbis"
       ],
       "population_or_scope": "Systematic review and meta-analysis. 4 group experimental studies, 90 schools.",
       "limitations": "Small study pool; different discipline outcomes need separate interpretation.",
@@ -2346,7 +2338,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1037/spq0000466",
       "website_locations": [
-        "detail-evidence.html#research-pbis"
+        "scientific-foundation.html#research-pbis"
       ],
       "population_or_scope": "Randomized matched-school trial. 8 elementary schools with discipline disparities affecting Black students.",
       "limitations": "Small, selected sample; targeted adaptation, not automatic effects of PBIS alone.",
@@ -2364,7 +2356,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1007/s43494-020-00030-2",
       "website_locations": [
-        "detail-evidence.html#research-student"
+        "scientific-foundation.html#research-student"
       ],
       "population_or_scope": "Meta-analysis. 6 group-design studies; 146 students.",
       "limitations": "Small evidence base; not a universal match for every student or setting.",
@@ -2382,7 +2374,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/1098300717718350",
       "website_locations": [
-        "detail-evidence.html#research-student"
+        "scientific-foundation.html#research-student"
       ],
       "population_or_scope": "Single-case meta-analysis. 27 studies involving students with disabilities in inclusive school settings.",
       "limitations": "Single-case literature and variation in assessment, interventions and participants.",
@@ -2400,7 +2392,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1002/cl2.1223",
       "website_locations": [
-        "detail-evidence.html#research-student"
+        "scientific-foundation.html#research-student"
       ],
       "population_or_scope": "Systematic review and meta-analysis. School-age students; single-case and group designs, largely US elementary settings.",
       "limitations": "Methodological limitations in single-case studies; few group-design studies. No evidence of adult-life outcomes here.",
@@ -2418,7 +2410,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1007/s11121-026-01915-1",
       "website_locations": [
-        "detail-evidence.html#research-state"
+        "scientific-foundation.html#research-state"
       ],
       "population_or_scope": "Descriptive and qualitative study with recommendations. Structured interviews with 12 state leadership team members, plus examples and authors’ experience.",
       "limitations": "Illustrative partnerships and interviews, not a controlled comparison of organizational models.",
@@ -2436,7 +2428,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/0014402919855331",
       "website_locations": [
-        "detail-evidence.html#research-state"
+        "scientific-foundation.html#research-state"
       ],
       "population_or_scope": "Historical and conceptual synthesis. PBIS implementation experience across more than 26,000 schools at the time of writing.",
       "limitations": "Descriptive national experience; not a causal evaluation of a center.",
@@ -2454,7 +2446,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/07419325251359970",
       "website_locations": [
-        "detail-evidence.html#research-state"
+        "scientific-foundation.html#research-state"
       ],
       "population_or_scope": "Document review (online first). 56 US states and territories; publicly available FBA/BIP guidance.",
       "limitations": "Document quality is not observed practice or Utah-specific capacity. Recheck publication issue before formal submission.",
@@ -2472,7 +2464,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1007/s11121-019-01017-1",
       "website_locations": [
-        "detail-evidence.html#research-implementation"
+        "scientific-foundation.html#research-implementation"
       ],
       "population_or_scope": "Iterative taxonomy adaptation. Seven-step adaptation of the ERIC strategy compilation to educational settings.",
       "limitations": "A strategy taxonomy is not proof that each strategy works or a validated matching algorithm.",
@@ -2490,7 +2482,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1186/s43058-026-01119-2",
       "website_locations": [
-        "detail-evidence.html#research-implementation"
+        "scientific-foundation.html#research-implementation"
       ],
       "population_or_scope": "Scoping review; accepted early-access version. 78 empirical peer-reviewed articles from 2011–2024.",
       "limitations": "Maps the distribution of research, not comparative effectiveness; accepted version may change during production.",
@@ -2508,7 +2500,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1186/s13012-025-01477-w",
       "website_locations": [
-        "detail-evidence.html#research-implementation"
+        "scientific-foundation.html#research-implementation"
       ],
       "population_or_scope": "Scoping review and qualitative interviews. 58 scientific articles, 10 grey literature documents and 15 implementation practitioners.",
       "limitations": "Cross-sector evidence including Netherlands practitioners, not a school-specific validation study.",
@@ -2526,7 +2518,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1002/pits.22127",
       "website_locations": [
-        "detail-evidence.html#research-fit"
+        "scientific-foundation.html#research-fit"
       ],
       "population_or_scope": "Exploratory implementation-planning study. 33 teachers using classroom management or behavior support plans.",
       "limitations": "Teacher-reported barriers in a small sample; not statewide prevalence.",
@@ -2544,7 +2536,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/1098300720908013",
       "website_locations": [
-        "detail-evidence.html#research-fit"
+        "scientific-foundation.html#research-fit"
       ],
       "population_or_scope": "Statewide survey. More than 600 teachers.",
       "limitations": "Self-report from one state; beliefs about causes do not establish intervention ineffectiveness.",
@@ -2562,7 +2554,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/0198742920953497",
       "website_locations": [
-        "detail-evidence.html#research-fit"
+        "scientific-foundation.html#research-fit"
       ],
       "population_or_scope": "Concurrent multiple-baseline design. 4 participants implementing behavior support plans.",
       "limitations": "Small single-case study; cannot estimate effects of adaptation at state scale.",
@@ -2580,7 +2572,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1086/703114",
       "website_locations": [
-        "detail-evidence.html#research-fit"
+        "scientific-foundation.html#research-fit"
       ],
       "population_or_scope": "Literature review. 34 studies; 70 students and interventions.",
       "limitations": "Review of reporting practices; not an estimate of current Utah implementation.",
@@ -2598,7 +2590,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1016/j.jsp.2021.04.001",
       "website_locations": [
-        "detail-evidence.html#research-coaching"
+        "scientific-foundation.html#research-coaching"
       ],
       "population_or_scope": "Waitlist-controlled randomized trial. 106 teachers and 2,195 students in 14 urban elementary schools.",
       "limitations": "Specific coaching model and setting; teacher-rated outcomes differ from observed outcomes.",
@@ -2616,7 +2608,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/10983007221133524",
       "website_locations": [
-        "detail-evidence.html#research-coaching"
+        "scientific-foundation.html#research-coaching"
       ],
       "population_or_scope": "Counterbalanced concurrent multiple-baseline designs. 7 teachers.",
       "limitations": "Small single-case sample; no universal optimum coaching package.",
@@ -2634,7 +2626,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/10983007231224028",
       "website_locations": [
-        "detail-evidence.html#research-learning"
+        "scientific-foundation.html#research-learning"
       ],
       "population_or_scope": "Systematic literature review. 20 published studies.",
       "limitations": "Does not establish a single optimal tiered model, thresholds or statewide effectiveness.",
@@ -2652,7 +2644,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1007/s10864-024-09555-7",
       "website_locations": [
-        "detail-evidence.html#research-learning"
+        "scientific-foundation.html#research-learning"
       ],
       "population_or_scope": "Scoping review with quality appraisal. 9 studies met inclusion criteria after screening.",
       "limitations": "Small included evidence base; no comparative estimate from the abstract.",
@@ -2670,7 +2662,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/10983007211051090",
       "website_locations": [
-        "detail-evidence.html#research-sustainability"
+        "scientific-foundation.html#research-sustainability"
       ],
       "population_or_scope": "Exploratory survey. School and district PBIS teams representing 718 US schools.",
       "limitations": "Self-report and descriptive evidence; does not demonstrate the effect of a particular team structure.",
@@ -2688,7 +2680,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/10983007251335913",
       "website_locations": [
-        "detail-evidence.html#research-sustainability"
+        "scientific-foundation.html#research-sustainability"
       ],
       "population_or_scope": "Nonconcurrent multiple-baseline design. 3 school-based professionals; 6 teacher-student dyads in 3 schools.",
       "limitations": "Small sample and specific intervention; does not establish statewide scalability or maintenance through turnover.",
@@ -2706,7 +2698,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1016/j.tate.2021.103425",
       "website_locations": [
-        "detail-evidence.html#research-wellbeing"
+        "scientific-foundation.html#research-wellbeing"
       ],
       "population_or_scope": "Meta-analysis. Research on burnout, job satisfaction and teacher intentions to quit.",
       "limitations": "Intentions are not actual turnover; associations do not establish intervention effects.",
@@ -2724,7 +2716,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1007/s12310-018-9250-y",
       "website_locations": [
-        "detail-evidence.html#research-wellbeing"
+        "scientific-foundation.html#research-wellbeing"
       ],
       "population_or_scope": "Multiple-baseline study. 4 elementary teachers experiencing high work-related stress.",
       "limitations": "Small, selected sample; specialized program, not general coaching.",
@@ -2742,7 +2734,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1177/10634266221099242",
       "website_locations": [
-        "detail-evidence.html#research-wellbeing"
+        "scientific-foundation.html#research-wellbeing"
       ],
       "population_or_scope": "Position paper. Special educators serving students with or at risk for emotional and behavioral disorders.",
       "limitations": "Conceptual argument, not a new empirical evaluation.",
@@ -2760,7 +2752,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1080/10474412.2020.1749062",
       "website_locations": [
-        "detail-evidence.html#research-family"
+        "scientific-foundation.html#research-family"
       ],
       "population_or_scope": "Meta-analysis. Consultation-based family-school engagement studies.",
       "limitations": "Different intervention formats; not an evaluation of UCTBS or Utah Parent Center partnership.",
@@ -2778,7 +2770,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1016/j.jsp.2022.03.004",
       "website_locations": [
-        "detail-evidence.html#research-cost"
+        "scientific-foundation.html#research-cost"
       ],
       "population_or_scope": "Randomized trial and cost comparison. 252 teachers in 18 elementary and middle schools; one-year follow-up.",
       "limitations": "Specific coaching model; follow-up null findings warrant caution about lasting effects.",
@@ -2796,7 +2788,7 @@
       "locator": "Published abstract / accessible article",
       "url": "https://doi.org/10.1080/2372966X.2020.1777831",
       "website_locations": [
-        "detail-evidence.html#research-cost"
+        "scientific-foundation.html#research-cost"
       ],
       "population_or_scope": "Ingredients-based cost analysis. Costs across school, district and state levels in the studied PBIS implementation.",
       "limitations": "Study-specific historical dollars and resource assumptions; not a Utah budget, savings estimate or price quote.",
@@ -2911,8 +2903,7 @@
         "Bradshaw, Waasdorp & Leaf (2012), Pediatrics"
       ],
       "pages": [
-        "evidence.html",
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://pubmed.ncbi.nlm.nih.gov/23071207/"
@@ -2929,9 +2920,8 @@
         "Merle et al. (2022)"
       ],
       "pages": [
-        "evidence.html",
-        "coaching-academy.html",
-        "detail-evidence.html"
+        "scientific-foundation.html",
+        "coaching-academy.html"
       ],
       "cited_urls": [
         "https://pubmed.ncbi.nlm.nih.gov/35190070/"
@@ -2948,9 +2938,8 @@
         "Kraft, Blazar & Hogan (2018)"
       ],
       "pages": [
-        "evidence.html",
-        "coaching-academy.html",
-        "detail-evidence.html"
+        "scientific-foundation.html",
+        "coaching-academy.html"
       ],
       "cited_urls": [
         "https://doi.org/10.3102/0034654318759268"
@@ -2966,8 +2955,7 @@
         "Sheridan et al. (2019), Review of Educational Research"
       ],
       "pages": [
-        "evidence.html",
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.3102/0034654318825437"
@@ -3918,7 +3906,7 @@
       ],
       "pages": [
         "proposed-team.html",
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/10983007211051090"
@@ -5050,8 +5038,7 @@
         "McIntosh et al. (2016)"
       ],
       "pages": [
-        "evidence.html",
-        "detail-evidence.html",
+        "scientific-foundation.html",
         "proposed-team.html"
       ],
       "cited_urls": [
@@ -5068,8 +5055,7 @@
         "McIntosh et al. (2018)"
       ],
       "pages": [
-        "evidence.html",
-        "detail-evidence.html",
+        "scientific-foundation.html",
         "proposed-team.html"
       ],
       "cited_urls": [
@@ -5086,8 +5072,7 @@
         "Samudre et al. (2024)"
       ],
       "pages": [
-        "evidence.html",
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/00144029231172175"
@@ -5103,8 +5088,7 @@
         "LaBrot et al. (2024)"
       ],
       "pages": [
-        "evidence.html",
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1016/j.jsp.2024.101379"
@@ -5137,7 +5121,7 @@
         "Lee & Gage (2020)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1002/pits.22336"
@@ -5153,7 +5137,7 @@
         "Gage, Whitford, & Katsiyannis (2018)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://eric.ed.gov/?id=EJ1193813"
@@ -5169,7 +5153,7 @@
         "McIntosh et al. (2021)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1037/spq0000466"
@@ -5185,7 +5169,7 @@
         "Park & Blair (2020)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1007/s43494-020-00030-2"
@@ -5201,7 +5185,7 @@
         "Walker, Chung, & Bonnet (2018)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/1098300717718350"
@@ -5217,7 +5201,7 @@
         "Smith, Thompson, & Maynard (2022)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1002/cl2.1223"
@@ -5233,7 +5217,7 @@
         "Kittelman, Lewis, Goodman, & Powers (2026)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1007/s11121-026-01915-1"
@@ -5249,7 +5233,7 @@
         "Sugai & Horner (2020)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/0014402919855331"
@@ -5265,7 +5249,7 @@
         "de Boer, Iovannone, Bateman, & Chan (2025)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/07419325251359970"
@@ -5281,7 +5265,7 @@
         "Cook, Lyon, Locke, Waltz, & Powell (2019)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1007/s11121-019-01017-1"
@@ -5297,7 +5281,7 @@
         "Figas et al. (2026)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1186/s43058-026-01119-2"
@@ -5313,7 +5297,7 @@
         "Vis et al. (2026)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1186/s13012-025-01477-w"
@@ -5329,7 +5313,7 @@
         "Collier-Meek, Sanetti, & Boyle (2019)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1002/pits.22127"
@@ -5345,7 +5329,7 @@
         "Robertson, Kokina, & Moore (2020)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/1098300720908013"
@@ -5361,7 +5345,7 @@
         "Monzalve & Horner (2021)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/0198742920953497"
@@ -5377,7 +5361,7 @@
         "Lloyd et al. (2019)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1086/703114"
@@ -5393,7 +5377,7 @@
         "Reddy, Shernoff, & Lekwa (2021)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1016/j.jsp.2021.04.001"
@@ -5409,7 +5393,7 @@
         "Massar, Horner, Kittelman, & Conley (2023)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/10983007221133524"
@@ -5425,7 +5409,7 @@
         "Bloomfield, Fox, & Leif (2024)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/10983007231224028"
@@ -5441,7 +5425,7 @@
         "Dutt, Chen, & Nair (2025)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1007/s10864-024-09555-7"
@@ -5457,7 +5441,7 @@
         "Ayres, Blair, & Kwak (2026)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/10983007251335913"
@@ -5473,7 +5457,7 @@
         "Madigan & Kim (2021)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1016/j.tate.2021.103425"
@@ -5489,7 +5473,7 @@
         "Larson, Cook, Fiat, & Lyon (2018)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1007/s12310-018-9250-y"
@@ -5505,7 +5489,7 @@
         "Garwood (2023)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1177/10634266221099242"
@@ -5521,7 +5505,7 @@
         "Smith et al. (2021)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1080/10474412.2020.1749062"
@@ -5537,7 +5521,7 @@
         "Pas, Kaihoi, Debnam, & Bradshaw (2022)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1016/j.jsp.2022.03.004"
@@ -5553,7 +5537,7 @@
         "Lindstrom Johnson, Alfonso, Pas, Debnam, & Bradshaw (2020)"
       ],
       "pages": [
-        "detail-evidence.html"
+        "scientific-foundation.html"
       ],
       "cited_urls": [
         "https://doi.org/10.1080/2372966X.2020.1777831"
