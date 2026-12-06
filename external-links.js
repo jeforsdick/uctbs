@@ -31,3 +31,18 @@
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
   }
 })();
+
+/* Temporary founding-partner review widget. Remove this block and the two
+   review-widget files when the public launch is ready. No credentials stored. */
+(function(){
+  'use strict';
+  if(!document.querySelector('main') || document.querySelector('script[data-uctbs-review-widget]'))return;
+  const source=document.currentScript?.src;
+  if(!source)return;
+  const css=document.createElement('link');
+  css.rel='stylesheet';css.href=new URL('review-widget.css?v=1',source).href;
+  css.dataset.uctbsReviewWidget='true';document.head.appendChild(css);
+  const js=document.createElement('script');
+  js.src=new URL('review-widget.js?v=1',source).href;
+  js.dataset.uctbsReviewWidget='true';js.defer=true;document.head.appendChild(js);
+})();
