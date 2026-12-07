@@ -42,8 +42,8 @@
   function readingHeading(){
     const aim=Math.min(window.innerHeight*.35,260);
     let last=null;
-    for(const h of headings){if(h.getBoundingClientRect().top<=aim)last=h;else break;}
-    return last||headings[0]||null;
+    for(const h of headings){if(!h.getClientRects().length)continue;if(h.getBoundingClientRect().top<=aim)last=h;else break;}
+    return last||headings.find(h=>h.getClientRects().length)||null;
   }
   function currentContext(selected){
     const h=selected?.heading||readingHeading();
