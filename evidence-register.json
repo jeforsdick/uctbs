@@ -1214,7 +1214,7 @@
       "id": "FIN-01",
       "category": "Financial planning",
       "status": "calculation checked",
-      "claim": "Baseline annual operating estimates: $640,475; $897,215; $1,280,455; $1,519,320; $1,698,565. Five-year total $6,036,030.",
+      "claim": "Revised constant-2026-dollar operating estimates without student funding: $610,500; $855,250; $1,226,500; $1,453,375; $1,626,625. Five-year total $5,772,250.",
       "source": "UCTBS illustrative budget tables and calculator",
       "publication_date": "Constant 2026 dollars",
       "locator": "Funding page, baseline operating scenario",
@@ -1228,7 +1228,7 @@
       "population_or_scope": "Proposed five-year operating scenario.",
       "limitations": "Arithmetic only; not approved appropriation, actual expenditures or verified cost feasibility.",
       "follow_up": "Validate against employer rates and service capacity.",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
@@ -1254,7 +1254,7 @@
       "id": "FIN-03",
       "category": "Financial planning",
       "status": "planning assumption",
-      "claim": "Benefits 50% of professional salary and 9% of research wages; 10% overhead on direct costs in baseline.",
+      "claim": "Simplified comparator: benefits at 50% of professional salary and overhead at 10% of modeled direct costs. Graduate wages, stipends, tuition and student benefits are excluded.",
       "source": "UCTBS preliminary assumptions",
       "publication_date": "2026 dollars",
       "locator": "Cost assumptions and calculator",
@@ -1265,7 +1265,7 @@
       "population_or_scope": "Illustrative budget assumptions.",
       "limitations": "Actual benefit eligibility, tuition, insurance, overhead base and rate vary; inflation excluded from baseline.",
       "follow_up": "Confirm appointment-specific costs and permissible cost base.",
-      "reviewed_on": null,
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
@@ -2068,7 +2068,7 @@
       "id": "FIN-11",
       "category": "Financial planning",
       "status": "calculation checked",
-      "claim": "Seventeen proposed direct operating lines reconcile exactly to the original five annual category allocations and $665,000 five-year direct operating total. The original $6,036,030 gross constant-dollar budget is unchanged.",
+      "claim": "Seventeen proposed direct operating lines reconcile exactly to $665,000 over five years. The revised $5,772,250 gross constant-dollar comparator excludes student funding; operating allocations are unchanged.",
       "source": "UCTBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Operating allocation and reconciliation",
@@ -2079,14 +2079,14 @@
       "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
       "limitations": "Arithmetic only. New suballocations are illustrative ceilings, not quotes or validated operating costs.",
       "follow_up": "Obtain documented estimates and reconcile allowable direct charges with host services and overhead.",
-      "reviewed_on": "2026-12-03",
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
       "id": "FIN-12",
       "category": "Financial planning",
       "status": "calculation checked",
-      "claim": "Using the original staffing, salary, benefit and overhead assumptions, 3% annual compounded escalation yields $6,494,993; a 10% allowance on original non-payroll operations without escalation yields $6,109,180; applying both yields $6,573,890 over five years.",
+      "claim": "Without student funding, the simplified comparator's 3% annual escalation yields $6,211,524; 10% operating allowance alone yields $5,845,400; both yield $6,290,421 over five years.",
       "source": "UCTBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Scenario table and calculator",
@@ -2097,7 +2097,7 @@
       "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
       "limitations": "Arithmetic on selected assumptions; no forecast, funding request or allowable-cost determination. Overhead is modeled on all direct costs; actual base varies.",
       "follow_up": "Confirm actual costs, inflation assumptions, sponsor terms and reserve authority; use a separately validated cash-flow model.",
-      "reviewed_on": "2026-12-03",
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
