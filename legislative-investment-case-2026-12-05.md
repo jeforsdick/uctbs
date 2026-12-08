@@ -24,29 +24,28 @@ Use common criteria: unmet demand, response time, reach across settings and regi
 
 **Decision now:** support exploratory planning and a needs/alternatives assessment with USBE, universities, regional and district partners. No appropriation, appointment or commitment requested at this stage.
 
-**Potential decision in the 2028 General Session (FY2029):** subject to findings and agency, fiscal and legal review, consider approximately $0.69 million gross founding-year operating cost ($693,142 nominal reference). Final requested public contribution, appropriation unit, fund source, ongoing versus one-time classification, cost sharing and any statutory authority remain to be determined with the authorized host. No new grant or revenue has been assumed or subtracted. Seek stable ongoing support for the approved essential workforce, faculty effort and operations; separately identify genuine one-time startup needs and restricted supplemental projects after quotes and fiscal classification. Do not rely on one-time appropriations to create unfunded continuing commitments.
+**Potential decision in the 2028 General Session (FY2029):** subject to findings and agency, fiscal and legal review, consider approximately $0.64 million gross founding-year operating cost ($643,836 nominal reference). Final requested public contribution, appropriation unit, fund source, ongoing versus one-time classification, cost sharing and any statutory authority remain to be determined with the authorized host. No new grant or revenue has been assumed or subtracted. No graduate wages, stipends, tuition or student benefits are funded. University-supported internships and approved research opportunities are optional and excluded from core staffing. Seek stable ongoing support for the approved essential workforce, faculty effort and operations; separately identify genuine one-time startup needs and restricted supplemental projects after quotes and fiscal classification. Do not rely on one-time appropriations to create unfunded continuing commitments.
 
 | Fiscal year | Nominal hybrid reference | Proposed phase |
 |---|---:|---|
-| FY2029 | $693,142 | Establish and connect |
-| FY2030 | $1,002,047 | Launch bounded pilots |
-| FY2031 | $1,477,337 | Evaluate and refine |
-| FY2032 | $1,793,571 | Extend reach if justified |
-| FY2033 | $2,079,021 | Sustain and review |
-| Five-year modeled total | $7,045,118 | Annual authorization and evidence gates |
-Totals use unrounded calculations; not a five-year obligation. Recruitment pressure totals $8,356,923; original $6,036,030 is a constant-2026-dollar comparator, not a nominal appropriation request. A tested narrower FY2029 model is $530,005 with reduced specialist effort and outputs, not a guaranteed minimum or recommended substitute for a justified full scope.
+| FY2029 | $643,836 | Establish and connect |
+| FY2030 | $932,151 | Launch bounded pilots |
+| FY2031 | $1,385,659 | Evaluate and refine |
+| FY2032 | $1,678,867 | Extend reach if justified |
+| FY2033 | $1,953,717 | Sustain and review |
+| Five-year modeled total | $6,594,230 | Annual authorization and evidence gates |
+Totals use unrounded calculations; not a five-year obligation. Recruitment pressure totals $7,886,248; revised $5,772,250 is a constant-2026-dollar comparator, not a nominal appropriation request. A tested narrower FY2029 model is $502,435 with reduced specialist effort and outputs, not a guaranteed minimum or recommended substitute for a justified full scope.
 
 ### Where the FY2029 reference goes
 
 | Cost bucket | Nominal modeled FY2029 |
 |---|---:|
 | Implementation leadership, other professional staff and university faculty compensation/benefits | $528,328 |
-| Graduate wages, associated benefits and nonwage support allowance | $44,823 |
 | Direct operations, independent-review increment and operating variance allowance | $79,355 |
-| State shared-service and university indirect-cost allowances | $40,636 |
-| Total | $693,142 |
+| State shared-service and university indirect-cost allowances | $36,153 |
+| Total | $643,836 |
 
-Rounded from the hybrid reference's 2026-dollar inputs, escalated two years at 3%. University F&A and state shared-services allowances are separate modeled cost bases, not verified rates or quotes. These are expenditure categories, not the legally classified ongoing/one-time request. Reconcile actual HR, faculty, fiscal, tuition, technology, travel, accessibility, evaluation and procurement costs before final submission. Finance must establish eligible expenditure lines, amount and period of any startup costs, and the requested state contribution net of confirmed eligible cost sharing, not projected revenue.
+Rounded from the hybrid reference's 2026-dollar inputs, escalated two years at 3%. University F&A and state shared-services allowances are separate modeled cost bases, not verified rates or quotes. These are expenditure categories, not the legally classified ongoing/one-time request. Reconcile actual HR, faculty, fiscal, technology, travel, accessibility, evaluation and procurement costs before final submission. Finance must establish eligible expenditure lines, amount and period of any startup costs, and the requested state contribution net of confirmed eligible cost sharing, not projected revenue.
 
 State-led, university-neutral governance: a full-time benefits-eligible implementation director would be a state employee through the authorized state arrangement, with public fiscal and operational accountability and statewide responsibility. A university-employed scientific director would have approved reimbursed protected faculty effort for research quality, evidence translation, academic partnerships and training. Specialists and operations staff employer options remain open; actual personnel authority stays with employers, with written functional reporting and safeguards. The justification is the public functions, not the selection of named individuals; no guaranteed role, pay, or pension treatment. Obtain authority, appropriate selection and procurement, university release and agreements; independent review of conflicts and research, including recusal from personal compensation, contracts and technology ownership decisions.
 
@@ -68,7 +67,7 @@ Expansion requires authorized funding, verified unmet need/nonduplication, quali
 |---|---|
 | Why more public capacity? | Document work existing partners can absorb, real incremental cost, gaps remaining and comparative options. |
 | Why two leadership roles? | Distinct state operational and university scientific functions, protected effort, role allocations, authority, supervision and conflict safeguards. |
-| Why $0.69m? | FY2029 itemized model and independently checked HR/faculty/fiscal quotes, startup versus recurring costs, approved scope and alternatives. |
+| Why $0.64m? | FY2029 itemized model and independently checked HR/faculty/fiscal quotes, startup versus recurring costs, approved scope and alternatives. |
 | Why a five-year plan? | Establish, pilot, evaluate, refine and sustain; request annual funding with evidence gates, not automatic growth. |
 | What if resources are constrained? | Reset deliverables and staffing; narrower scenario or defer launch; protect existing commitments and state obligations. |
 | What about existing services? | Link first, confirm successful connections with permission; formalize agreements where useful; report unmet demand rather than referrals alone. |
