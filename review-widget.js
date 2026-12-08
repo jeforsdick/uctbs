@@ -112,7 +112,7 @@
     if(typeof d.section!=='string'||!d.section.startsWith('Scientific Director preference: ')||d.section.length>180)return;
     if(frame&&!submitted&&!window.confirm('Open a new feedback form for this preference? Your previous form may contain an unsent draft.'))return;
     const url=new URL(location.pathname,location.origin);url.hash='faculty-effort';
-    showDialog();loadForm({page,section:d.section,url:url.href,quote:''});
+    showDialog();loadForm({page,section:d.section,url:url.href,quote:typeof d.quote==='string'?d.quote.slice(0,400):''});
   });
   dialog.querySelector('.ur-close').addEventListener('click',close);
   dialog.addEventListener('close',()=>launch.focus());

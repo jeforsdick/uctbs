@@ -42,6 +42,6 @@
   css.rel='stylesheet';css.href=new URL('review-widget.css?v=3',source).href;
   css.dataset.uctbsReviewWidget='true';document.head.appendChild(css);
   const js=document.createElement('script');
-  js.src=new URL('review-widget.js?v=5',source).href;
+  js.src=new URL('review-widget.js?v=6',source).href;
   js.dataset.uctbsReviewWidget='true';js.defer=true;document.head.appendChild(js);
 })();
