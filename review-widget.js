@@ -104,6 +104,16 @@
     const context=currentContext(pendingSelection||selectionContext());pendingSelection=null;
     showDialog();if(!loading&&(!frame||submitted))loadForm(context);
   });
+  // The faculty-effort planner can open this same confirmed-write form with a
+  // selected option in its section field. No response is sent on radio change.
+  window.addEventListener('uctbs:faculty-preference',event=>{
+    const d=event.detail||{};
+    if(location.pathname.split('/').pop()!=='funding.html')return;
+    if(typeof d.section!=='string'||!d.section.startsWith('Scientific Director preference: ')||d.section.length>180)return;
+    if(frame&&!submitted&&!window.confirm('Open a new feedback form for this preference? Your previous form may contain an unsent draft.'))return;
+    const url=new URL(location.pathname,location.origin);url.hash='faculty-effort';
+    showDialog();loadForm({page,section:d.section,url:url.href,quote:''});
+  });
   dialog.querySelector('.ur-close').addEventListener('click',close);
   dialog.addEventListener('close',()=>launch.focus());
   $('ur-restart').addEventListener('click',()=>{
