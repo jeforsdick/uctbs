@@ -1,8 +1,8 @@
 {
   "title": "UCTBS Master Evidence Register",
   "version": "2.9",
-  "as_of": "2026-12-05",
-  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit. December 5 targeted audit rechecked the scientific-foundation publication records and selected headline claims; remaining pending claims and external source inventory are not a comprehensive new audit.",
+  "as_of": "2026-12-08",
+  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit. December 5 targeted audit rechecked the scientific-foundation publication records and selected headline claims; remaining pending claims and external source inventory are not a comprehensive new audit. December 8 supplement rechecked Missouri institutional roles, faculty salary policy, Utah coordinator listings and university partnership findings; no individual salary or employer inference.",
   "status_definitions": {
     "confirmed": "Specified claim checked against primary document, official resource, or published abstract on the review date. Not a full methodological appraisal.",
     "calculation checked": "Arithmetic reproduced from proposal assumptions; no validation of funding or market costs.",
@@ -822,18 +822,19 @@
       "id": "NAT-12",
       "category": "National precedents",
       "status": "confirmed",
-      "claim": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS): Statewide leadership network and nine Regional Professional Development Centers (RPDCs), working with the Department of Elementary and Secondary Education (DESE). Program website describes DESE support for regional consultants and statewide roles. Current annual dollar allocation and local costs not confirmed. Regional consultants with Tier 1–3 expertise, state coaches, web/data consultant and director; funded FTE not established. Regional consultation and training, networking and local systems support. Draft agreement describes building internal coaches and external feedback on fidelity. Draft 2026 building agreement recommends 3–5 years, with 10 years preferred. This is a draft recommendation, not verified signed terms. Annual reports use national evaluation blueprint questions; draft agreement includes implementation and aggregate student outcome data and external review.",
+      "claim": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS): DESE supports statewide and regional implementation personnel, including consultants in all nine regional professional development centers. The University of Missouri Center for SW-PBS, led by Tim Lewis, lists university faculty including Angus Kittelman alongside research personnel. Existing draft partnership and annual reporting materials describe sustained school support, local coach preparation and evaluation.",
       "source": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS) · official program materials",
       "publication_date": "Living program pages and draft 2026 agreement",
-      "locator": "Organization and funded roles; Draft agreement, pp. 1–2; Annual report series",
+      "locator": "Organization and funded roles; university Center and personnel; draft agreement; annual reports",
       "url": "https://pbismissouri.org/what-is-swpbs/",
       "website_locations": [
-        "detail-national-models.html#national-missouri"
+        "detail-national-models.html#national-missouri",
+        "national-models.html#missouri-partnership"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
-      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
-      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Explore multiyear school commitments, regional support and gradual transfer of coaching responsibilities to local staff.",
-      "reviewed_on": "2026-12-02",
+      "limitations": "Funding source and faculty affiliation do not establish individual employers, salary replacement, funded FTE or comparative effectiveness. Annual program costs and local charges remain unverified.",
+      "follow_up": "Confirm actual employers, program budgets, faculty release and summer effort, partnership terms, evaluation scope and costs; compare institutional arrangements rather than importing pay rates.",
+      "reviewed_on": "2026-12-08",
       "source_id": "SRC-115"
     },
     {
@@ -1064,19 +1065,20 @@
       "id": "PROV-09",
       "category": "Utah history",
       "status": "confirmed",
-      "claim": "Center on PBIS · national resource and Utah coordinator network: Free PBIS briefs, assessments and tools; a continuum of technical assistance for state and local education agencies; published state coordinator and partner network.",
+      "claim": "Center on PBIS provides resources, technical assistance and a coordinator network. Its directory lists Tim Lewis and Angus Kittelman as Utah Center partners, and Kathleen Strickland-Cohen and Krisanne Lewis as Utah state coordinators.",
       "source": "Center on PBIS · national resource and Utah coordinator network · National Center on PBIS overview",
       "publication_date": "Living official webpage; accessed 2026-12-02",
       "locator": "National Center on PBIS overview; State coordinator network",
       "url": "https://www.pbis.org/about/about",
       "website_locations": [
         "detail-utah-story.html#prov-09",
-        "utah-story.html#existing-services"
+        "utah-story.html#existing-services",
+        "national-models.html#missouri-partnership"
       ],
       "population_or_scope": "Public online materials and national technical assistance pathways. Utah-specific service availability and arrangements need direct confirmation.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Public listings do not establish UCTBS affiliation, endorsement, available service capacity or any new commitment.",
       "follow_up": "How should national, state and local technical assistance be coordinated? What Utah-specific implementation needs remain?",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-08",
       "source_id": "SRC-101"
     },
     {
@@ -2404,18 +2406,19 @@
       "id": "RES-20",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Describes state leadership functions, national partnerships and the development of local training, coaching and evaluation capacity to support scale-up and sustainment.",
+      "claim": "State leaders interviewed by Kittelman et al. described national PBIS partnerships and state contracts with universities to develop materials, prepare local trainers, and support evaluation; these inform state-level implementation infrastructure.",
       "source": "Kittelman, Lewis, Goodman, & Powers, Leveraging state-level partnerships to scale-up positive behavioral interventions and supports in U.S. schools (Prevention Science)",
       "publication_date": "2026",
-      "locator": "Published abstract / accessible article",
+      "locator": "Full article; Results: University Partnerships",
       "url": "https://doi.org/10.1007/s11121-026-01915-1",
       "website_locations": [
-        "scientific-foundation.html#research-state"
+        "scientific-foundation.html#research-state",
+        "national-models.html#missouri-partnership"
       ],
       "population_or_scope": "Descriptive and qualitative study with recommendations. Structured interviews with 12 state leadership team members, plus examples and authors’ experience.",
-      "limitations": "Illustrative partnerships and interviews, not a controlled comparison of organizational models.",
+      "limitations": "Descriptive interviews and examples, not a causal comparison of organizational or compensation models.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-05",
+      "reviewed_on": "2026-12-08",
       "source_id": "SRC-147"
     },
     {
@@ -6753,6 +6756,56 @@
       "status": "inspected",
       "reviewed_on": "2026-12-04",
       "review_note": "Only the ARCHES program name and classroom staffing labels are confirmed. No verified BRIDGES description or direct link to the Radley contract has been established."
+    },
+    {
+      "id": "SRC-203",
+      "url": "https://cehd.missouri.edu/outreach/center-for-schoolwide-positive-behavior-support/",
+      "website_labels": [
+        "MU Center for Schoolwide Positive Behavior Support"
+      ],
+      "pages": [
+        "national-models.html",
+        "detail-national-models.html"
+      ],
+      "cited_urls": [
+        "https://cehd.missouri.edu/outreach/center-for-schoolwide-positive-behavior-support/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-08",
+      "review_note": "Official university center description; faculty-led research and technical assistance."
+    },
+    {
+      "id": "SRC-204",
+      "url": "https://pbismissouri.org/personnel/",
+      "website_labels": [
+        "MO SW-PBS personnel"
+      ],
+      "pages": [
+        "national-models.html",
+        "detail-national-models.html"
+      ],
+      "cited_urls": [
+        "https://pbismissouri.org/personnel/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-08",
+      "review_note": "Confirms listed statewide and faculty roles, not individual employers or funded FTE."
+    },
+    {
+      "id": "SRC-205",
+      "url": "https://www.umsystem.edu/policies/finance/grants/institutional-base-salary",
+      "website_labels": [
+        "UM System institutional base salary"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://www.umsystem.edu/policies/finance/grants/institutional-base-salary"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-08",
+      "review_note": "Proportional sponsored-project salary and eligible summer effort; does not govern Utah."
     }
   ]
 }
