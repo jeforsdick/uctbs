@@ -98,3 +98,15 @@ Keep original 44 net weeks × 40 h, 50% bookable = 880 h per specialist FTE; ret
 5. State and university authorized signatories: single approved scope, fiscal flow, performance and reporting, independent review, records, privacy/security, ownership, dispute/renewal/termination, conflict disclosures and recusals.
 6. Procurement and finance: quotes for evaluation, technology/accessibility, travel, insurance, equipment, workspace, learning and graduate support; avoid duplicate expense categories, substantiate contingency; align annual appropriation and cash flow. Funding is not secured.
 7. Prior to pilot: verified demand, signed site scopes, authorized qualified personnel, role-specific capacity and realistic academic calendar. Validate feasibility, actual costs and service time in pilot; revise annually.
+
+
+## December 8 supplement: Missouri precedent
+
+Missouri DESE funds statewide and regional SW-PBS support roles; the University of Missouri maintains a faculty-led SW-PBS Center. The public listings demonstrate complementary functions, not the actual employer of each position or individual salary allocations. University of Missouri System policy allows proportional project salary charges and qualifying summer compensation. Kittelman et al. (2026) describe state-university contracts that support training, coaching and evaluation. These sources support exploring UCTBS's proposed state-university agreement, not importing Missouri's pay rates or assuming an endorsement. No change to UCTBS financial reference figures is warranted by this evidence alone. Confirm institutional salary basis, eligible effort, available summer months, actual employer/fringe and indirect costs, workload release, deliverables, and approval with Utah officials.
+
+- [Missouri SW-PBS funded roles](https://pbismissouri.org/what-is-swpbs/)
+- [University of Missouri SW-PBS Center](https://cehd.missouri.edu/outreach/center-for-schoolwide-positive-behavior-support/)
+- [Missouri personnel](https://pbismissouri.org/personnel/)
+- [UM System institutional base salary policy](https://www.umsystem.edu/policies/finance/grants/institutional-base-salary)
+- [National PBIS state coordinator network](https://www.pbis.org/about/pbis-state-coordinators)
+- [Kittelman et al. (2026)](https://doi.org/10.1007/s11121-026-01915-1)
