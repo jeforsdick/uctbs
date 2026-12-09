@@ -212,3 +212,64 @@ Travel stress: increasing candidate travel by 50% adds 145 hours, bringing combi
 ### Operational review and decision
 
 Use a monthly simple activity ledger (role, service ID, LEA/site, activity category, planned and actual hours, outstanding commitments, travel and follow-up), not minute-by-minute surveillance. Weekly review covers intake, active progress, barriers, handoff, quality and available capacity. Review actual contact, preparation, travel, staff development, quality, resource maintenance, evaluation completion and partner feedback quarterly. Adjust the split if service quality, learning, local capacity or evaluation declines; protect the reserve. Do not adopt the 60% model as the baseline until founding partners review the trade-offs and actual Year 1/early Year 2 workload validates it. Staffing, faculty arrangement, hiring sequence, needs assessment and the $640,640 / $6,409,574 gross financial reference are unchanged.
+
+
+## Statewide reach and local capacity
+
+Working design, December 9, 2026. Illustrative reach scenario within the existing 50% specialist service allocation, not an approved delivery commitment or forecast. The proposed 60% field-focused sensitivity remains separate. No change to staffing, faculty effort, budget, needs assessment, service eligibility or institutional arrangements.
+
+### Scale through relationships, not a single caseload
+
+Every public district and charter LEA can be invited to access universal learning and resources; invitations are not service delivery. Use the official directory at launch to identify organizations and stable LEA/site codes. The 2026 Economic Report to the Governor (printed p. 119) describes 41 districts and 113 charter schools in fall 2025; charter school counts are not charter LEA counts. Alpine plans to transition to Aspen Peaks, Lake Mountain and Timpanogos districts July 1, 2027, implying 43 districts if no other changes. Reconfirm all denominators and boundaries before outreach. [Economic report](https://d36oiwf74r1rap.cloudfront.net/wp-content/uploads/2026/01/ERG2026.pdf#page=133); [Alpine transition](https://www.alpineschools.org/page/new-districts); [USBE school directory](https://schools.utah.gov/schoolsdirectory).
+
+Build voluntary direct connections with district/charter leaders and explore coordination with CUES, NUES, SEDC and SESC, plus urban and charter networks. These four RESAs are existing rural service infrastructure, not confirmed UCTBS partners. Use their existing events/referral channels by agreement; coordinate regional visits; preserve each provider's authority and existing services. See [NUES regional agency overview](https://mynues.org/about-nues/regional-education-service-agencies/) and [USBE charter directory](https://schools.utah.gov/charterschools/).
+
+Year 1 retains 20–30 listening meetings (not necessarily unique organizations) and 2–4 bounded engagements. Years 2–5 illustrative annual individual organizational connections: 20, 30, 40, 50 (districts and charter LEAs combined; repeat partners count once per year). A connection is a confirmed two-way organizational contact with named point of contact and documented next step, not a newsletter send or site visit. Aim to invite all and establish relationships with all willing districts, while proactively including charter LEAs. Do not imply all accept. For a maturity-year feasibility example, 50 individual touchpoints x 2 director hours (contact/prep/follow-up) = 100 hours; six regional/charter relationship sessions x 6 director hours = 36 hours; 136 total within illustrative 264 director partnership hours (15% x 1,760). Allow 25 + 12 = 37 operations hours within existing scheduling/coordination time, confirm actual role coverage and nonduplication. Remaining 128 director partnership hours cover other relationship work. Group connections are recorded only when participation and two-way contact are confirmed. This is outreach capacity, not formal coaching; workshops, follow-up or targeted consultations use service-unit hours if not already included. Actual director allocation, partner response, school calendars and administrative workload must be validated annually.
+
+### Maintain previous partnerships as new ones join
+
+Proposed M01 light-touch annual maintenance unit: 24 specialist hours (12 behavior / 12 education; 8 staff-contact, 14 preparation/records and 2 travel hours). Example: four one-hour joint check-ins, review of locally stored progress and onboarding materials, and brief follow-up. Mostly virtual as appropriate, not guaranteed onsite visits. Use only when local skills, feasible routines and mutual agreement justify lower intensity; a continuing intensive partnership keeps its full scope or is rescoped with the partner. Do not count maintenance included in I01/I02/other units again. Track handoffs, follow-up, turnover, re-entry and actual travel; a change in need can require additional hours. Maintenance counts are hypothetical annual continuing scopes, not automatic graduation or cumulative new districts.
+
+### Capacity-tested illustrative annual service portfolio
+
+Reference from proposal Chapter 7: 748 schedulable hours per specialist, after the 85% scheduling ceiling on 880 bookable hours. Keep protected professional learning and contingency, use role-specific booking and calendar checks. Same established service unit estimates except proposed M01; no new payroll or director/trainee caseload assumed.
+
+| Service unit | Y2 | Y3 | Y4 | Y5 |
+|---|---:|---:|---:|---:|
+| I01 schoolwide partnership | 1 | 2 | 1 | 3 |
+| I02 bounded district partnership | 1 | 2 | 3 | 3 |
+| T04 school-team cohort slot | 1 | 2 | 2 | 3 |
+| T03 educator coaching cycle | 4 | 8 | 8 | 12 |
+| T01 focused consultation | 10 | 20 | 40 | 30 |
+| T02 practice-focused workshop/series | 4 | 8 | 8 | 12 |
+| T05 specialist consultation series | 4 | 8 | 16 | 12 |
+| T06 family-school collaboration series | 4 | 8 | 8 | 12 |
+| I03 intensive implementation cycle | 0 | 0 | 0 | 0 |
+| I04 workforce development cycle | 1 | 2 | 2 | 3 |
+| M01 continuing maintenance scope | 3 | 6 | 8 | 12 |
+| CA01 Coaching Academy cohort (separate option) | 0 | 0 | 0 | 0 |
+| Total service units, not unique organizations | 33 | 66 | 96 | 102 |
+| Behavior hours used / ceiling | 708/748 | 1,416/1,496 | 1,668/2,244 | 2,160/2,244 |
+| Education hours used / ceiling | 708/748 | 1,416/1,496 | 1,432/1,496 | 2,160/2,244 |
+
+This is one alternative, not a promised mix; substitute I03 or other services for uncommitted work when appropriate. Year 4 has spare behavior capacity but not educational capacity; do not treat the excess as interchangeable. One I01 site, up to two sites per I02 and one site per T04 slot imply 4/8/9/12 possible named site slots annually, assuming each fully used. Sites can repeat between services and years; actual unique schools may differ, and other consultations or workshops may include additional sites. Do not sum these site slots into a cumulative school count. If more partners need sustained intensive assistance instead of M01, postpone new scopes or adjust service mix; do not assume transfer to local ownership is automatic. Report declined/unavailable evaluation and missing coverage without penalizing access.
+
+Travel pressure: increase unit travel by 50%, with illustrative allocation proportional to behavior/education shares of unit hours. Y2 765.6/765.4; Y3 1,531.2/1,530.8; Y4 1,807.5/1,552.5; Y5 2,334.3/2,333.7. All exceed at least one role ceiling. Example Y2 removing one uncommitted T03 and T05 yields 739.3/734.7; Y5 removing one uncommitted I02 yields 2,049.5/2,136.5. These are sensitivity examples; optimize actual scopes, coordinate trips and preserve rural access. Cash travel, operations capacity and partner time also require validation.
+
+Academy option in Year 4: substitute one CA01 cohort for two uncommitted T04 and two T03 units; 1,730 behavior / 1,438 education hours versus 2,244/1,496 ceilings. This is 12 possible participants, not 12 graduates, and excludes previously scoped 240 specialist development hours, 40 leadership review hours (16 scientific + 24 implementation), 16 operations setup hours and 40 recurring operations hours. Development and all other capacity must fit separately before approving. Defer rather than double-book or assume free local staff time. See proposal Chapter 6.
+
+### Local workforce multiplier: measure the mechanism
+
+For an illustrative Year 5 scenario, 12 T05 series plus 3 I04 cycles could support 15 individual coach enrollment slots if one person participates in each and no duplicates occur. Actual team sizes vary; participation is not competence, and these are existing units within the portfolio, not added capacity. T05 alone does not certify a coach; define relevant competency and assess demonstration, implementation in role, protected local time and subsequent application. Local coaches remain employed/supported by their LEAs; their resource costs are not zero.
+
+| Hypothetical annual scenario | Active competent coaches | Schools per coach | Gross coach-school assignments | Additional distinct schools after illustrative 20% overlap/exclusion and rounding down |
+|---|---:|---:|---:|---:|
+| Conservative | 6 | 2 | 12 | 9 |
+| Middle | 10 | 3 | 30 | 24 |
+| Higher | 12 | 4 | 48 | 38 |
+
+Overlap assumption includes repeat assignments and direct UCTBS-supported sites; actual deduplication must use approved school identifiers. These are sensitivity calculations, not predicted outcomes or measured multipliers. At five educators per additional site the middle scenario implies 120 educator-site contacts, not necessarily unique educators. Do not multiply site enrollment to claim students served or benefits. Local availability, coaching quality and attribution to UCTBS are unknown. Do not imply equivalent performance to direct Center services. Track actual local partner effort and costs; compare with alternative investments before claiming superior efficiency.
+
+### Reach and accountability definitions
+
+Maintain a low-burden authorized record of invitation/connection, scope, site/LEA code, role, service unit, intensity, hours, actual participation and follow-up. Separately report unique LEAs with confirmed two-way connections; LEAs and sites with actual scoped direct assistance (and counts of service units); universal learning participation and resource usage; unique local coaches enrolled, assessed, independently demonstrating specified skills, and applying them; verified additional schools/educators reached through those coaches; and implementation, maintenance, student/family outcomes where agreed and measured. Deduplicate direct and indirect school counts before reporting combined coverage. Never infer use from availability, competence from attendance, or benefit from reach. Include the denominator and coverage/missingness; use only authorized aggregate data and optional partner evaluation, not new mandatory reporting. Compare access by rurality, geography and LEA type and report waiting/unmet requests. Review participation and capacity quarterly and revise assumptions before funding expansion. Preserve $640,640 Year 1 / $6,409,574 initial five-year gross budget; no funding or partner participation confirmed.
