@@ -141,3 +141,74 @@ Agree who owns each practice, trains new staff, monitors implementation and conv
 ### Decision before scale
 
 Use actual Year 1 service time and partner feedback to revise I02 phase budgets, local staff burden and the mix of brief, targeted and intensive services. A proposed growth decision must fit role-specific hours, actual calendars and financial authorization. No change to current staffing or the $640,640 FY2029 / $6,409,574 initial-five-year gross reference is implied by this example.
+
+
+## Specialist workweek and field-service sensitivity
+
+Working design, December 9, 2026. Applies to post-establishment specialists, not a replacement for the Year 1 build-and-serve role ledger. The approved/funded work calendar and actual school schedules control. The current proposal and financial workbook use the 50% service-time baseline; the 60% scenario below is a candidate to test, not an adopted quota or a new budget.
+
+### Protect field work without sacrificing quality
+
+| Activity | Existing share | Existing annual h | Candidate share | Candidate annual h |
+|---|---:|---:|---:|---:|
+| School/district assistance (contact, prep, travel, service records and progress review) | 50% | 880 | 60% | 1,056 |
+| Foundational resources and statewide learning | 20% | 352 | 15% | 264 |
+| Center-wide research and evaluation | 10% | 176 | 5% | 88 |
+| Coordination, supervision and professional development | 10% | 176 | 10% | 176 |
+| Protected unexpected-needs capacity | 10% | 176 | 10% | 176 |
+| Total | 100% | 1,760 | 100% | 1,760 |
+
+The candidate transfers 88 annual hours each from foundational resource work and Center-wide evaluation to scoped school/district service. Service-specific evaluation stays in the service unit; the Scientific Director's protected effort and independent-evaluation budget are unchanged. Reuse existing high-quality resources; avoid parallel content development. Test whether 264 and 88 hours respectively are adequate for resource maintenance and evaluation; if not, retain/rebalance the baseline. Research, staff learning and contingency time are not assumed to occur after hours.
+
+### Seasonal and weekly example
+
+Illustrative 36 school-facing and 8 flexible weeks of 40 net hours (44 weeks total); this is a scheduling assumption, not Utah's calendar or an employment condition. The proposed allocation uses 26 service, 4 resource, 2 Center-wide evaluation, 4 teaming/learning and 4 contingency hours in each school-facing week; 15, 15, 2, 4 and 4 in flexible weeks. The weighted totals equal the 60/15/5/10/10 allocation. Schedule no more than 85% of the service pool in advance (about 22.1 hours in a school-facing week and 12.75 in a flexible week, reviewed over the actual rolling calendar). Remaining service headroom and the separate 10% general reserve are distinct. Reallocation requires documented scope, calendar and leadership review; reserve is not a crisis service.
+
+| Day | Illustrative 8-hour school-facing day |
+|---|---|
+| Monday | 1.5 h weekly multidisciplinary review; 1 h learning; 1.5 h partner consultation; 0.5 h service preparation; 3 h resources; 0.5 h Center-wide evaluation |
+| Tuesday | 4 h school/district contact; 1.5 h travel; 1 h prep/records; 0.5 h uncommitted service; 1 h protected flexible time |
+| Wednesday | Same time envelope as Tuesday; adapt to assigned sites, local coach availability and travel |
+| Thursday | Same time envelope as Tuesday; adapt to team/school priorities |
+| Friday | 0.5 h service follow-up/records; 2.5 h uncommitted service; 1 h resources; 1.5 h Center-wide evaluation; 1.5 h supervision/learning; 1 h flexible time |
+
+Weekly totals: 22 precommitted service hours (12 onsite contact, 1.5 virtual contact, 4.5 travel, 4 prep/records), 4 uncommitted service hours, 4 resources, 2 Center-wide evaluation, 4 team/learning and 4 protected flexible hours. These are example blocks, not a required three-day itinerary. Rural visit clusters, longer travel, workshops, school holidays and individualized coaching alter the calendar; do not promise 12 onsite hours weekly or use this single-week contact mix to forecast annual reach. During flexible weeks, prioritize resource review, learning development, approved follow-up and planned school-year preparation.
+
+### Interdisciplinary specialists and local relationships
+
+Behavior implementation specialists lead function-based assessment/intervention assistance within authorized scope, behavioral measurement, implementation coaching and consultation with local behavior specialists. Educational implementation specialists lead classroom routines, instruction-compatible practices, educator learning, team systems and local coach development. Both work across student support tiers within qualifications; neither substitutes for a mandated LEA position. Assign a primary liaison and authorized backup to each active relationship; partner hours, actual travel and shared work are tracked by role and service. Specialists retain autonomy within approved scope; weekly review resolves priorities, capacity, major adaptations and new requests. Protect regular learning, peer case consultation, observation/feedback of coaching skills and scientific review. Do not count duplicate attendance as broader reach; two specialists in a one-hour session consume two staff hours. Keep evaluation voluntary for partners apart from agreed authorized service records.
+
+### Annual scheduling capacity
+
+Keep the existing provisional 85% scheduling ceiling for both models; floor 0.85 × 1,056 = 897.6 to 897 whole schedulable hours per specialist for conservative arithmetic. Existing ceiling 748 = 0.85 × 880. Actual booking is limited by each role and rolling calendar, not annual totals alone.
+
+| Year | Behavior / educational specialists | Existing combined ceiling | Candidate combined ceiling |
+|---|---:|---:|---:|
+| 2 | 1 / 1 | 1,496 | 1,794 |
+| 3 | 2 / 2 | 2,992 | 3,588 |
+| 4 | 3 / 2 | 3,740 | 4,485 |
+| 5 | 3 / 3 | 4,488 | 5,382 |
+
+The candidate adds 149 pre-schedulable hours per specialist, or 894 across six at maturity, at unchanged payroll assumptions. This is a redistribution of funded work, not new funding, extra staff or guaranteed direct contact. Year 4 educational capacity remains the smaller role-specific constraint (1,794 versus 2,691 behavior hours under the candidate). Any Academy or expanded service portfolio must pass the role-specific and rolling-calendar test; do not assume all additional hours can be converted to intensive partnerships.
+
+### Year 2 mixed-service test
+
+Use existing service-unit estimates without changing unit definitions. The conservative 50% mix already includes I01 school partnership, I02 district partnership, two T04 cohorts, four T03 educator cycles, ten T01 consultations, four T02 workshops, four T05 specialist consultation series, four T06 family collaboration series and one I04 workforce development cycle. Candidate adds one I03 intensive implementation cycle, one T04 cohort, one T03 coaching cycle and two T05 specialist consultation series, if authorized and needed. This is a capacity scenario, not a service target or count of unique organizations.
+
+| Workload | 50% conservative mix | 60% candidate mix |
+|---|---:|---:|
+| Behavior specialist hours | 696 | 840 |
+| Educational specialist hours | 708 | 876 |
+| Contact hours, combined | 664 | 808 |
+| Preparation/records hours, combined | 504 | 618 |
+| Travel hours, combined | 236 | 290 |
+| Total hours | 1404 | 1716 |
+| Remaining schedulable hours (behavior/education) | 52 / 40 | 57 / 21 |
+
+The candidate has 36 separately scoped service units, compared with 31, not 36 schools. Existing 2–4 organizational-engagement planning target is not changed. Check cohort sites, repeat contacts, local coach demonstrations, actual indirect reach and duplicate units. No director, operations or trainee hours are added to specialist capacity. Ensure associated administrative support and local partner time fit their own budgets.
+
+Travel stress: increasing candidate travel by 50% adds 145 hours, bringing combined workload to 1,861 (>1,794). For an illustrative role split only, assign each unit's incremental travel in proportion to that unit's behavior/education staff-hour shares. This yields 911.1/949.9 hours, above both 897 ceilings. Removing one uncommitted I03 and one uncommitted T04 in that example yields 798.5/802.5, which fits annual role ceilings. Actual travel role shares and dates require verification. This is a test of uncommitted work, not a reason to cancel existing commitments or exclude rural partners. Coordinate regional visits and match virtual/in-person support to need, not convenience alone.
+
+### Operational review and decision
+
+Use a monthly simple activity ledger (role, service ID, LEA/site, activity category, planned and actual hours, outstanding commitments, travel and follow-up), not minute-by-minute surveillance. Weekly review covers intake, active progress, barriers, handoff, quality and available capacity. Review actual contact, preparation, travel, staff development, quality, resource maintenance, evaluation completion and partner feedback quarterly. Adjust the split if service quality, learning, local capacity or evaluation declines; protect the reserve. Do not adopt the 60% model as the baseline until founding partners review the trade-offs and actual Year 1/early Year 2 workload validates it. Staffing, faculty arrangement, hiring sequence, needs assessment and the $640,640 / $6,409,574 gross financial reference are unchanged.
