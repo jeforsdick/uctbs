@@ -18,7 +18,7 @@ The March 2025 USBE/PCG Behavior Landscape Analysis reports staffing and profess
 
 Before requesting new positions or funds, compare:
 1. Coordination using existing resources: validate what can be achieved through better referrals, shared materials, joint professional learning and realistic reallocation of existing staff time. Document incremental costs and what duties would be displaced.
-2. Expanded existing providers: consider scoped regional or university agreements, existing USBE services, and local workforce development. Document capacity, eligibility, fees, geographic access, continuity, supervision, measurable deliverables and cost.
+2. Direct district investment and expanded existing providers: compare additional district staffing and local workforce development with scoped regional or university agreements and expansion of existing USBE services. Consider whether districts can recruit and retain qualified personnel independently and how shared services would change access. Document capacity, eligibility, fees, geographic access, continuity, supervision, measurable deliverables and cost.
 3. Dedicated state-led hybrid capacity: consider the proposed center only if the first two alternatives cannot adequately meet demonstrated needs. Test the smallest viable scope, use approved partnerships and existing infrastructure first, and phase additions based on evidence.
 Use common criteria: unmet demand, response time, reach across settings and regions, sustained implementation capacity, quality and feasibility, actual incremental cost, staff availability, continuity and accountability. Obtain direct provider confirmation and LEA input; no unsupported claim that other services are inadequate.
 
