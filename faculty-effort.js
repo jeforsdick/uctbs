@@ -6,7 +6,7 @@
   if(!root)return;
   const options={A:{title:'Academic-year focus',ay:.25,summer:0},B:{title:'Light year-round role',ay:.25,summer:1},C:{title:'Summer emphasis',ay:.30,summer:2},D:{title:'Expanded scientific leadership',ay:.40,summer:2}};
   const escalation=.03;
-  const effort=[.5,.5,.6,.75,.75],behavior=[1,1,2,3,3],education=[0,1,2,2,3],manager=[.5,1,1,1,1];
+  const effort=Array(5).fill(4.7/12),behavior=[1,1,2,3,3],education=[0,1,2,2,3],manager=[.5,1,1,1,1];
   const grad=[0,0,0,0,0],gradExtra=[0,0,0,0,0],operating=[60000,95000,140000,170000,200000],evaluation=[8000,10000,18000,11000,24000];
   const facultyLoaded=s=>s*1.45*1.10;
   function annual(i,facultySalary){
@@ -14,7 +14,7 @@
     const university=(facultySalary*1.45+grad[i]*1.09+gradExtra[i])*1.10;
     return (state+university)*(1+escalation)**(2+i);
   }
-  const reference=effort.map((f,i)=>annual(i,150000*f)),referenceTotal=reference.reduce((a,b)=>a+b,0);
+  const reference=effort.map((_,i)=>annual(i,140000*.30+140000/9*2)),referenceTotal=reference.reduce((a,b)=>a+b,0);
   function scenario(option,basis){
     if(!option||!options[option])return null;
     const o=options[option],aySalary=basis*o.ay,summerSalary=basis/9*o.summer,salary=aySalary+summerSalary,months=9*o.ay+o.summer;
