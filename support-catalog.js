@@ -319,7 +319,7 @@ const UCTBS_CATALOG = {
         "schoolwide",
         "district"
       ],
-      "Not validated or approved as a UCTBS offering; review prior to use."
+      "Not validated or approved as a UCBS offering; review prior to use."
     ],
     [
       "R06",

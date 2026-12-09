@@ -1,4 +1,4 @@
-# UCTBS quality assurance review | December 5, 2026
+# UCBS quality assurance review | December 5, 2026
 
 Review of the working founding proposal and unpublished GitHub review branch, following the scientific, financial, operational and legislative planning passes. This is a draft QA record, not external peer review, legal approval, complete WCAG conformance or authorization to publish.
 

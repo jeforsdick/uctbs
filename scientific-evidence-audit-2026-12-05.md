@@ -4,7 +4,7 @@ Review date: December 5, 2026. Working review, not a systematic review, independ
 
 ## Scope
 
-Rechecked 36 scientific-foundation publication records against identifiable publisher, index, abstract or accessible full-text records. Rechecked headline Utah report claims, the signed Granite agreement, seven interstate program descriptions and five core Utah provider descriptions against primary documents or official pages. Publication verification does not establish effectiveness of the proposed UCTBS or current operational capacity of any provider. Existing pending register entries and unreviewed URL inventory remain pending.
+Rechecked 36 scientific-foundation publication records against identifiable publisher, index, abstract or accessible full-text records. Rechecked headline Utah report claims, the signed Granite agreement, seven interstate program descriptions and five core Utah provider descriptions against primary documents or official pages. Publication verification does not establish effectiveness of the proposed UCBS or current operational capacity of any provider. Existing pending register entries and unreviewed URL inventory remain pending.
 
 ## Publication inventory
 

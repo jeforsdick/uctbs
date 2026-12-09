@@ -41,7 +41,7 @@
     nav.id=nav.id||'uctbs-primary-nav';
     const current=nav.querySelector('[aria-current="page"],.current');
     const page=current?current.textContent.trim():'';
-    const toggle=makeToggle(page?'Menu · '+page:'Explore UCTBS',true);
+    const toggle=makeToggle(page?'Menu · '+page:'Explore UCBS',true);
     shell.insertBefore(toggle,nav);
     const close=enhance(shell,nav,toggle);
     document.addEventListener('click',event=>{if(mobile.matches&&!shell.contains(event.target))close(false);});

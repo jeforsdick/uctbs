@@ -1,6 +1,6 @@
 {
   "reviewed_on": "2026-12-05",
-  "scope": "Targeted narrative evidence expansion, not systematic review. User library consulted read-only; references independently checked against publisher or bibliographic abstracts and accessible article text. Library row IDs used only for internal provenance. Older studies retained selectively. Full-text appraisal pending; no inference of UCTBS effects. Targeted December 5 verification corrections incorporated; no new comprehensive systematic review.",
+  "scope": "Targeted narrative evidence expansion, not systematic review. User library consulted read-only; references independently checked against publisher or bibliographic abstracts and accessible article text. Library row IDs used only for internal provenance. Older studies retained selectively. Full-text appraisal pending; no inference of UCBS effects. Targeted December 5 verification corrections incorporated; no new comprehensive systematic review.",
   "domains": [
     {
       "id": "pbis",
@@ -24,7 +24,7 @@
       "id": "fit",
       "title": "Contextual Fit and Implementation Fidelity",
       "summary": "Classroom feasibility, staff roles, resources and contextual fit can affect whether educators use effective practices.",
-      "implication": "Adapt delivery collaboratively while preserving essential functions; monitor the implementation of both local practices and UCTBS assistance."
+      "implication": "Adapt delivery collaboratively while preserving essential functions; monitor the implementation of both local practices and UCBS assistance."
     },
     {
       "id": "coaching",
@@ -109,7 +109,7 @@
       "design": "Cluster randomized effectiveness trial",
       "scope": "37 elementary schools; 12,344 children; four school years.",
       "finding": "Improved several teacher-rated behavioral and social-emotional outcomes; the adjusted odds ratio for an office discipline referral was 0.66 (95% CI 0.49–0.89). There was no significant effect on out-of-school suspension in this child-level analysis.",
-      "limit": "Foundational elementary-school trial; the odds ratio is not a reduction in probability or an estimate of UCTBS effects. The 2010 school-level analysis reported reductions in suspensions and referrals.",
+      "limit": "Foundational elementary-school trial; the odds ratio is not a reduction in probability or an estimate of UCBS effects. The 2010 school-level analysis reported reductions in suspensions and referrals.",
       "implication": "Teach and reinforce prosocial skills within schoolwide systems."
     },
     {
@@ -306,7 +306,7 @@
       "scope": "34 studies; 70 students and interventions.",
       "finding": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training. Evidence was insufficient under the review’s full CEC quality criteria.",
       "limit": "Review of reporting practices; not an estimate of current Utah implementation.",
-      "implication": "Measure both school implementation and the quality of UCTBS assistance."
+      "implication": "Measure both school implementation and the quality of UCBS assistance."
     },
     {
       "id": "RES-04",
@@ -543,7 +543,7 @@
       "design": "Meta-analysis",
       "scope": "Consultation-based family-school engagement studies.",
       "finding": "Positive effects on student social-behavioral competence, mental health and achievement, and on parent practices, attitudes and relationships.",
-      "limit": "Different intervention formats; not an evaluation of UCTBS or Utah Parent Center partnership.",
+      "limit": "Different intervention formats; not an evaluation of UCBS or Utah Parent Center partnership.",
       "implication": "Use collaborative consultation and evaluate family experience."
     },
     {
