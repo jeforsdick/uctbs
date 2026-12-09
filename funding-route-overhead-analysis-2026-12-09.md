@@ -10,7 +10,7 @@ Crucially, [USBE rule R277-424-3(2)](https://schools.utah.gov/adminrules/R277-42
 
 ## Like-for-like planning comparison
 
-Both reference scenarios use the same service staffing, salaries, stable faculty effort, operating and evaluation inputs, and modeled 3% escalation. The university-routed additional-staff sensitivity retains state director/operations costs and routes specialist and operations-manager payroll through the university cost bucket, with modeled other-role fringe rising from 55% to 60%. This is not a comparison of real organizations' audited spending, nor a fully university-housed center.
+Both reference scenarios use the same service staffing, salaries, stable faculty effort, operating and evaluation inputs, and modeled 3% escalation. The university-routed additional-staff sensitivity retains state director and nonpayroll costs in the state bucket and routes specialist and operations-manager payroll through the university cost bucket, with modeled other-role fringe rising from 55% to 60%. This is not a comparison of real organizations' audited spending, nor a fully university-housed center.
 
 | Modeled nominal costs | State-led hybrid | University-routed additional staff |
 |---|---:|---:|
@@ -30,3 +30,22 @@ If no university F&A is payable on the current faculty allocation, with every ot
 Show the current FY2029 allocation: professional compensation and benefits $525,423 (82.0%); operations/evaluation/cost allowance $79,355 (12.4%); state host allowance $24,616 (3.8%); university host allowance $11,247 (1.8%). Rounded components may differ by $1 from the total. Direct project expenses are not synonymous with classroom-facing services: staff salaries also support governance, research, administration, resource development and evaluation. A separate time-based analysis should connect role-specific payroll and expenses to actual school-facing work, shared resources, local coach development, administration and evaluation using mutually exclusive categories and no double counting. The alternative funding route has a different denominator; compare matched scope and allowable costs. Do not present generic university research F&A rates as the proportion of education service dollars lost to administration. Do not describe facilities, payroll, compliance, grants administration or essential indirect services as waste.
 
 Before publishing a comparative claim about existing providers, obtain actual comparable budgets/expenditures, funding sources, sponsor rules, cost bases, employer benefits, delivered scope and role/time allocations, plus any host subsidy or in-kind costs. Report cost per comparable service unit and direct assistance separately from reach and outcomes. Use existing resources first and establish actual incremental expense, not merely where the money is routed.
+
+## Founding-year role-weighted personnel allocation
+
+The active hybrid reference includes $525,423 in nominal FY2029 salary and benefits. Role totals are $190,962 / $112,467 / $156,218 / $65,776 for Implementation Director, Scientific Director, behavior specialist and operations manager respectively, using net-hour denominators 1760 / 689 / 1760 / 880. Allocate each role's unrounded annual compensation and benefits in proportion to that role's modeled workstream hours. No nonpayroll or host expense is allocated to workstreams; do not call this an all-in service cost or actual spending. The 689 faculty hours use the rounded operational workload for allocation consistency.
+
+| Workstream | Implementation | Scientific | Behavior | Operations | Hours | Allocated payroll and benefits | Personnel share |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Early school assistance | 240 | 70 | 350 | 100 | 760 | $76,007 | 14.5% |
+| Resources, communication and learning | 240 | 150 | 480 | 120 | 990 | $102,099 | 19.4% |
+| Outreach and provider coordination | 330 | 65 | 270 | 110 | 775 | $78,603 | 15.0% |
+| Service design and readiness | 170 | 90 | 240 | 110 | 610 | $62,660 | 11.9% |
+| Governance, hiring and setup | 360 | 100 | 120 | 240 | 820 | $83,974 | 16.0% |
+| Evaluation, financial review and reporting | 244 | 145 | 124 | 112 | 625 | $69,521 | 13.2% |
+| Protected contingency | 176 | 69 | 176 | 88 | 509 | $52,559 | 10.0% |
+| Total | 1,760 | 689 | 1,760 | 880 | 5,089 | $525,423 | 100% |
+
+Early assistance comprises 760 staff hours including 100 operations hours, approximately $76,007 or 14.5% of personnel cost before nonpayroll and host allocations; it includes prep, travel and follow-up, not only face-to-face contact. Resources and outreach account for 1,765 additional hours and $180,702 in allocated personnel costs. These workstreams include the previously reconciled 800-hour clearinghouse suballocation (not additional hours). Other activities are separately identified rather than relabeled classroom expenses. Initial staffing and governance work is substantial in an establishment year; the later-year reference uses 50% of specialist time for bookable school/district support (880 hours per full-time specialist, 748-hour provisional commitment ceiling). Actual role-specific times, costs, service quality and outcomes require separate reporting and approval.
+
+Public chart: [The Investment: follow the money](funding.html#funding-to-classroom). Both route comparisons are hypothetical matched UCBS staffing scenarios, not an empirical traditional-versus-UCBS expenditure comparison. Request comparable cost and activity records from existing providers as part of the needs/alternatives assessment.
