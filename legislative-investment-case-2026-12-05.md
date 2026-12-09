@@ -162,3 +162,7 @@ Sources: [2027 RFA guide](https://budget.utah.gov/2027-general-session-rfa-guide
 ## December 9 fiscal route clarification
 
 The [funding route and overhead analysis](funding-route-overhead-analysis-2026-12-09.md) compares equivalent modeled service staffing under two cost-routing assumptions. Validate [R277-424-3(2)](https://schools.utah.gov/adminrules/R277-424) and actual agreement terms before assuming any university F&A is payable on state-funded contractual work. Do not claim that all university programs pay negotiated federal overhead rates, or that the modeled difference is a proven public saving. Compare matched incremental costs, delivered service and actual staffing before selecting a funding route.
+
+## December 9 legislative pressure test
+
+See the [12-question legislative pressure test](legislative-pressure-test-2026-12-09.md) for an equal-budget district staffing example, four organizational alternatives, quantified Year 1 opportunity costs, and decision gates for needs, nonduplication, authority, budget and continued investment. The current budget is unchanged. Direct district investment is a genuine alternative, not a straw-man comparison; obtain actual comparable local and provider costs before claiming an efficiency advantage.
