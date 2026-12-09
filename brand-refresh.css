@@ -312,3 +312,7 @@
   .site-header .nav-shell.uctbs-enhanced .uctbs-mobile-toggle {min-height:54px;font-size:16px}
   .site-header .nav-shell.uctbs-enhanced nav a {min-height:48px;font-size:15px}
 }
+
+/* Eight primary pages, readable across desktop widths. Mobile retains its existing two-column menu. */
+@media screen and (min-width:761px) and (max-width:1120px){.site-header .nav-shell nav{column-gap:clamp(11px,1.25vw,15px);row-gap:0}.site-header .nav-shell nav a{font-size:clamp(13px,1.45vw,16px);min-height:48px;white-space:nowrap}}
+@media screen and (min-width:1121px){.site-header .nav-shell nav{column-gap:clamp(15px,1.9vw,28px)}}
