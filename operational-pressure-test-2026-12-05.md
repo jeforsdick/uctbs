@@ -1,6 +1,8 @@
 # UCBS operational pressure test | December 5, 2026
 
-Working design for Kathleen and founding partners. Fictional scenarios and provisional operational targets, not demand forecasts, evidence of effectiveness, approved policies, or service commitments. The founding proposal remains the technical companion. Financial assumptions follow the December 5 hybrid reference; no changes to the published financial baseline or staffing trajectory are implied.
+**Current planning reference (December 9, 2026):** The stable faculty effort, state-led hybrid model totals $640,640 in FY2029 and $6,409,574 nominal over FY2029–FY2033 ($5,616,866 constant 2026 dollars). The December 8 stable-faculty/build-and-serve update supersedes the earlier escalating-faculty schedules and development-only Year 1 assumptions below. Those earlier calculations are retained as historical comparisons, not the current request. See the current financial workbook and the later operational and financial updates. No new compensation decision or institutional agreement is assumed.
+
+Working design for Kathleen and founding partners. Fictional scenarios and provisional operational targets, not demand forecasts, evidence of effectiveness, approved policies, or service commitments. The founding proposal remains the technical companion. The original December 5 scenarios are retained as historical sensitivity tests. Use the later stable-faculty and build-and-serve assumptions for current planning.
 
 ## 1. Founding year: tangible public value and protected work
 

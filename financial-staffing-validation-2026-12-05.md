@@ -1,5 +1,7 @@
 # UCBS financial and staffing validation | December 5, 2026
 
+**Current planning reference (December 9, 2026):** The stable faculty effort, state-led hybrid model totals $640,640 in FY2029 and $6,409,574 nominal over FY2029–FY2033 ($5,616,866 constant 2026 dollars). The December 8 stable-faculty/build-and-serve update supersedes the earlier escalating-faculty schedules and development-only Year 1 assumptions below. Those earlier calculations are retained as historical comparisons, not the current request. See the current financial workbook and the later operational and financial updates. No new compensation decision or institutional agreement is assumed.
+
 Working planning analysis for founding-leadership review. No appointment, appropriation, contract, employer benefit election, or institutional agreement is established.
 
 **December 8 revision:** No Center-funded student stipends, wages, tuition or benefits. University-supported internships, practica and approved research placements are optional and excluded from core service capacity. All budget scenarios below reflect this decision.

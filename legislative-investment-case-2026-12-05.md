@@ -8,6 +8,8 @@ Support teachers. Help students thrive. Strengthen Utah's schools.
 
 Utah has substantial expertise in student behavior support, but schools report barriers to staffing and relevant professional learning. Educators need practical help implementing effective practices in everyday settings, not simply another training or website. UCBS would connect existing services, make quality resources easier to access and provide additional implementation assistance only where a demonstrated gap remains. The intended public benefit is stronger local capacity to support students, more consistent implementation, and better access to usable resources for educators and families. These are goals, not proven outcomes of UCBS.
 
+A proposed specialized behavioral support clearinghouse would organize trusted resources and connect educators and families to existing expertise, including ULEAD and USBE's Behavior Support Resource Hub where agreements permit. It is a resource coordination function within the existing scope, not a new standalone platform or additional staffing request. A gap and cost assessment must precede new infrastructure. Hands-on implementation assistance remains the primary purpose.
+
 The proposal addresses public K–12 general and special education. It creates no proposed new school mandate, compulsory participation or parallel crisis-response service; school and district responsibilities remain local. Foundational resources would be free statewide, and direct assistance would have authorized, funded scope. No guarantee of statewide coverage by intensive services or of reductions in special education eligibility, turnover, discipline, or expenditures.
 
 ## Evidence for need and the decision that still must be made
@@ -24,26 +26,26 @@ Use common criteria: unmet demand, response time, reach across settings and regi
 
 **Decision now:** support exploratory planning and a needs/alternatives assessment with USBE, universities, regional and district partners. No appropriation, appointment or commitment requested at this stage.
 
-**Potential decision in the 2028 General Session (FY2029):** subject to findings and agency, fiscal and legal review, consider approximately $0.64 million gross founding-year operating cost ($643,836 nominal reference). Final requested public contribution, appropriation unit, fund source, ongoing versus one-time classification, cost sharing and any statutory authority remain to be determined with the authorized host. No new grant or revenue has been assumed or subtracted. No graduate wages, stipends, tuition or student benefits are funded. University-supported internships and approved research opportunities are optional and excluded from core staffing. Seek stable ongoing support for the approved essential workforce, faculty effort and operations; separately identify genuine one-time startup needs and restricted supplemental projects after quotes and fiscal classification. Do not rely on one-time appropriations to create unfunded continuing commitments.
+**Potential decision in the 2028 General Session (FY2029):** subject to findings and agency, fiscal and legal review, consider approximately $0.64 million gross founding-year operating cost ($640,640 nominal reference). Final requested public contribution, appropriation unit, fund source, ongoing versus one-time classification, cost sharing and any statutory authority remain to be determined with the authorized host. No new grant or revenue has been assumed or subtracted. No graduate wages, stipends, tuition or student benefits are funded. University-supported internships and approved research opportunities are optional and excluded from core staffing. Seek stable ongoing support for the approved essential workforce, faculty effort and operations; separately identify genuine one-time startup needs and restricted supplemental projects after quotes and fiscal classification. Do not rely on one-time appropriations to create unfunded continuing commitments.
 
 | Fiscal year | Nominal hybrid reference | Proposed phase |
 |---|---:|---|
-| FY2029 | $643,836 | Establish and connect |
-| FY2030 | $932,151 | Launch bounded pilots |
-| FY2031 | $1,385,659 | Evaluate and refine |
-| FY2032 | $1,678,867 | Extend reach if justified |
-| FY2033 | $1,953,717 | Sustain and review |
-| Five-year modeled total | $6,594,230 | Annual authorization and evidence gates |
-Totals use unrounded calculations; not a five-year obligation. Recruitment pressure totals $7,886,248; revised $5,772,250 is a constant-2026-dollar comparator, not a nominal appropriation request. A tested narrower FY2029 model is $502,435 with reduced specialist effort and outputs, not a guaranteed minimum or recommended substitute for a justified full scope.
+| FY2029 | $640,640 | Establish, connect and begin bounded assistance |
+| FY2030 | $928,859 | Extend bounded pilots |
+| FY2031 | $1,355,340 | Evaluate and refine |
+| FY2032 | $1,606,035 | Extend reach if justified |
+| FY2033 | $1,878,701 | Sustain and review |
+| Five-year modeled total | $6,409,574 | Annual authorization and evidence gates |
+Totals use unrounded calculations; not a five-year obligation. Recruitment pressure totals $7,685,464; the stable hybrid constant-2026-dollar total is $5,616,866, distinct from the simplified $5,608,167 comparator in the workbook. Neither is a nominal appropriation request. A smaller launch must be recalculated using stable faculty effort, actual staff start dates, qualified capacity and approved scope. The earlier narrower scenario is superseded.
 
 ### Where the FY2029 reference goes
 
 | Cost bucket | Nominal modeled FY2029 |
 |---|---:|
-| Implementation leadership, other professional staff and university faculty compensation/benefits | $528,328 |
+| Implementation leadership, other professional staff and university faculty compensation/benefits | $525,423 |
 | Direct operations, independent-review increment and operating variance allowance | $79,355 |
-| State shared-service and university indirect-cost allowances | $36,153 |
-| Total | $643,836 |
+| State shared-service and university indirect-cost allowances | $35,862 |
+| Total | $640,640 |
 
 Rounded from the hybrid reference's 2026-dollar inputs, escalated two years at 3%. University F&A and state shared-services allowances are separate modeled cost bases, not verified rates or quotes. These are expenditure categories, not the legally classified ongoing/one-time request. Reconcile actual HR, faculty, fiscal, technology, travel, accessibility, evaluation and procurement costs before final submission. Finance must establish eligible expenditure lines, amount and period of any startup costs, and the requested state contribution net of confirmed eligible cost sharing, not projected revenue.
 
@@ -53,7 +55,7 @@ Utah's ULEAD director is a relevant state leadership comparator under Utah Code 
 
 ## What Utah receives in the first year
 
-Subject to approved full scope, timely hiring and partner participation: initial free accessible resource hub; 20–30 listening meetings, invitations across regions and provider map; 25–40 reviewed resources; 4 practical educator/family learning packages; 6–9 newsletter issues after readiness; 4 virtual introductory learning opportunities; 2–4 provisional bounded pilot plans; a public aggregate financial and progress report. No routine direct-coaching caseload is assumed until Year 2. These provisional targets must be reset if scope/funding changes.
+Subject to approved full scope, timely hiring and partner participation: initial free accessible resource gateway using existing infrastructure where feasible; 20–30 listening meetings and 20–30 reviewed resources; 4–8 learning opportunities; 4–6 newsletter issues; 2–4 bounded organizational engagements as qualified staffing and authorization permit; and a public aggregate financial and progress report. Year 1 is a build-and-serve year, with 760 modeled hours for early assistance (660 professional and 100 operations hours), including preparation, delivery, travel and records. No routine full service portfolio or education specialist is assumed in Year 1. These provisional targets must be reset if scope/funding changes.
 
 ### Proposed performance and continuation framework
 
