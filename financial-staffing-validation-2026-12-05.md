@@ -117,3 +117,24 @@ Missouri DESE funds statewide and regional SW-PBS support roles; the University 
 ## Field-based operating model (December 8 clarification)
 
 The Center would prioritize work in schools and districts, use existing USBE and University of Utah facilities subject to approved host arrangements, and support remote work where appropriate. No separate office lease or rent is modeled. The existing $4,000 Year 1 constant-dollar combined workspace/supplies allowance is retained as a provisional office and field supplies envelope, not rent; confirm actual supplies and any host-provided services before setting the formal request. The administrative total and other reference figures are unchanged. No new facility or dedicated real estate is proposed. Travel and technology allowances remain available for field-based and remote delivery.
+
+
+## Founding partner review: strengthened model (December 8, 2026)
+
+This working update supersedes earlier proposed automatic faculty-effort increases and the development-only first year; older schedules remain reference comparisons until reconciled. No appointment, funding, or partner commitment is confirmed.
+
+- UCTBS is a school-facing support infrastructure, not a new regulatory authority or mandated curriculum. Voluntary locally determined goals, scientific quality review, job-embedded coaching, staff development, onboarding, maintenance and re-entry distinguish the proposed design; these are design commitments, not a claim of superiority over existing providers. All public district and charter LEAs should have access to foundational resources; intensive services remain bounded by capacity. Assess actual gaps and compare existing-provider expansion before committing new public funds.
+- Seek an initial five-year funding and accountability framework with annual authorized appropriations, and plan for continuing core operations beyond that period. No automatic expansion.
+- Maintain an agreed faculty buyout and approved summer effort; no automatic workload increase. University faculty compensation remains administered by the U. Professional and administrative positions, pay and costs need validation; no dedicated office lease or graduate payroll. Technology is a means of supporting schools, not the main purpose. No founder is entitled to a public appointment or authorized to approve personal compensation or licensing.
+
+### Stable faculty effort scenario (not yet an approved budget)
+
+Example only: $140,000 hypothetical nine-month base in 2026 dollars; 30% academic-year salary replacement ($42,000) and two summer person-months ($31,111), total $73,111.11 annual salary support before escalation. Time is 4.7 person-months / 12 = 0.391667 annual-equivalent FTE. Confirm actual faculty availability, benefit and allowable indirect rate; no additional teaching replacement cost assumed. Hold this effort and base-year salary allocation constant across all five years, retaining annual price escalation, other role staffing and cost assumptions from the reference model.
+
+| Scenario | FY29 | FY30 | FY31 | FY32 | FY33 | Five-year total |
+|---|---:|---:|---:|---:|---:|---:|
+| Stable hybrid | $640,640 | $928,859 | $1,355,340 | $1,606,035 | $1,878,701 | $6,409,574 |
+| University-routed additional staff | $659,617 | $966,503 | $1,420,957 | $1,688,213 | $1,976,792 | $6,712,082 |
+| Recruitment pressure | $743,754 | $1,095,824 | $1,618,739 | $1,937,810 | $2,289,338 | $7,685,464 |
+
+Rounded display; totals from unrounded calculations. Stable hybrid constant 2026 dollar total $5,616,866; old hybrid nominal total $6,594,230. Difference $184,655. Annual professional FTE equivalent approx. 2.89, 4.39, 6.39, 7.39, 8.39. This is a capacity change, not merely a price change. First-year buckets: $525,423 professional compensation/benefits, $79,355 operations/evaluation, $35,862 institutional allowances. No automatic faculty-effort increase. If specialist hiring is three months later, modeled reduction about $41,007 including state cost allowance, losing 440 net hours; service commitments must be reduced or rescheduled. Compare shared operations support against approximately $69,065 loaded half-time operations role including modeled state allowance; do not assume savings or shared services are available. Retain prior workbook as comparison until staffing alternatives are chosen and schedules are fully reconciled.
