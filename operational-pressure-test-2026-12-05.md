@@ -284,3 +284,29 @@ Invite the Utah Education Association (UEA), Granite Education Association (GEA)
 The signed GSD/GEA 2026–27 tentative agreement dated May 13, 2026 identifies $1,168,767 for behavioral supports at school sites, coordinated by the College and Career Readiness Department, and a separate 0.5% COLA with the same estimated district cost. GEA's member ratification presentation (slide 24, PDF page 24) clarifies that the behavior-support allocation is for 2026–27 only and anticipates beginning- and end-of-year reports to association representatives. This documents a negotiated district investment and planned educator-facing accountability, not expenditure of union dues or proof of a specific foregone raise. Seek permission to learn from the initiative's experiences and authorized aggregate findings; do not assume a favorable evaluation, renewed funds, association endorsement, sponsorship, or access to records. Sources: [signed agreement, pp. 1–2](https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf); [GEA member presentation, p. 24](https://www.geaut.org/uploads/4/7/1/8/47181101/ta_presentation_2026_for_members.pdf#page=24); [UEA local affiliate network](https://myuea.org/about-uea/uniservlocal-affiliate); [GEA member resources](https://www.geaut.org/member-resources.html).
 
 Invite association and nonmember educator perspectives through the existing advisory and listening structure without automatically adding seats or delegating governance authority. Maintain transparent, politically independent, voluntary and membership-neutral educational services. No association role in employment, negotiations, endorsements, lobbying, funding decisions or partner selection is proposed for UCBS. No association contribution is assumed in the financial model. Discuss any formal arrangement with the authorized hosts and founding partners before commitments. The statewide needs assessment remains under its existing team's direction.
+
+## December 9 clearinghouse feasibility: bounded launch within existing allocation
+
+This is a proposed internal suballocation, not a new program or approved service scope. Use ULEAD, USBE's Behavior Support Resource Hub and other existing infrastructure by agreement before creating a new platform. The early clearinghouse function is a reviewed link/resource collection, provider inventory, referral/routing guidance and scheduled upkeep. Do not promise comprehensive statewide coverage, build a standalone student-data system or assume partners will contribute uncompensated work. New resources are justified only by documented gaps.
+
+| Existing workstream suballocation | Implementation | Scientific | Behavior | Operations | Staff hours |
+|---|---:|---:|---:|---:|---:|
+| Resource curation, review, accessibility, publication and maintenance | 100 | 80 | 250 | 70 | 500 |
+| Other learning development and delivery | 90 | 50 | 170 | 30 | 340 |
+| Other communications and newsletters | 50 | 20 | 60 | 20 | 150 |
+| Clearinghouse provider inventory, partner coordination and routing | 120 | 25 | 110 | 45 | 300 |
+| Other statewide relationship development | 210 | 40 | 160 | 65 | 475 |
+| Total of two existing workstreams | 570 | 215 | 750 | 230 | 1,765 |
+
+The first three rows reconcile by role to 240 / 150 / 480 / 120 (990 hours); the last two to 330 / 65 / 270 / 110 (775 hours). The 800 clearinghouse-specific hours are included within these 1,765 hours, not additional work; they do not reduce the 760 early-assistance hours or 509 protected contingency hours. Example: 25 reviewed entries at six staff-person-hours each use 150 of the 500 resource hours, leaving 350 for quality review procedures, accessibility checks, tagging, coordination of edits, upkeep and publication. The 300 coordination hours are part of planned outreach; a partner meeting that advances both purposes counts once. Existing 20–30 resource and listening-meeting targets, 4–8 learning opportunities and 4–6 newsletters remain conditional on actual staffing and agreements.
+
+| Illustrative cash suballocation (2026 dollars) | Clearinghouse share | Existing Year 1 line ceiling |
+|---|---:|---:|
+| Hosting and approved tools | $2,000 | $4,000 |
+| Accessibility/language access | $2,000 | $4,000 |
+| Security, privacy and maintenance | $1,000 | $4,000 |
+| Resource production/materials | $2,000 | $6,000 |
+| Advisory participation/listening | $1,000 | $2,000 |
+| Total | $8,000 | $20,000 |
+
+The $8,000 is part of existing $60,000 Year 1 direct operations, not an incremental request; remaining line balances must cover other planned work. Existing evaluation allowance, variance allowance and separate host cost bases remain unchanged. Quotes, permissions, partner technology, accessibility, licensing, maintenance and actual competing expenses are unverified. Document monthly staff hours and invoices by workstream; review actual resource throughput, duplicates, accessibility, stale links, provider routing and unresolved requests quarterly. If the line-item or staff-hour ceilings do not fit, use a smaller reviewed collection and redirect users to existing services; seek separate approval and costing before expanding or building new infrastructure. No automatic additional staffing, cost, or reduction in early school assistance.
