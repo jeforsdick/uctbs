@@ -1,4 +1,4 @@
-/* UCTBS founding-partner faculty effort planner. Illustrative comparisons only.
+/* UCBS founding-partner faculty effort planner. Illustrative comparisons only.
    All submissions require explicit sharing and confirmation in the existing form. */
 (function(){
   'use strict';

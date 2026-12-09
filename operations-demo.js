@@ -1,4 +1,4 @@
-/* UCTBS service operations prototype. Fixed fictional records only.
+/* UCBS service operations prototype. Fixed fictional records only.
    No network, storage, real referral collection, or automated eligibility decisions. */
 const UCTBS_DEMO_ENGINE=(()=>{
 'use strict';

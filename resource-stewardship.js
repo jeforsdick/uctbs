@@ -1,4 +1,4 @@
-/* UCTBS resource stewardship prototype. All reviews and releases are simulated.
+/* UCBS resource stewardship prototype. All reviews and releases are simulated.
    No review in this public workspace is an endorsement, permission, or publication. */
 const UCTBS_RESOURCE=(()=>{
 'use strict';

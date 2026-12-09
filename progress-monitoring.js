@@ -1,4 +1,4 @@
-/* UCTBS progress monitoring: fictional, session-only engagement evidence.
+/* UCBS progress monitoring: fictional, session-only engagement evidence.
    No actual records, predictive decisions, causal attribution or composite scores. */
 const UCTBS_MONITOR=(()=>{
 'use strict';

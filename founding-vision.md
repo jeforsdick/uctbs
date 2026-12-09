@@ -1,7 +1,7 @@
 # UCBS founding vision and decision record
 Working direction · December 2026 · Subject to Kathleen's review and institutional agreements
 
-**Identity and resource coordination:** The proposed Utah Center for Behavioral Support (UCBS) retains its tiered, evidence-based school support model. Explore a specialized behavioral support clearinghouse in collaboration with ULEAD and USBE's existing Behavior Support Resource Hub. Prioritize existing infrastructure and partner-approved connections before developing new resources or platforms; hands-on school implementation support remains the core purpose. The name, partnerships and institutional arrangements are proposed, not legally established.
+**Identity and resource coordination:** The proposed Utah Center for Behavior Support (UCBS) retains its tiered, evidence-based school support model. Explore a specialized behavioral support clearinghouse in collaboration with ULEAD and USBE's existing Behavior Support Resource Hub. Prioritize existing infrastructure and partner-approved connections before developing new resources or platforms; hands-on school implementation support remains the core purpose. The name, partnerships and institutional arrangements are proposed, not legally established.
 
 ## Purpose and identity
 Help Utah students thrive in school and life; educators feel valued, competent, connected and supported; families experience meaningful school partnerships; and educational systems sustain effective practices. The founding hypothesis is that Utah would benefit from continuity, cohesion and implementation assistance alongside existing expertise. Test coordination, implementation and sustainability gaps through the proposed prelaunch needs assessment, including alternatives to a new center.

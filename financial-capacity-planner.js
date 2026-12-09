@@ -1,4 +1,4 @@
-/* UCTBS annual planning scenarios. Source: detail-funding.html,
+/* UCBS annual planning scenarios. Source: detail-funding.html,
    capacity-model.js, financial-model.js and coaching-academy.html.
    Hypothetical annual planning only; no service authorization, actual financial
    records, revenue promises, persistent storage or automatic resource allocation. */

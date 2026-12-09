@@ -1,4 +1,4 @@
-/* Open external resources separately; keep UCTBS navigation in place. */
+/* Open external resources separately; keep UCBS navigation in place. */
 (function(){
   'use strict';
   function external(href){
@@ -32,7 +32,7 @@
   }
 })();
 
-/* Permanent UCTBS website feedback widget. The public configuration contains only the write-only web-app URL. */
+/* Permanent UCBS website feedback widget. The public configuration contains only the write-only web-app URL. */
 (function(){
   'use strict';
   if(!document.querySelector('main') || document.querySelector('script[data-uctbs-review-widget]'))return;

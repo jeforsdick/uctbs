@@ -1,4 +1,4 @@
-# UCTBS | Comprehensive organizational quality review
+# UCBS | Comprehensive organizational quality review
 
 Working review · December 2026 · Founding partners' discussion document
 

@@ -1,10 +1,10 @@
-# UCTBS founding pitch audit · December 4, 2026
+# UCBS founding pitch audit · December 4, 2026
 
 Task 1.01, December 7 target; first revision pass on Task 1.02. The website is the founding pitch, not the operating system. No new internal tools or operational prototypes were developed.
 
 ## Executive finding
 
-The previous overview was accessible and visually coherent, but the reason to establish a *dedicated statewide center* was not sufficiently explicit. The case must connect Utah's documented workforce and professional-learning needs to a concrete implementation-support function: connect existing services, collaborate with qualified partners, fill verified gaps, build local capacity, and evaluate value transparently. A stronger case is not a claim that UCTBS is already needed in every setting or proven effective. The prelaunch needs assessment must compare alternatives honestly.
+The previous overview was accessible and visually coherent, but the reason to establish a *dedicated statewide center* was not sufficiently explicit. The case must connect Utah's documented workforce and professional-learning needs to a concrete implementation-support function: connect existing services, collaborate with qualified partners, fill verified gaps, build local capacity, and evaluate value transparently. A stronger case is not a claim that UCBS is already needed in every setting or proven effective. The prelaunch needs assessment must compare alternatives honestly.
 
 ## Page-by-page review and first revision
 
@@ -27,7 +27,7 @@ The previous overview was accessible and visually coherent, but the reason to es
 - Public Consulting Group for USBE, [Behavior Landscape Analysis, March 2025](https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%203.27.25%20-%20fixed%20formatting.pdf), printed pp. 15 and 21: 53% of respondents identified staffing and 47% identified professional learning among their top three behavior and mental health support needs. These are responding LEAs, not all LEAs. Printed p. 40 recommends state/regional partnerships, university capacity-building partnerships and rural access. This is alignment with recommendations, not USBE endorsement.
 - [Signed Granite School District/GEA 2026–27 agreement, p. 2](https://www.geaut.org/uploads/4/7/1/8/47181101/tentative_agreement_2026-2027_signed.pdf#page=2): $1,168,767 for student behavior supports at school sites. One local allocation, not statewide expenditures or evidence of return.
 - [Idaho Tiered Behavior Supports](https://idahotc.com/itbs): state-funded program housed within SESTA with selected districts and ongoing coaching. Existing program is an organizational precedent, not a guarantee of identical Utah funding or results.
-- [Kraft, Blazar & Hogan (2018)](https://doi.org/10.3102/0034654318759268): meta-analysis of 60 causal-design coaching studies; primarily early/elementary literacy, scale-up challenges; supports exploring coaching, not forecasting UCTBS impact. Existing behavior-specific research remains in the detailed evidence chapter for further source verification.
+- [Kraft, Blazar & Hogan (2018)](https://doi.org/10.3102/0034654318759268): meta-analysis of 60 causal-design coaching studies; primarily early/elementary literacy, scale-up challenges; supports exploring coaching, not forecasting UCBS impact. Existing behavior-specific research remains in the detailed evidence chapter for further source verification.
 
 ## Checks and unresolved matters
 
