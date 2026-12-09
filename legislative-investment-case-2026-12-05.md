@@ -158,3 +158,7 @@ Sources: [IDEA state-level permitted activities](https://sites.ed.gov/idea/regs/
 - Assemble first-year deliverables, incremental service/cost comparison, verified partner commitments, documented fiscal assumptions, annual cost schedule and implementation/maintenance outcomes. No external communication, sponsorship or funding commitment yet.
 
 Sources: [2027 RFA guide](https://budget.utah.gov/2027-general-session-rfa-guide/); [USBE special education fiscal services](https://schools.utah.gov/specialeducation/programs/fiscal); [USBE purchasing](https://schools.utah.gov/financialoperations/purchasingcontracts).
+
+## December 9 fiscal route clarification
+
+The [funding route and overhead analysis](funding-route-overhead-analysis-2026-12-09.md) compares equivalent modeled service staffing under two cost-routing assumptions. Validate [R277-424-3(2)](https://schools.utah.gov/adminrules/R277-424) and actual agreement terms before assuming any university F&A is payable on state-funded contractual work. Do not claim that all university programs pay negotiated federal overhead rates, or that the modeled difference is a proven public saving. Compare matched incremental costs, delivered service and actual staffing before selecting a funding route.
