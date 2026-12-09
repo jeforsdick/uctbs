@@ -24,8 +24,8 @@ window.UCTBS_JOURNEYS = [
         "capacity": "The school has local support staff but the teacher needs modeling, rehearsal or feedback.",
         "context": "Discuss teacher goals, observe only with appropriate authorization, review existing routines and identify barriers to implementation.",
         "coordinate": "Identify the local coach and administrator; coordinate authorization, time and teacher participation before ongoing coaching.",
-        "plan": "Agree on a practice, measurable implementation goal, coaching strategies and a review date.",
-        "review": "Review feasibility, educator implementation and relevant student outcomes; adapt, fade to local support or intensify as needed."
+        "plan": "Agree on a practice, measurable goal for using a practice, coaching strategies and a review date.",
+        "review": "Review feasibility, educator implementation and relevant student outcomes; adapt, gradually shift support to local staff or intensify as needed."
       }
     ]
   },
@@ -39,10 +39,10 @@ window.UCTBS_JOURNEYS = [
         "level": "Targeted",
         "service": "Professional learning with applied coaching practice",
         "need": "A coach wants to include evidence-informed behavior practices in existing coaching cycles.",
-        "capacity": "A local coaching role exists; behavior knowledge and coaching competencies need strengthening.",
-        "context": "Identify current coaching routines, strengths, professional learning goals and available practice opportunities.",
+        "capacity": "A local coaching role exists; behavior knowledge and coaching skills need strengthening.",
+        "context": "Identify current coaching routines, strengths, staff learning goals and available practice opportunities.",
         "coordinate": "Coordinate applied coaching with the coach’s supervisor and participating educators; keep work within professional competence.",
-        "plan": "Use learning, modeling, rehearsal, observation and feedback to build the selected coaching competencies.",
+        "plan": "Use learning, modeling, rehearsal, observation and feedback to build the selected coaching skills.",
         "review": "Examine demonstrated coaching skills and whether educators can use the practices; maintain light-touch mentoring."
       },
       {
@@ -54,7 +54,7 @@ window.UCTBS_JOURNEYS = [
         "context": "Map coaches, psychologists, social workers and specialists, their workload, leadership support and existing learning systems.",
         "coordinate": "Agree with school or district leadership on protected time, responsibilities and participating staff.",
         "plan": "Develop local coaches through applied learning, supervision and shared progress-review routines.",
-        "review": "Assess local coaching competence, reach and sustained implementation; agree on follow-up and re-entry."
+        "review": "Assess local coaching competence, reach and sustained implementation; agree on follow-up and return to more intensive help."
       }
     ]
   },
@@ -66,12 +66,12 @@ window.UCTBS_JOURNEYS = [
       {
         "title": "Improve one existing support system",
         "level": "Targeted",
-        "service": "School-team learning and implementation coaching",
+        "service": "School-team learning and coaching to put practices into use",
         "need": "A school team wants to improve a specific practice or decision routine.",
-        "capacity": "An established team and data routines are present, but a barrier persists.",
-        "context": "Review existing team data, relevant fidelity information, previous attempts and team priorities.",
+        "capacity": "An established team and routines for reviewing progress are present, but a barrier persists.",
+        "context": "Review existing team data, relevant information on how consistently practices are used, previous attempts and team priorities.",
         "coordinate": "Identify an administrator and local team lead; agree on scope and avoid duplicating district services.",
-        "plan": "Set one shared implementation goal and build an action plan with roles, measures and coaching contacts.",
+        "plan": "Set one shared goal for using a practice and build an action plan with roles, measures and coaching contacts.",
         "review": "Review team implementation and relevant student indicators; adapt and maintain local routines."
       },
       {
@@ -80,7 +80,7 @@ window.UCTBS_JOURNEYS = [
         "service": "Sustained schoolwide systems partnership",
         "need": "The school needs help connecting multiple levels of behavioral support.",
         "capacity": "Leadership wants change but existing teams, coaching routines or resources need strengthening.",
-        "context": "Use existing TFI or other assessments, school data and stakeholder conversations to identify strengths, barriers and capacity.",
+        "context": "Use existing schoolwide reviews (such as the Tiered Fidelity Inventory), school data and stakeholder conversations to identify strengths, barriers and capacity.",
         "coordinate": "Agree with the administrator, team and relevant district personnel on participation, scope, access and responsibilities.",
         "plan": "Develop a staged systems plan and local coaching capacity with recurring team review.",
         "review": "Monitor systems implementation, staff experience and educational outcomes; gradually shift support to local leadership."
@@ -95,7 +95,7 @@ window.UCTBS_JOURNEYS = [
       {
         "title": "Help staff learn a priority behavior practice",
         "level": "Targeted",
-        "service": "Contextual professional learning with follow-through",
+        "service": "Contextual staff learning with follow-through",
         "need": "Leadership identifies a shared priority and wants learning that transfers to classroom practice.",
         "capacity": "Staff and coaches can support the work, but need an effective learning and implementation plan.",
         "context": "Identify staff priorities, existing PD, coaching capacity, schedule and feasible classroom goals.",

@@ -1,8 +1,8 @@
 {
-  "title": "UCTBS Master Evidence Register",
-  "version": "2.8",
-  "as_of": "2026-12-04",
-  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit.",
+  "title": "UCBS Master Evidence Register",
+  "version": "2.9",
+  "as_of": "2026-12-08",
+  "scope": "Claim-level review of major published assertions and planning assumptions, plus deduplicated inventory of external references in the proposal and supporting Academy and stewardship pages. Grouped records are not an exhaustive sentence-level audit. December 5 targeted audit rechecked the scientific-foundation publication records and selected headline claims; remaining pending claims and external source inventory are not a comprehensive new audit. December 8 supplement rechecked Missouri institutional roles, faculty salary policy, Utah coordinator listings and university partnership findings; no individual salary or employer inference.",
   "status_definitions": {
     "confirmed": "Specified claim checked against primary document, official resource, or published abstract on the review date. Not a full methodological appraisal.",
     "calculation checked": "Arithmetic reproduced from proposal assumptions; no validation of funding or market costs.",
@@ -86,7 +86,7 @@
         "detail-utah-story.html#recommendations"
       ],
       "population_or_scope": "Recommendations of the commissioned report.",
-      "limitations": "Not an endorsement of UCTBS or proof that a new center is necessary.",
+      "limitations": "Not an endorsement of UCBS or proof that a new center is necessary.",
       "follow_up": "",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-003"
@@ -496,7 +496,7 @@
       "id": "RES-03",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Improved several teacher-rated behavioral and social-emotional outcomes; adjusted odds of an office discipline referral were 0.67 in intervention schools.",
+      "claim": "Improved several teacher-rated behavioral and social-emotional outcomes; the adjusted odds ratio for an office discipline referral was 0.66 (95% CI 0.49–0.89). There was no significant effect on out-of-school suspension in this child-level analysis.",
       "source": "Bradshaw, Waasdorp & Leaf, Pediatrics",
       "publication_date": "2012",
       "locator": "Abstract, Results; full-text results",
@@ -505,9 +505,9 @@
         "scientific-foundation.html#research-pbis"
       ],
       "population_or_scope": "Cluster randomized effectiveness trial. 37 elementary schools; 12,344 children; four school years.",
-      "limitations": "Foundational older study; the odds ratio is not a 33% reduction in probability. Elementary sample; not a Center effect.",
+      "limitations": "Foundational elementary-school trial; the odds ratio is not a reduction in probability or an estimate of UCBS effects. The 2010 school-level analysis reported reductions in suspensions and referrals.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-005"
     },
     {
@@ -525,7 +525,7 @@
       "population_or_scope": "Single-case meta-analysis. 28 articles, 122 effect sizes, 15 strategies.",
       "limitations": "Single-case effect metrics should not be compared directly with group trial effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-006"
     },
     {
@@ -543,7 +543,7 @@
       "population_or_scope": "Meta-analysis of causal designs. 60 studies; many focused on early and elementary literacy.",
       "limitations": "Not predominantly behavioral coaching; no direct inference to Utah or Center-scale effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-007"
     },
     {
@@ -561,7 +561,7 @@
       "population_or_scope": "Group-design meta-analysis. 117 studies; 592 effect sizes.",
       "limitations": "Varied interventions and communities; component associations are not causal tests.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-008"
     },
     {
@@ -596,7 +596,7 @@
         "detail-economic-impact.html#evidence"
       ],
       "population_or_scope": "Mixed-methods cost analysis, 77 schools.",
-      "limitations": "Context-dependent costs; does not establish UCTBS savings. Abstract-level check.",
+      "limitations": "Context-dependent costs; does not establish UCBS savings. Abstract-level check.",
       "follow_up": "Corrected article year on Economic Impact to 2023 with online-first date.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-092"
@@ -822,18 +822,19 @@
       "id": "NAT-12",
       "category": "National precedents",
       "status": "confirmed",
-      "claim": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS): Statewide leadership network and nine Regional Professional Development Centers (RPDCs), working with the Department of Elementary and Secondary Education (DESE). Program website describes DESE support for regional consultants and statewide roles. Current annual dollar allocation and local costs not confirmed. Regional consultants with Tier 1–3 expertise, state coaches, web/data consultant and director; funded FTE not established. Regional consultation and training, networking and local systems support. Draft agreement describes building internal coaches and external feedback on fidelity. Draft 2026 building agreement recommends 3–5 years, with 10 years preferred. This is a draft recommendation, not verified signed terms. Annual reports use national evaluation blueprint questions; draft agreement includes implementation and aggregate student outcome data and external review.",
+      "claim": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS): DESE supports statewide and regional implementation personnel, including consultants in all nine regional professional development centers. The University of Missouri Center for SW-PBS, led by Tim Lewis, lists university faculty including Angus Kittelman alongside research personnel. Existing draft partnership and annual reporting materials describe sustained school support, local coach preparation and evaluation.",
       "source": "Missouri Schoolwide Positive Behavior Support (MO SW-PBS) · official program materials",
       "publication_date": "Living program pages and draft 2026 agreement",
-      "locator": "Organization and funded roles; Draft agreement, pp. 1–2; Annual report series",
+      "locator": "Organization and funded roles; university Center and personnel; draft agreement; annual reports",
       "url": "https://pbismissouri.org/what-is-swpbs/",
       "website_locations": [
-        "detail-national-models.html#national-missouri"
+        "detail-national-models.html#national-missouri",
+        "national-models.html#missouri-partnership"
       ],
       "population_or_scope": "Documented program descriptions; staffing roles are not funded FTE.",
-      "limitations": "Not proof of comparative effectiveness, current service capacity, equivalent costs, or approved Utah funding. Not verified.",
-      "follow_up": "Confirm program-specific annual budget, actual funded effort, scope, participant costs, partnership terms and evaluation directly. Explore multiyear school commitments, regional support and gradual transfer of coaching responsibilities to local staff.",
-      "reviewed_on": "2026-12-02",
+      "limitations": "Funding source and faculty affiliation do not establish individual employers, salary replacement, funded FTE or comparative effectiveness. Annual program costs and local charges remain unverified.",
+      "follow_up": "Confirm actual employers, program budgets, faculty release and summer effort, partnership terms, evaluation scope and costs; compare institutional arrangements rather than importing pay rates.",
+      "reviewed_on": "2026-12-08",
       "source_id": "SRC-115"
     },
     {
@@ -887,7 +888,7 @@
         "detail-our-model.html#governance"
       ],
       "population_or_scope": "Specific state-university agreement.",
-      "limitations": "Historical agreement ceiling, not verified spending, available funding, renewal or USU-BEST funding. No procurement or funding determination for UCTBS.",
+      "limitations": "Historical agreement ceiling, not verified spending, available funding, renewal or USU-BEST funding. No procurement or funding determination for UCBS.",
       "follow_up": "Consult USBE about present authority, funding and appropriate contracting or grant route.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-013"
@@ -926,7 +927,7 @@
         "utah-story.html#existing-services"
       ],
       "population_or_scope": "Public resources; courses and scheduled training; LEAs request support through the USBE Learning Portal. Fees, availability and response times vary or need confirmation.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "What assistance is currently available by tier, population and intensity? How should requests be coordinated?",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-014"
@@ -945,7 +946,7 @@
         "utah-story.html#existing-services"
       ],
       "population_or_scope": "Utah LEAs and schools; online course enrollment and published implementation resources. Current individualized coaching capacity and terms need confirmation.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "Which ongoing services are staffed now, and where would additional specialized behavior capacity be useful?",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-010"
@@ -964,7 +965,7 @@
         "utah-story.html#existing-services"
       ],
       "population_or_scope": "Utah K–12 leaders, staff, specialists and families. Published as a fee-for-service offering with a request assistance pathway; exact prices and available capacity not established here.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "What are the service rates, current staffing, geographic reach, referral volume and opportunities for state-sponsored access?",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-015"
@@ -982,7 +983,7 @@
         "detail-utah-story.html#prov-04"
       ],
       "population_or_scope": "Regional member districts and charter schools; NUES describes limited assistance outside its region when available. Request and pricing arrangements differ and need confirmation.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "What behavioral personnel and services are available in each region, what does local demand exceed, and which costs could be shared?",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-017"
@@ -1000,7 +1001,7 @@
         "detail-utah-story.html#prov-05"
       ],
       "population_or_scope": "University admissions and coursework requirements; field placements and collaborative projects subject to agreements. Other universities' offerings require individual review.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "Which university partners have relevant faculty, training and research capacity, and what institutional arrangements are feasible?",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-098"
@@ -1018,7 +1019,7 @@
         "detail-utah-story.html#prov-06"
       ],
       "population_or_scope": "School and community partnerships across Utah. The Collaborative provides a contact pathway; eligibility, cost and current service capacity need confirmation.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "Where are behavior and mental health supports already integrated? What complementary services and handoffs would be useful?",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-018"
@@ -1037,7 +1038,7 @@
         "utah-story.html#existing-services"
       ],
       "population_or_scope": "Families of children and youth with disabilities statewide; free, confidential individual consultations, primarily by phone. Training is also available to educators and other professionals.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "What resources already address behavior and LRBI, and what additional family-school learning opportunities would be useful?",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-020"
@@ -1055,7 +1056,7 @@
         "detail-utah-story.html#prov-08"
       ],
       "population_or_scope": "Association events and membership; some webinars and CE credits are free for members. Other registration terms vary.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "What school-based learning opportunities already exist, and which audiences or topics could benefit from complementary programming?",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-019"
@@ -1064,19 +1065,20 @@
       "id": "PROV-09",
       "category": "Utah history",
       "status": "confirmed",
-      "claim": "Center on PBIS · national resource and Utah coordinator network: Free PBIS briefs, assessments and tools; a continuum of technical assistance for state and local education agencies; published state coordinator and partner network.",
+      "claim": "Center on PBIS provides resources, technical assistance and a coordinator network. Its directory lists Tim Lewis and Angus Kittelman as Utah Center partners, and Kathleen Strickland-Cohen and Krisanne Lewis as Utah state coordinators.",
       "source": "Center on PBIS · national resource and Utah coordinator network · National Center on PBIS overview",
       "publication_date": "Living official webpage; accessed 2026-12-02",
       "locator": "National Center on PBIS overview; State coordinator network",
       "url": "https://www.pbis.org/about/about",
       "website_locations": [
         "detail-utah-story.html#prov-09",
-        "utah-story.html#existing-services"
+        "utah-story.html#existing-services",
+        "national-models.html#missouri-partnership"
       ],
       "population_or_scope": "Public online materials and national technical assistance pathways. Utah-specific service availability and arrangements need direct confirmation.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Public listings do not establish UCBS affiliation, endorsement, available service capacity or any new commitment.",
       "follow_up": "How should national, state and local technical assistance be coordinated? What Utah-specific implementation needs remain?",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-08",
       "source_id": "SRC-101"
     },
     {
@@ -1092,7 +1094,7 @@
         "detail-utah-story.html#prov-10"
       ],
       "population_or_scope": "Local processes, service eligibility, staffing and availability differ by LEA. See the selected examples on Economic Impact; a statewide inventory is not yet complete.",
-      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCTBS.",
+      "limitations": "Descriptive record of publicly stated services, not an evaluation or confirmation of access, capacity, prices or partnership with UCBS.",
       "follow_up": "Which services and capacities exist within each LEA, which schools can access them, and where is additional support requested?",
       "reviewed_on": null,
       "source_id": null
@@ -1128,7 +1130,7 @@
         "detail-proposed-team.html#work"
       ],
       "population_or_scope": "Published national practice guidance.",
-      "limitations": "Not a UCTBS publication or experimental test of the Center.",
+      "limitations": "Not a UCBS publication or experimental test of the Center.",
       "follow_up": "",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-044"
@@ -1165,7 +1167,7 @@
       "website_locations": [
         "detail-proposed-team.html#work"
       ],
-      "population_or_scope": "Funded research project separate from UCTBS.",
+      "population_or_scope": "Funded research project separate from UCBS.",
       "limitations": "Not a Center grant or funding commitment.",
       "follow_up": "Confirm investigator roles and study status.",
       "reviewed_on": null,
@@ -1203,7 +1205,7 @@
         "detail-proposed-team.html#work"
       ],
       "population_or_scope": "Independent projects under development.",
-      "limitations": "No demonstrated UCTBS effectiveness, approved deployment or IP transfer.",
+      "limitations": "No demonstrated UCBS effectiveness, approved deployment or IP transfer.",
       "follow_up": "Confirm ownership, evaluation status and permissions before Center adoption.",
       "reviewed_on": null,
       "source_id": null
@@ -1212,10 +1214,10 @@
       "id": "FIN-01",
       "category": "Financial planning",
       "status": "calculation checked",
-      "claim": "Baseline annual operating estimates: $640,475; $897,215; $1,280,455; $1,519,320; $1,698,565. Five-year total $6,036,030.",
-      "source": "UCTBS illustrative budget tables and calculator",
-      "publication_date": "Constant 2026 dollars",
-      "locator": "Funding page, baseline operating scenario",
+      "claim": "Active stable-faculty hybrid estimates without student funding (nominal FY2029–FY2033): $640,640; $928,859; $1,355,340; $1,606,035; $1,878,701. Five-year total $6,409,574, calculated before rounding; constant 2026-dollar hybrid total $5,616,866.",
+      "source": "UCBS illustrative budget tables and calculator",
+      "publication_date": "December 2026; nominal and constant-dollar estimates",
+      "locator": "Funding page, active hybrid operating scenario",
       "url": "detail-funding.html#budget",
       "website_locations": [
         "funding.html#founding-investment",
@@ -1226,7 +1228,7 @@
       "population_or_scope": "Proposed five-year operating scenario.",
       "limitations": "Arithmetic only; not approved appropriation, actual expenditures or verified cost feasibility.",
       "follow_up": "Validate against employer rates and service capacity.",
-      "reviewed_on": "2026-12-02",
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
@@ -1234,7 +1236,7 @@
       "category": "Financial planning",
       "status": "planning assumption",
       "claim": "Full-time salary bases: $120k implementation director, $150k scientific director, $95k behavior specialist, $85k education specialist, $80k manager.",
-      "source": "UCTBS role-based planning estimates",
+      "source": "UCBS role-based planning estimates",
       "publication_date": "2026 dollars",
       "locator": "Role-by-role compensation table",
       "url": "detail-funding.html#budget",
@@ -1252,8 +1254,8 @@
       "id": "FIN-03",
       "category": "Financial planning",
       "status": "planning assumption",
-      "claim": "Benefits 50% of professional salary and 9% of research wages; 10% overhead on direct costs in baseline.",
-      "source": "UCTBS preliminary assumptions",
+      "claim": "Simplified comparator: benefits at 50% of professional salary and overhead at 10% of modeled direct costs. Graduate wages, stipends, tuition and student benefits are excluded.",
+      "source": "UCBS preliminary assumptions",
       "publication_date": "2026 dollars",
       "locator": "Cost assumptions and calculator",
       "url": "detail-funding.html#budget",
@@ -1263,7 +1265,7 @@
       "population_or_scope": "Illustrative budget assumptions.",
       "limitations": "Actual benefit eligibility, tuition, insurance, overhead base and rate vary; inflation excluded from baseline.",
       "follow_up": "Confirm appointment-specific costs and permissible cost base.",
-      "reviewed_on": null,
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
@@ -1298,7 +1300,7 @@
         "detail-funding.html#funding-eligibility"
       ],
       "population_or_scope": "Funds reserved under § 300.704(b)(1); applicable authorized state-level activities.",
-      "limitations": "General regulatory provision verified, not an approval of UCTBS eligibility or an available Utah allocation. Applicable funding terms and state decisions still require review.",
+      "limitations": "General regulatory provision verified, not an approval of UCBS eligibility or an available Utah allocation. Applicable funding terms and state decisions still require review.",
       "follow_up": "Confirm actual fund availability, eligible populations, institutional authority and cost allocation with state and fiscal officials.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-078"
@@ -1307,8 +1309,8 @@
       "id": "FIN-06",
       "category": "Financial planning",
       "status": "planning assumption",
-      "claim": "Five-year staffing grows from 3 to 8.75 professional FTE; 2–4 Year 2 and 4–8 Year 3 partnerships are illustrative.",
-      "source": "UCTBS proposed staffing and service plan",
+      "claim": "Five-year staffing grows from 2.89 to 8.39 annual-equivalent professional FTE under stable scientific effort. Year 1 includes 2–4 bounded early engagements. Illustrative Years 2–5 portfolios comprise 33, 66, 96 and 102 service units, not unique schools or promised caseloads.",
+      "source": "UCBS proposed staffing and service plan",
       "publication_date": "December 2026",
       "locator": "Role table and annual milestones",
       "url": "detail-funding.html#phases",
@@ -1336,7 +1338,7 @@
         "detail-impact.html#logic"
       ],
       "population_or_scope": "Implementation science framework originally developed in mental health services.",
-      "limitations": "UCTBS educational logic model is an adaptation, not a validated model.",
+      "limitations": "UCBS educational logic model is an adaptation, not a validated model.",
       "follow_up": "",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-094"
@@ -1373,7 +1375,7 @@
         "detail-economic-impact.html#economic-study"
       ],
       "population_or_scope": "General education research guidance.",
-      "limitations": "Not certification of UCTBS study design; specific grant requirements vary.",
+      "limitations": "Not certification of UCBS study design; specific grant requirements vary.",
       "follow_up": "Review applicable version and cost analysis guidance before protocol approval.",
       "reviewed_on": null,
       "source_id": "SRC-093"
@@ -1383,7 +1385,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Needs assessment, seven measurement domains, five-year service evaluation and economic evaluation are proposed.",
-      "source": "UCTBS proposed research and evaluation framework",
+      "source": "UCBS proposed research and evaluation framework",
       "publication_date": "December 2026",
       "locator": "Needs assessment and evaluation sections",
       "url": "detail-impact.html#five-years",
@@ -1404,7 +1406,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Three assistance levels, five pillars and a state-supported founding partnership with university partners are proposed.",
-      "source": "UCTBS concept proposal",
+      "source": "UCBS concept proposal",
       "publication_date": "December 2026",
       "locator": "Model and founding request",
       "url": "our-model.html#support-levels",
@@ -1487,7 +1489,7 @@
         "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
-      "limitations": "No approval of faculty effort, title, credit or credentialing for UCTBS.",
+      "limitations": "No approval of faculty effort, title, credit or credentialing for UCBS.",
       "follow_up": "Obtain department, college and applicable academic approvals.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-117"
@@ -1505,7 +1507,7 @@
         "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
-      "limitations": "No legal conclusion about any specific pre-existing or future UCTBS asset.",
+      "limitations": "No legal conclusion about any specific pre-existing or future UCBS asset.",
       "follow_up": "Obtain case-specific technology licensing, contract and permissions review.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-121"
@@ -1523,7 +1525,7 @@
         "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
-      "limitations": "General statutory provisions, not determination that UCTBS or proposed parties qualify.",
+      "limitations": "General statutory provisions, not determination that UCBS or proposed parties qualify.",
       "follow_up": "Seek legal review of applicable agency authority, agreement form and approvals.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-124"
@@ -1541,7 +1543,7 @@
         "detail-our-model.html#governance"
       ],
       "population_or_scope": "Proposed institutional arrangements for a statewide K–12 research-to-practice center.",
-      "limitations": "No independent nonprofit or tax-exempt status exists for UCTBS.",
+      "limitations": "No independent nonprofit or tax-exempt status exists for UCBS.",
       "follow_up": "Consult legal and tax professionals if the nonprofit alternative becomes viable.",
       "reviewed_on": "2026-12-02",
       "source_id": "SRC-125"
@@ -1551,7 +1553,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Explore state-supported university administration first, with USBE-housed, shared-service and independent nonprofit alternatives; distinguish the funding partner, employer, governance, operational leadership and advisory roles.",
-      "source": "UCTBS proposed institutional options",
+      "source": "UCBS proposed institutional options",
       "publication_date": "December 2026",
       "locator": "Governance comparison and founding agreement checklist",
       "url": "detail-our-model.html#governance",
@@ -1569,7 +1571,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "A proposed shared leadership charter divides scientific and implementation leadership, specifies routine and strategic decision routes, and protects both directors' research, development and professional contributions.",
-      "source": "UCTBS proposed leadership charter",
+      "source": "UCBS proposed leadership charter",
       "publication_date": "December 2026",
       "locator": "Leadership charter, decision matrix, coordination and safeguards",
       "url": "detail-proposed-team.html#leadership-charter",
@@ -1588,7 +1590,7 @@
       "category": "Financial planning",
       "status": "calculation checked",
       "claim": "The existing budget funds implementation leadership at 1.00 FTE in Years 1–5 and scientific leadership at 0.50, 0.50, 0.60, 0.75 and 0.75 FTE. Combined direct leadership salary charges sum to $1,065,000 in constant 2026 dollars.",
-      "source": "UCTBS existing salary and funded effort table",
+      "source": "UCBS existing salary and funded effort table",
       "publication_date": "December 2026",
       "locator": "Role-based salary allocations and leadership effort table",
       "url": "detail-funding.html#budget",
@@ -1607,7 +1609,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Illustrative protected-time allocations use 100% of each director's Center-funded effort, with explicit time for research, service development, innovation, partnerships, scientific quality and shared leadership.",
-      "source": "UCTBS proposed leadership effort allocation",
+      "source": "UCBS proposed leadership effort allocation",
       "publication_date": "December 2026",
       "locator": "Illustrative protected-time allocations",
       "url": "detail-proposed-team.html#leadership-effort",
@@ -1625,7 +1627,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "The proposed statewide advisory council has 13 representative seats, with two-year renewable terms and two 90-minute meetings annually. Directors and operations personnel facilitate; invite external liaisons and guests as appropriate.",
-      "source": "UCTBS draft statewide advisory council charter",
+      "source": "UCBS draft statewide advisory council charter",
       "publication_date": "December 2026",
       "locator": "Membership, scope, recruitment and meeting routines",
       "url": "detail-our-model.html#advisory-council",
@@ -1645,7 +1647,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Proposed advisory feedback process documents recommendations, responsible roles, responses and follow-up; annual reporting includes appropriate aggregate themes and actions. Advisory input is separate from research participation and formal decision authority.",
-      "source": "UCTBS proposed stakeholder feedback and response process",
+      "source": "UCBS proposed stakeholder feedback and response process",
       "publication_date": "December 2026",
       "locator": "Advisory feedback cycle, example log and proposed monitoring fields",
       "url": "detail-our-model.html#advisory-feedback",
@@ -1664,7 +1666,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "The proposed service catalog contains 15 illustrative offerings: five universal, six targeted and four intensive. Assistance intensity is separate from student support tiers. Foundational resources are free; other services depend on capacity, approved scope and funding.",
-      "source": "UCTBS proposed service catalog",
+      "source": "UCBS proposed service catalog",
       "publication_date": "December 2026",
       "locator": "Service descriptions, audiences, access and delivery examples",
       "url": "detail-our-model.html#service-catalog",
@@ -1684,7 +1686,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Proposed targeted and intensive services include qualified interdisciplinary consultation, coaching, local capacity building and continued access after assistance is reduced. Progress indicators distinguish delivery, implementation, experience and educational outcomes.",
-      "source": "UCTBS proposed service delivery and safeguards",
+      "source": "UCBS proposed service delivery and safeguards",
       "publication_date": "December 2026",
       "locator": "Delivery roles, boundaries, practice areas and sustainability",
       "url": "detail-our-model.html#catalog-sustain",
@@ -1705,7 +1707,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "The proposed referral and service-matching workflow includes accessible initial requests, scope and existing-service review, contextual assessment, collaborative matching, an agreed service plan and continued review or re-entry. It separates Center assistance intensity from student intervention tiers.",
-      "source": "UCTBS proposed intake and matching process",
+      "source": "UCBS proposed intake and matching process",
       "publication_date": "December 2026",
       "locator": "Intake sequence, minimal request fields, matching dimensions and hypothetical examples",
       "url": "our-model.html#intake-matching",
@@ -1724,7 +1726,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Proposed intake operations use documented service fit, existing alternatives, access barriers and qualified funded capacity, with transparent deferral and referral routes. Review minimal request statuses and aggregate unmet demand alongside service quality.",
-      "source": "UCTBS proposed operational routing and capacity safeguards",
+      "source": "UCBS proposed operational routing and capacity safeguards",
       "publication_date": "December 2026",
       "locator": "Matching routes, service plan and intake operations",
       "url": "detail-our-model.html#intake-operations",
@@ -1745,7 +1747,7 @@
       "category": "Financial planning",
       "status": "planning assumption",
       "claim": "Illustrative specialist capacity assumes 44 net working weeks at 40 hours per week; Years 2–5 allocate 50% to booked service work, 20% to universal resources/learning, 10% each to aggregate research/evaluation, coordination/professional development and protected reserve. Year 1 has no scheduled partnership portfolio; directors and other support roles are excluded from regular bookable specialist hours.",
-      "source": "UCTBS proposed workload model",
+      "source": "UCBS proposed workload model",
       "publication_date": "December 2026",
       "locator": "Staff allocation, FTE capacity and role-specific safeguards",
       "url": "detail-funding.html#capacity-model",
@@ -1765,7 +1767,7 @@
       "category": "Financial planning",
       "status": "calculation checked",
       "claim": "Under the illustrative assumptions, annual bookable specialist hours for Years 1–5 are 0, 1,760, 3,520, 4,400 and 5,280. Year 2 example requires 776 behavior and 808 educational hours against 880 available for each role; Year 3 doubles the example workload. The model distinguishes role-specific limits and counts direct contact, preparation and travel once.",
-      "source": "UCTBS staffing scenario and proposed service-unit arithmetic",
+      "source": "UCBS staffing scenario and proposed service-unit arithmetic",
       "publication_date": "December 2026",
       "locator": "Baseline capacity table, workload units, example portfolios and calculator",
       "url": "detail-funding.html#capacity-portfolios",
@@ -1839,8 +1841,8 @@
       "id": "ACD-04",
       "category": "Evaluation & proposals",
       "status": "planning assumption",
-      "claim": "The proposed UCTBS Coaching Academy has eight modules, an illustrative 12-participant cohort, 80 participant learning/practice hours and two applied coaching cycles. Mentors review one sample per cycle and provide four individual feedback meetings.",
-      "source": "UCTBS draft Academy design",
+      "claim": "The proposed UCBS Coaching Academy has eight modules, an illustrative 12-participant cohort, 80 participant learning/practice hours and two applied coaching cycles. Mentors review one sample per cycle and provide four individual feedback meetings.",
+      "source": "UCBS draft Academy design",
       "publication_date": "December 2026",
       "locator": "Curriculum, applied practice and participant time",
       "url": "coaching-academy.html#academy-curriculum",
@@ -1860,7 +1862,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "The proposed eight-domain competency framework uses four descriptive performance levels. Draft completion criteria require all core competencies at Level 2 or above, two applied cycles and resolved essential safeguards, with feedback and reassessment. Continuing access is retained.",
-      "source": "UCTBS draft Academy competency framework",
+      "source": "UCBS draft Academy competency framework",
       "publication_date": "December 2026",
       "locator": "Competencies, rubric, portfolio and follow-up",
       "url": "coaching-academy.html#academy-competency",
@@ -1878,8 +1880,8 @@
       "id": "FIN-10",
       "category": "Financial planning",
       "status": "calculation checked",
-      "claim": "Illustrative 12-participant Academy requires 960 core participant hours, 240 one-time specialist development hours (120 per role) and 252 recurring specialist service hours (126 per role) including two group follow-up check-ins. The existing Year 4 example plus one cohort requires 1,782 educational hours against 1,760, 22 over; rescoping two separate T03 units yields 1,734 educational hours and 1,862 behavior hours.",
-      "source": "UCTBS proposed Academy workload and capacity scenario",
+      "claim": "Illustrative 12-participant Academy requires 960 core participant hours, 240 one-time specialist development hours (120 per role) and 252 recurring specialist service hours (126 per role), including first group follow-up. Adding one cohort to the current Year 4 example requires 1,558 educational hours against a 1,496-hour ceiling. Substituting two uncommitted T04 and two T03 units for the cohort yields 1,730 behavior and 1,438 education hours; development and other-role capacity require separate review.",
+      "source": "UCBS proposed Academy workload and capacity scenario",
       "publication_date": "December 2026",
       "locator": "Development/delivery estimates and Year 4 arithmetic",
       "url": "coaching-academy.html#academy-workload",
@@ -1905,8 +1907,8 @@
       "website_locations": [
         "resource-governance.html#data-governance"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
-      "limitations": "General guidance, not a disclosure determination or permission for UCTBS.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "General guidance, not a disclosure determination or permission for UCBS.",
       "follow_up": "Determine applicable authority and agreements with education entity and host before receiving records.",
       "reviewed_on": "2026-12-03",
       "source_id": "SRC-130"
@@ -1923,7 +1925,7 @@
       "website_locations": [
         "resource-governance.html#data-governance"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "General statutory summary; exceptions and applicability require legal review. No approved contract.",
       "follow_up": "Consult LEA data manager and authorized privacy, legal and procurement staff.",
       "reviewed_on": "2026-12-03",
@@ -1941,7 +1943,7 @@
       "website_locations": [
         "resource-governance.html#technology"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "Specific to a University of Utah arrangement and applicable policy scope; no security assessment or approved product.",
       "follow_up": "Confirm official classification, stewards and system safeguards with host offices.",
       "reviewed_on": "2026-12-03",
@@ -1959,8 +1961,8 @@
       "website_locations": [
         "resource-governance.html#data-governance"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
-      "limitations": "Institution-specific process; not a determination for any UCTBS activity.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "Institution-specific process; not a determination for any UCBS activity.",
       "follow_up": "Consult appropriate IRB or institutional office before research and obtain data authority separately.",
       "reviewed_on": "2026-12-03",
       "source_id": "SRC-134"
@@ -1977,8 +1979,8 @@
       "website_locations": [
         "resource-governance.html#resource-rights"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
-      "limitations": "General licensing information; no actual UCTBS license or ownership determination.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "General licensing information; no actual UCBS license or ownership determination.",
       "follow_up": "Obtain rights-holder and sponsor approval; specify covered content and exclusions.",
       "reviewed_on": "2026-12-03",
       "source_id": "SRC-129"
@@ -1995,8 +1997,8 @@
       "website_locations": [
         "resource-governance.html#resource-lifecycle"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
-      "limitations": "Applicability, exceptions and deadlines depend on circumstances. No conformance claim for UCTBS.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "limitations": "Applicability, exceptions and deadlines depend on circumstances. No conformance claim for UCBS.",
       "follow_up": "Confirm host obligations and conduct accessibility evaluation before release.",
       "reviewed_on": "2026-12-03",
       "source_id": "SRC-135"
@@ -2006,7 +2008,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Proposed stewardship uses a rights inventory, case-specific permissions, free foundational access with reusable licenses where approved, versioned evidence/accessibility review and named maintenance responsibilities. Existing research software and district materials require separate rights review.",
-      "source": "UCTBS draft resource stewardship framework",
+      "source": "UCBS draft resource stewardship framework",
       "publication_date": "December 2026",
       "locator": "Resource rights and lifecycle",
       "url": "resource-governance.html#resource-rights",
@@ -2015,7 +2017,7 @@
         "resource-governance.html#resource-lifecycle",
         "detail-our-model.html#resource-stewardship"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "No IP transfer, blanket license, approved release or verified ownership.",
       "follow_up": "Inventory actual assets and agreements, consult rights holders and host, and estimate review workload.",
       "reviewed_on": null,
@@ -2026,7 +2028,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Proposed technology separates a public resource hub, approved adult learning, controlled service workspaces, research environments and non-sensitive development/testing. Use existing authorized systems where feasible, purpose-limited collection, approved access and retention, and avoid real student data in public prototypes.",
-      "source": "UCTBS draft technology and information governance",
+      "source": "UCBS draft technology and information governance",
       "publication_date": "December 2026",
       "locator": "Technology, data categories and agreements",
       "url": "resource-governance.html#technology",
@@ -2036,7 +2038,7 @@
         "coaching-academy.html#academy-practice",
         "detail-impact.html#accountability"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "No system selected, live data collection, data-sharing agreement or security verification.",
       "follow_up": "Define actual data flows, authority, retention, approved systems and vendor/incident procedures.",
       "reviewed_on": null,
@@ -2047,7 +2049,7 @@
       "category": "Evaluation & proposals",
       "status": "planning assumption",
       "claim": "Proposed AI safeguards retain professional judgment, prohibit protected information in unapproved tools and unrelated data use, and require evidence, accessibility, privacy and human review. Release gates require readiness and maintenance review before pilots or wider adoption.",
-      "source": "UCTBS draft responsible innovation and release framework",
+      "source": "UCBS draft responsible innovation and release framework",
       "publication_date": "December 2026",
       "locator": "AI, stewardship roles and readiness gates",
       "url": "resource-governance.html#responsible-ai",
@@ -2056,7 +2058,7 @@
         "resource-governance.html#governance-roles",
         "resource-governance.html#release-gates"
       ],
-      "population_or_scope": "Proposed UCTBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
+      "population_or_scope": "Proposed UCBS K–12 resources, school assistance and research; applicability varies by institutional and legal arrangement.",
       "limitations": "No approved AI use, tool efficacy, vendor or cost estimate; no data processing or policy adoption performed.",
       "follow_up": "Obtain host approval and validate costs, safeguards and maintenance; keep projects research-stage until appropriate approvals.",
       "reviewed_on": null,
@@ -2066,36 +2068,36 @@
       "id": "FIN-11",
       "category": "Financial planning",
       "status": "calculation checked",
-      "claim": "Seventeen proposed direct operating lines reconcile exactly to the original five annual category allocations and $665,000 five-year direct operating total. The original $6,036,030 gross constant-dollar budget is unchanged.",
-      "source": "UCTBS detailed five-year financial model",
+      "claim": "Seventeen proposed direct operating lines reconcile exactly to $665,000 over five years in constant 2026 dollars. The active hybrid adds $71,000 for independent evaluation before nonpayroll variance, distinct institutional allowances and escalation. No student funding is included.",
+      "source": "UCBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Operating allocation and reconciliation",
       "url": "detail-funding.html#financial-operations",
       "website_locations": [
         "detail-funding.html#financial-operations"
       ],
-      "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
+      "population_or_scope": "Illustrative five-year UCBS operating scenario; no established funding or actual expenditures.",
       "limitations": "Arithmetic only. New suballocations are illustrative ceilings, not quotes or validated operating costs.",
       "follow_up": "Obtain documented estimates and reconcile allowable direct charges with host services and overhead.",
-      "reviewed_on": "2026-12-03",
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
       "id": "FIN-12",
       "category": "Financial planning",
       "status": "calculation checked",
-      "claim": "Using the original staffing, salary, benefit and overhead assumptions, 3% annual compounded escalation yields $6,494,993; a 10% allowance on original non-payroll operations without escalation yields $6,109,180; applying both yields $6,573,890 over five years.",
-      "source": "UCTBS detailed five-year financial model",
+      "claim": "Active stable-faculty hybrid totals $6,409,574 nominal ($5,616,866 constant 2026 dollars); university-routed additional staff sensitivity $6,712,082 nominal; recruitment pressure $7,685,464 nominal. Shared calculators reproduce workbook assumptions, including two prelaunch escalation years.",
+      "source": "UCBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Scenario table and calculator",
       "url": "detail-funding.html#financial-scenarios",
       "website_locations": [
         "detail-funding.html#financial-scenarios"
       ],
-      "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
+      "population_or_scope": "Illustrative five-year UCBS operating scenario; no established funding or actual expenditures.",
       "limitations": "Arithmetic on selected assumptions; no forecast, funding request or allowable-cost determination. Overhead is modeled on all direct costs; actual base varies.",
       "follow_up": "Confirm actual costs, inflation assumptions, sponsor terms and reserve authority; use a separately validated cash-flow model.",
-      "reviewed_on": "2026-12-03",
+      "reviewed_on": "2026-12-08",
       "source_id": null
     },
     {
@@ -2103,7 +2105,7 @@
       "category": "Financial planning",
       "status": "planning assumption",
       "claim": "The proposed operating breakdown identifies conditional Academy, advisory participation, accessibility, technology stewardship and limited independent review allowances within the original envelope. Staff effort and local partner resources are accounted for separately from incremental cash expenses.",
-      "source": "UCTBS detailed five-year financial model",
+      "source": "UCBS detailed five-year financial model",
       "publication_date": "December 2026",
       "locator": "Operating detail, coverage and validation matrix",
       "url": "detail-funding.html#financial-coverage",
@@ -2113,7 +2115,7 @@
         "detail-our-model.html#advisory-council",
         "resource-governance.html#release-gates"
       ],
-      "population_or_scope": "Illustrative five-year UCTBS operating scenario; no established funding or actual expenditures.",
+      "population_or_scope": "Illustrative five-year UCBS operating scenario; no established funding or actual expenditures.",
       "limitations": "No approved stipends, vendor, independent evaluation contract, Academy pilot or confirmed comprehensive cost coverage. Graduate appointment costs, major systems and cash-flow timing require further review.",
       "follow_up": "Validate employer costs and operating quotes, clarify direct versus indirect charges and adjust scope or funding if necessary.",
       "reviewed_on": null,
@@ -2190,7 +2192,7 @@
         "executive-summary.html"
       ],
       "population_or_scope": "Commissioned report recommendations.",
-      "limitations": "Not an approved UCTBS plan or state endorsement.",
+      "limitations": "Not an approved UCBS plan or state endorsement.",
       "follow_up": "",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-003"
@@ -2212,7 +2214,7 @@
       "population_or_scope": "Multilevel observational analysis. 3,011 schools implementing SWPBIS across multiple years.",
       "limitations": "Observational, selected implementing schools; cannot establish causation or which state model is optimal.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-136"
     },
     {
@@ -2232,7 +2234,7 @@
       "population_or_scope": "Prospective observational study. 860 schools across 14 states over three years.",
       "limitations": "Predictive relationships, not causal tests of specific implementation strategies.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-137"
     },
     {
@@ -2251,7 +2253,7 @@
       "population_or_scope": "Single-case meta-analysis. 49 studies; 33 designs met WWC standards with or without reservations.",
       "limitations": "Heterogeneous packages and designs; effect sizes are not comparable to group trials.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-138"
     },
     {
@@ -2267,10 +2269,10 @@
         "scientific-foundation.html#research-coaching",
         "scientific-foundation.html#research"
       ],
-      "population_or_scope": "Meta-analysis. 17 consultation and coaching studies.",
+      "population_or_scope": "Single-case meta-analysis. 17 consultation and coaching studies.",
       "limitations": "Heterogeneous, small-scale studies; associations between features and outcomes are not causal component tests.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-139"
     },
     {
@@ -2307,7 +2309,7 @@
       "population_or_scope": "Systematic review and meta-analysis. 29 group-design studies (7 randomized trials, 22 quasi-experiments) in the US and Europe.",
       "limitations": "Effects vary by implementation and outcome; does not evaluate the proposed Center.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-141"
     },
     {
@@ -2325,7 +2327,7 @@
       "population_or_scope": "Systematic review and meta-analysis. 4 group experimental studies, 90 schools.",
       "limitations": "Small study pool; different discipline outcomes need separate interpretation.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-142"
     },
     {
@@ -2343,7 +2345,7 @@
       "population_or_scope": "Randomized matched-school trial. 8 elementary schools with discipline disparities affecting Black students.",
       "limitations": "Small, selected sample; targeted adaptation, not automatic effects of PBIS alone.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-143"
     },
     {
@@ -2361,7 +2363,7 @@
       "population_or_scope": "Meta-analysis. 6 group-design studies; 146 students.",
       "limitations": "Small evidence base; not a universal match for every student or setting.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-144"
     },
     {
@@ -2379,7 +2381,7 @@
       "population_or_scope": "Single-case meta-analysis. 27 studies involving students with disabilities in inclusive school settings.",
       "limitations": "Single-case literature and variation in assessment, interventions and participants.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-145"
     },
     {
@@ -2397,25 +2399,26 @@
       "population_or_scope": "Systematic review and meta-analysis. School-age students; single-case and group designs, largely US elementary settings.",
       "limitations": "Methodological limitations in single-case studies; few group-design studies. No evidence of adult-life outcomes here.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-146"
     },
     {
       "id": "RES-20",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Describes state leadership functions, national partnerships and the development of local training, coaching and evaluation capacity to support scale-up and sustainment.",
+      "claim": "State leaders interviewed by Kittelman et al. described national PBIS partnerships and state contracts with universities to develop materials, prepare local trainers, and support evaluation; these inform state-level implementation infrastructure.",
       "source": "Kittelman, Lewis, Goodman, & Powers, Leveraging state-level partnerships to scale-up positive behavioral interventions and supports in U.S. schools (Prevention Science)",
       "publication_date": "2026",
-      "locator": "Published abstract / accessible article",
+      "locator": "Full article; Results: University Partnerships",
       "url": "https://doi.org/10.1007/s11121-026-01915-1",
       "website_locations": [
-        "scientific-foundation.html#research-state"
+        "scientific-foundation.html#research-state",
+        "national-models.html#missouri-partnership"
       ],
       "population_or_scope": "Descriptive and qualitative study with recommendations. Structured interviews with 12 state leadership team members, plus examples and authors’ experience.",
-      "limitations": "Illustrative partnerships and interviews, not a controlled comparison of organizational models.",
+      "limitations": "Descriptive interviews and examples, not a causal comparison of organizational or compensation models.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-08",
       "source_id": "SRC-147"
     },
     {
@@ -2433,7 +2436,7 @@
       "population_or_scope": "Historical and conceptual synthesis. PBIS implementation experience across more than 26,000 schools at the time of writing.",
       "limitations": "Descriptive national experience; not a causal evaluation of a center.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-148"
     },
     {
@@ -2451,7 +2454,7 @@
       "population_or_scope": "Document review (online first). 56 US states and territories; publicly available FBA/BIP guidance.",
       "limitations": "Document quality is not observed practice or Utah-specific capacity. Recheck publication issue before formal submission.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-149"
     },
     {
@@ -2469,7 +2472,7 @@
       "population_or_scope": "Iterative taxonomy adaptation. Seven-step adaptation of the ERIC strategy compilation to educational settings.",
       "limitations": "A strategy taxonomy is not proof that each strategy works or a validated matching algorithm.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-150"
     },
     {
@@ -2487,7 +2490,7 @@
       "population_or_scope": "Scoping review; accepted early-access version. 78 empirical peer-reviewed articles from 2011–2024.",
       "limitations": "Maps the distribution of research, not comparative effectiveness; accepted version may change during production.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-151"
     },
     {
@@ -2505,7 +2508,7 @@
       "population_or_scope": "Scoping review and qualitative interviews. 58 scientific articles, 10 grey literature documents and 15 implementation practitioners.",
       "limitations": "Cross-sector evidence including Netherlands practitioners, not a school-specific validation study.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-152"
     },
     {
@@ -2523,7 +2526,7 @@
       "population_or_scope": "Exploratory implementation-planning study. 33 teachers using classroom management or behavior support plans.",
       "limitations": "Teacher-reported barriers in a small sample; not statewide prevalence.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-153"
     },
     {
@@ -2541,7 +2544,7 @@
       "population_or_scope": "Statewide survey. More than 600 teachers.",
       "limitations": "Self-report from one state; beliefs about causes do not establish intervention ineffectiveness.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-154"
     },
     {
@@ -2559,14 +2562,14 @@
       "population_or_scope": "Concurrent multiple-baseline design. 4 participants implementing behavior support plans.",
       "limitations": "Small single-case study; cannot estimate effects of adaptation at state scale.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-155"
     },
     {
       "id": "RES-29",
       "category": "Research evidence",
       "status": "confirmed",
-      "claim": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training.",
+      "claim": "Only 59% measured intervention fidelity; 41% described teacher training; none measured researcher fidelity of teacher training. Evidence was insufficient under the review’s full CEC quality criteria.",
       "source": "Lloyd et al., Function-based interventions in K–8 general education settings: A focus on teacher implementation (Elementary School Journal)",
       "publication_date": "2019",
       "locator": "Published abstract / accessible article",
@@ -2577,7 +2580,7 @@
       "population_or_scope": "Literature review. 34 studies; 70 students and interventions.",
       "limitations": "Review of reporting practices; not an estimate of current Utah implementation.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-156"
     },
     {
@@ -2595,7 +2598,7 @@
       "population_or_scope": "Waitlist-controlled randomized trial. 106 teachers and 2,195 students in 14 urban elementary schools.",
       "limitations": "Specific coaching model and setting; teacher-rated outcomes differ from observed outcomes.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-157"
     },
     {
@@ -2613,7 +2616,7 @@
       "population_or_scope": "Counterbalanced concurrent multiple-baseline designs. 7 teachers.",
       "limitations": "Small single-case sample; no universal optimum coaching package.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-158"
     },
     {
@@ -2628,10 +2631,10 @@
       "website_locations": [
         "scientific-foundation.html#research-learning"
       ],
-      "population_or_scope": "Systematic literature review. 20 published studies.",
+      "population_or_scope": "Systematic literature review. 20 studies, including dissertations; 19 used single-case designs.",
       "limitations": "Does not establish a single optimal tiered model, thresholds or statewide effectiveness.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-159"
     },
     {
@@ -2649,7 +2652,7 @@
       "population_or_scope": "Scoping review with quality appraisal. 9 studies met inclusion criteria after screening.",
       "limitations": "Small included evidence base; no comparative estimate from the abstract.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-160"
     },
     {
@@ -2667,7 +2670,7 @@
       "population_or_scope": "Exploratory survey. School and district PBIS teams representing 718 US schools.",
       "limitations": "Self-report and descriptive evidence; does not demonstrate the effect of a particular team structure.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-065"
     },
     {
@@ -2685,7 +2688,7 @@
       "population_or_scope": "Nonconcurrent multiple-baseline design. 3 school-based professionals; 6 teacher-student dyads in 3 schools.",
       "limitations": "Small sample and specific intervention; does not establish statewide scalability or maintenance through turnover.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-161"
     },
     {
@@ -2703,7 +2706,7 @@
       "population_or_scope": "Meta-analysis. Research on burnout, job satisfaction and teacher intentions to quit.",
       "limitations": "Intentions are not actual turnover; associations do not establish intervention effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-162"
     },
     {
@@ -2721,7 +2724,7 @@
       "population_or_scope": "Multiple-baseline study. 4 elementary teachers experiencing high work-related stress.",
       "limitations": "Small, selected sample; specialized program, not general coaching.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-163"
     },
     {
@@ -2739,7 +2742,7 @@
       "population_or_scope": "Position paper. Special educators serving students with or at risk for emotional and behavioral disorders.",
       "limitations": "Conceptual argument, not a new empirical evaluation.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-164"
     },
     {
@@ -2755,9 +2758,9 @@
         "scientific-foundation.html#research-family"
       ],
       "population_or_scope": "Meta-analysis. Consultation-based family-school engagement studies.",
-      "limitations": "Different intervention formats; not an evaluation of UCTBS or Utah Parent Center partnership.",
+      "limitations": "Different intervention formats; not an evaluation of UCBS or Utah Parent Center partnership.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-165"
     },
     {
@@ -2775,7 +2778,7 @@
       "population_or_scope": "Randomized trial and cost comparison. 252 teachers in 18 elementary and middle schools; one-year follow-up.",
       "limitations": "Specific coaching model; follow-up null findings warrant caution about lasting effects.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-166"
     },
     {
@@ -2793,7 +2796,7 @@
       "population_or_scope": "Ingredients-based cost analysis. Costs across school, district and state levels in the studied PBIS implementation.",
       "limitations": "Study-specific historical dollars and resource assumptions; not a Utah budget, savings estimate or price quote.",
       "follow_up": "Full-text methodological appraisal before formal founding proposal submission.",
-      "reviewed_on": "2026-12-04",
+      "reviewed_on": "2026-12-05",
       "source_id": "SRC-167"
     },
     {
@@ -2899,7 +2902,7 @@
         "detail-utah-story.html#utl-06"
       ],
       "population_or_scope": "Interdisciplinary personnel preparation. Interdisciplinary seminars, professional development and internships.",
-      "limitations": "Scholarships and cohorts are described by the university; no UCTBS arrangement is established.",
+      "limitations": "Scholarships and cohorts are described by the university; no UCBS arrangement is established.",
       "follow_up": "Confirm current services and possible collaboration directly. Explore shared learning and future specialist pipelines while respecting grant purpose and requirements.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-173"
@@ -3097,7 +3100,7 @@
         "detail-utah-story.html#utl-17"
       ],
       "population_or_scope": "Educator preparation. School district partnerships may provide paid employment opportunities while students train.",
-      "limitations": "Confirm current courses and agreements; no direct UCTBS partnership or districtwide service established.",
+      "limitations": "Confirm current courses and agreements; no direct UCBS partnership or districtwide service established.",
       "follow_up": "Confirm current services and possible collaboration directly. Explore southern Utah workforce preparation, applied experience and links with regional partners.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-183"
@@ -3241,7 +3244,7 @@
         "detail-utah-story.html#utl-25"
       ],
       "population_or_scope": "Multi-institution workforce pathway. Published three-institution partnership.",
-      "limitations": "Published initiative description, not an outcome evaluation or open UCTBS training placement.",
+      "limitations": "Published initiative description, not an outcome evaluation or open UCBS training placement.",
       "follow_up": "Confirm current services and possible collaboration directly. Explore early exposure to effective classroom support and mentoring without creating a separate pipeline.",
       "reviewed_on": "2026-12-04",
       "source_id": "SRC-191"
@@ -5776,7 +5779,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-142",
@@ -5792,7 +5795,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-143",
@@ -5808,7 +5811,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-144",
@@ -5824,7 +5827,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-145",
@@ -5840,7 +5843,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-146",
@@ -5856,7 +5859,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-147",
@@ -5872,7 +5875,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-148",
@@ -5888,7 +5891,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-149",
@@ -5904,7 +5907,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-150",
@@ -5920,7 +5923,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-151",
@@ -5936,7 +5939,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-152",
@@ -5952,7 +5955,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-153",
@@ -5968,7 +5971,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-154",
@@ -5984,7 +5987,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-155",
@@ -6000,7 +6003,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-156",
@@ -6016,7 +6019,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-157",
@@ -6032,7 +6035,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-158",
@@ -6048,7 +6051,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-159",
@@ -6064,7 +6067,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-160",
@@ -6080,7 +6083,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-161",
@@ -6096,7 +6099,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-162",
@@ -6112,7 +6115,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-163",
@@ -6128,7 +6131,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-164",
@@ -6144,7 +6147,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-165",
@@ -6160,7 +6163,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-166",
@@ -6176,7 +6179,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-167",
@@ -6192,7 +6195,7 @@
       ],
       "status": "inspected",
       "reviewed_on": "2026-12-04",
-      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCTBS implications. Not a full methodological appraisal."
+      "review_note": "Published abstract or accessible article reviewed; design and scope distinguished from UCBS implications. Not a full methodological appraisal."
     },
     {
       "id": "SRC-168",
@@ -6753,6 +6756,56 @@
       "status": "inspected",
       "reviewed_on": "2026-12-04",
       "review_note": "Only the ARCHES program name and classroom staffing labels are confirmed. No verified BRIDGES description or direct link to the Radley contract has been established."
+    },
+    {
+      "id": "SRC-203",
+      "url": "https://cehd.missouri.edu/outreach/center-for-schoolwide-positive-behavior-support/",
+      "website_labels": [
+        "MU Center for Schoolwide Positive Behavior Support"
+      ],
+      "pages": [
+        "national-models.html",
+        "detail-national-models.html"
+      ],
+      "cited_urls": [
+        "https://cehd.missouri.edu/outreach/center-for-schoolwide-positive-behavior-support/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-08",
+      "review_note": "Official university center description; faculty-led research and technical assistance."
+    },
+    {
+      "id": "SRC-204",
+      "url": "https://pbismissouri.org/personnel/",
+      "website_labels": [
+        "MO SW-PBS personnel"
+      ],
+      "pages": [
+        "national-models.html",
+        "detail-national-models.html"
+      ],
+      "cited_urls": [
+        "https://pbismissouri.org/personnel/"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-08",
+      "review_note": "Confirms listed statewide and faculty roles, not individual employers or funded FTE."
+    },
+    {
+      "id": "SRC-205",
+      "url": "https://www.umsystem.edu/policies/finance/grants/institutional-base-salary",
+      "website_labels": [
+        "UM System institutional base salary"
+      ],
+      "pages": [
+        "funding.html"
+      ],
+      "cited_urls": [
+        "https://www.umsystem.edu/policies/finance/grants/institutional-base-salary"
+      ],
+      "status": "inspected",
+      "reviewed_on": "2026-12-08",
+      "review_note": "Proportional sponsored-project salary and eligible summer effort; does not govern Utah."
     }
   ]
 }
