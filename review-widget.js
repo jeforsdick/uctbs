@@ -1,4 +1,4 @@
-/* UCTBS website feedback. Responses go to the owner's private sheet via an
+/* UCBS website feedback. Responses go to the owner's private sheet via an
    Apps Script web app. This static site contains no credential or sheet ID. */
 (function(){
   'use strict';
@@ -7,7 +7,7 @@
   const scriptUrl=document.currentScript?.src;
   if(!scriptUrl)return;
   const configUrl=new URL('website-feedback-config.json',scriptUrl).href;
-  const page=(document.title||'UCTBS').replace(/\s*\|\s*UCTBS\s*$/i,'').trim().slice(0,140);
+  const page=(document.title||'UCBS').replace(/\s*\|\s*UC(?:T?B)S\s*$/i,'').trim().slice(0,140);
   const headings=Array.from(main.querySelectorAll('h1,h2,h3'));
   const launch=document.createElement('button');
   launch.id='uctbs-review-launch';launch.type='button';launch.className='ur-launch';
@@ -16,7 +16,7 @@
   const dialog=document.createElement('dialog');
   dialog.id='uctbs-review-dialog';dialog.className='ur-dialog';
   dialog.setAttribute('aria-labelledby','ur-title');dialog.setAttribute('aria-describedby','ur-intro');
-  dialog.innerHTML='<div class="ur-head"><div><p class="ur-eyebrow">UCTBS website feedback</p><h2 id="ur-title">What are you thinking?</h2></div><button type="button" class="ur-close" aria-label="Close feedback">×</button></div><p id="ur-intro">Share a thought, question, or suggestion. The page and section are included automatically.</p><div id="ur-loading" class="ur-status" role="status" aria-live="polite"></div><div id="ur-frame-wrap" hidden></div><div id="ur-fallback" class="ur-foot" hidden><a id="ur-open" target="_blank" rel="noopener noreferrer">Open feedback in a new tab</a><button type="button" id="ur-restart">Start a new comment</button></div>';
+  dialog.innerHTML='<div class="ur-head"><div><p class="ur-eyebrow">UCBS website feedback</p><h2 id="ur-title">What are you thinking?</h2></div><button type="button" class="ur-close" aria-label="Close feedback">×</button></div><p id="ur-intro">Share a thought, question, or suggestion. The page and section are included automatically.</p><div id="ur-loading" class="ur-status" role="status" aria-live="polite"></div><div id="ur-frame-wrap" hidden></div><div id="ur-fallback" class="ur-foot" hidden><a id="ur-open" target="_blank" rel="noopener noreferrer">Open feedback in a new tab</a><button type="button" id="ur-restart">Start a new comment</button></div>';
   document.body.append(launch,dialog);
   const $=id=>dialog.querySelector('#'+id);
   const wrap=$('ur-frame-wrap'),status=$('ur-loading'),fallback=$('ur-fallback');
@@ -89,7 +89,7 @@
       const url=validateEndpoint(config.endpoint);
       if(!url){showStatus('Our feedback form is being connected. Please check back soon. No comment has been submitted.');return;}
       for(const [key,value] of Object.entries({...context,session}))url.searchParams.set(key,value||'');
-      frame=document.createElement('iframe');frame.className='ur-frame';frame.title='Submit UCTBS website feedback';
+      frame=document.createElement('iframe');frame.className='ur-frame';frame.title='Submit UCBS website feedback';
       frame.referrerPolicy='no-referrer';frame.src=url.href;
       frame.addEventListener('load',()=>{if(generation===loadGeneration)showStatus('');});
       $('ur-open').href=url.href;
