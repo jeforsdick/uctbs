@@ -79,3 +79,28 @@ Q1–Q4 readiness checks and annual gate: approved fiscal authority and scope, d
 ## Remaining review decisions
 
 Kathleen/leadership approval of targets, 85% ceiling, service standards, first-year portfolio, smaller-scope option, state and university agreement, actual appointment calendars and costs, partner interest, needs-assessment findings, accessibility and secure tools. Validate against pilot observations and actual service time, not fictional cases. Review document pagination, website rendering and dashboard behavior before publication.
+
+## Founding partner review: strengthened model (December 8, 2026)
+
+This working update supersedes earlier proposed automatic faculty-effort increases and the development-only first year; older schedules remain reference comparisons until reconciled. No appointment, funding, or partner commitment is confirmed.
+
+- UCTBS is a school-facing support infrastructure, not a new regulatory authority or mandated curriculum. Voluntary locally determined goals, scientific quality review, job-embedded coaching, staff development, onboarding, maintenance and re-entry distinguish the proposed design; these are design commitments, not a claim of superiority over existing providers. All public district and charter LEAs should have access to foundational resources; intensive services remain bounded by capacity. Assess actual gaps and compare existing-provider expansion before committing new public funds.
+- Seek an initial five-year funding and accountability framework with annual authorized appropriations, and plan for continuing core operations beyond that period. No automatic expansion.
+- Maintain an agreed faculty buyout and approved summer effort; no automatic workload increase. University faculty compensation remains administered by the U. Professional and administrative positions, pay and costs need validation; no dedicated office lease or graduate payroll. Technology is a means of supporting schools, not the main purpose. No founder is entitled to a public appointment or authorized to approve personal compensation or licensing.
+
+### Revised Year 1: build and serve
+
+Illustrative fully staffed workload under stable faculty example: 1,760 implementation director, 689 scientific director (rounded), 1,760 behavior specialist, 880 half-time operations manager hours, total 5,089. Roles are net-hour planning equivalents, not contract work calendars. Reallocate existing time; do not add unpaid or duplicate hours.
+
+| Workstream | Implementation | Scientific | Behavior | Operations | Total |
+|---|---:|---:|---:|---:|---:|
+| Governance, hiring, setup | 360 | 100 | 120 | 240 | 820 |
+| Outreach and provider coordination | 330 | 65 | 270 | 110 | 775 |
+| Resources, communications and learning | 240 | 150 | 480 | 120 | 990 |
+| Service design and readiness | 170 | 90 | 240 | 110 | 610 |
+| Early school assistance | 240 | 70 | 350 | 100 | 760 |
+| Evaluation, fiscal review, reporting | 244 | 145 | 124 | 112 | 625 |
+| Contingency | 176 | 69 | 176 | 88 | 509 |
+| Total | 1760 | 689 | 1760 | 880 | 5089 |
+
+660 professional assistance hours plus 100 operations hours include preparation, travel, coaching, records and review. Offer early consultations once authorized; target 2–4 bounded organizational engagements, 20–30 reviewed resources and listening meetings each, 4–8 learning opportunities and 4–6 newsletter issues, plus a public report. These provisional targets assume full staffing; adjust for hiring delays and approved faculty work. No educational specialist is assumed in Year 1: only offer assistance within actual qualifications, never sell a full portfolio before it is feasible. Q1 establish/connect, Q2 build/begin serving, Q3 deliver/refine, Q4 evaluate/plan growth. Compare staggered hiring and shared administrative services using actual effort and fiscal estimates. Track reach, fidelity, local competence, outcomes and actual costs separately.
