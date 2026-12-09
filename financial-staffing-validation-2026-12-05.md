@@ -56,7 +56,7 @@ Use the revised no-student-funding constant-2026-dollar comparator of $5,772,250
 | Graduate tuition, benefits and other support (excluded) | $0 | $0 | $0 | $0 | $0 |
 | Added independent evaluation allowance | $8,000 | $10,000 | $18,000 | $11,000 | $24,000 |
 
-Added evaluation allowance increases original $34,000 line to $105,000 in constant dollars; neither amount is an evaluation quote. Define independent review scope and bid before committing. Price travel via [Utah finance policy 10-9](https://finance.utah.gov/state-agency-resources/policy/10-9/), mileage, overnight routes, staff time; confirm accessibility/translation, devices, hosting, security, workspace and conference costs. Annual conference remains conditional, not separately guaranteed. Cost contingencies apply to original operations and incremental evaluation only, not payroll. Reserve is an allowance within approved eligible expenses, not unrestricted carryforward.
+Added evaluation allowance increases original $34,000 line to $105,000 in constant dollars; neither amount is an evaluation quote. Define independent review scope and bid before committing. Price travel via [Utah finance policy 10-9](https://finance.utah.gov/state-agency-resources/policy/10-9/), mileage, overnight routes, staff time; confirm accessibility/translation, devices, hosting, security, administrative supplies and conference costs. Annual conference remains conditional, not separately guaranteed. Cost contingencies apply to original operations and incremental evaluation only, not payroll. Reserve is an allowance within approved eligible expenses, not unrestricted carryforward.
 
 | Scenario | State director fringe | University faculty fringe | Other roles fringe | State shared services | University F&A | Annual escalation | Nonpayroll allowance | Other staff routing |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -98,7 +98,7 @@ Keep original 44 net weeks × 40 h, 50% bookable = 880 h per specialist FTE; ret
 3. URS: individual eligibility and continuing covered service; no promise of plan or pension status.
 4. Staff employer options: compare actual total loaded cost and qualifications/work year, supervision, hiring, onboarding, regional logistics, insurance and continuity; no employer predetermined.
 5. State and university authorized signatories: single approved scope, fiscal flow, performance and reporting, independent review, records, privacy/security, ownership, dispute/renewal/termination, conflict disclosures and recusals.
-6. Procurement and finance: quotes for evaluation, technology/accessibility, travel, insurance, equipment, workspace, learning; avoid duplicate expense categories, substantiate contingency; align annual appropriation and cash flow. Funding is not secured.
+6. Procurement and finance: quotes for evaluation, technology/accessibility, travel, insurance, equipment, administrative supplies, learning; avoid duplicate expense categories, substantiate contingency; align annual appropriation and cash flow. Funding is not secured.
 7. Prior to pilot: verified demand, signed site scopes, authorized qualified personnel, role-specific capacity and realistic academic calendar. Validate feasibility, actual costs and service time in pilot; revise annually.
 
 
@@ -112,3 +112,8 @@ Missouri DESE funds statewide and regional SW-PBS support roles; the University 
 - [UM System institutional base salary policy](https://www.umsystem.edu/policies/finance/grants/institutional-base-salary)
 - [National PBIS state coordinator network](https://www.pbis.org/about/pbis-state-coordinators)
 - [Kittelman et al. (2026)](https://doi.org/10.1007/s11121-026-01915-1)
+
+
+## Field-based operating model (December 8 clarification)
+
+The Center would prioritize work in schools and districts, use existing USBE and University of Utah facilities subject to approved host arrangements, and support remote work where appropriate. No separate office lease or rent is modeled. The existing $4,000 Year 1 constant-dollar combined workspace/supplies allowance is retained as a provisional office and field supplies envelope, not rent; confirm actual supplies and any host-provided services before setting the formal request. The administrative total and other reference figures are unchanged. No new facility or dedicated real estate is proposed. Travel and technology allowances remain available for field-based and remote delivery.
