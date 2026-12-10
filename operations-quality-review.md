@@ -1,5 +1,8 @@
 # UCBS | Comprehensive organizational quality review
 
+**Historical working record — not the current proposal.** Earlier cost, staffing, output and capacity examples below describe the version reviewed at the time. For the active December 2026 baseline ($640,640 FY2029; $6,409,574 over five nominal years), current faculty effort, workload and safeguards, use [The Investment](funding.html#hybrid-financial-plan), the [current detailed financial model](detail-funding.html#current-budget-reference), and the [financial workbook](https://drive.google.com/file/d/1evFg07sqFwoUfzehhaznFmHJBYcMXp2F/view). The active proposal and subsequent amendments govern current assumptions. Historical figures are intentionally preserved.
+
+
 Working review · December 2026 · Founding partners' discussion document
 
 This is a review of the proposed operating model and the public fictional prototype, not an evaluation of a functioning center, real staff, school services, or institutional compliance. Review decisions remain open unless previously agreed. Do not store real participant or personnel information here.

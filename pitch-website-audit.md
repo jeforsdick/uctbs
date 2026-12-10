@@ -1,5 +1,8 @@
 # UCBS founding pitch audit · December 4, 2026
 
+**Historical working record — not the current proposal.** Earlier cost, staffing, output and capacity examples below describe the version reviewed at the time. For the active December 2026 baseline ($640,640 FY2029; $6,409,574 over five nominal years), current faculty effort, workload and safeguards, use [The Investment](funding.html#hybrid-financial-plan), the [current detailed financial model](detail-funding.html#current-budget-reference), and the [financial workbook](https://drive.google.com/file/d/1evFg07sqFwoUfzehhaznFmHJBYcMXp2F/view). The active proposal and subsequent amendments govern current assumptions. Historical figures are intentionally preserved.
+
+
 Task 1.01, December 7 target; first revision pass on Task 1.02. The website is the founding pitch, not the operating system. No new internal tools or operational prototypes were developed.
 
 ## Executive finding
