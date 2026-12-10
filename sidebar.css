@@ -11,3 +11,5 @@
 .sec-aside.aside-green{--aside-accent:#3f7a45;--aside-accent-dark:#2f5e35;background:#eef3ed}
 @media(min-width:1000px){.sec-intro{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;align-items:start}.sec-intro>.sec-main>p:last-child{margin-bottom:0}.sec-aside{margin:6px 0 0}}
 @media print{.sec-aside{break-inside:avoid}}
+/* Wide screens: move the sidebar out into the empty right margin beside the content column */
+@media(min-width:1640px){.sec-intro{display:block;position:relative}.sec-intro>.sec-main>p:last-child{margin-bottom:revert}.sec-aside{position:absolute;top:4px;left:calc(100% + 40px);width:min(300px,calc((100vw - 1102px)/2 - 64px));margin:0}}
