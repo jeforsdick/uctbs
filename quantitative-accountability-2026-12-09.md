@@ -31,7 +31,7 @@ Monthly tracking and quarterly review; annual public reporting. Reset approved s
 
 **Source, timing and owner:** Dated intake and routing register; monthly; operations manager.
 
-**Criterion:** Existing provisional 2-, 10-business-day and 30-calendar-day standards; aim to meet every due standard and explain delays. Not guaranteed service start dates.
+**Criterion:** Existing provisional 2-, 10-business-day and 30-calendar-day standards; aim to meet every due standard and explain delays. Review every miss; initiate documented corrective action if any due-standard rate is below 90%. Apply case review for small denominators. Not guaranteed service start dates.
 
 ### D1: Delivery
 
@@ -39,7 +39,7 @@ Monthly tracking and quarterly review; annual public reporting. Reset approved s
 
 **Source, timing and owner:** Agreed service plans and delivery log; monthly; Implementation Director.
 
-**Criterion:** Every scoped engagement has required records; aim to meet agreed milestones. Review misses and revisions; no duplicate counting.
+**Criterion:** Every scoped engagement has required records; aim to meet agreed milestones. Review misses and revisions; corrective action below 90% on-time completion. Preserve original and authorized revised dates, and do not retroactively reschedule to erase misses. No duplicate counting.
 
 ### D2: Coaching quality
 
@@ -137,6 +137,30 @@ Monthly tracking and quarterly review; annual public reporting. Reset approved s
 
 **Criterion:** Compare like scopes and price years. Report costs and outcomes separately if evidence is insufficient; no guaranteed savings or ROI.
 
+
+
+## Annual scorecard for public investment (founder-review proposal)
+
+Use the existing 15 indicators, not a composite rating. The annual public report summarizes access/reach (R1–R2), delivery/quality (D1–D2), educator skills/practice/experience (E1–E3), student and family benefit (S1/F1), systems and sustainable local capacity (C1–C3), and capacity/fiscal/economic value (P1–P3). Publish one aggregate report per funded fiscal year, proposed within 120 days of fiscal year-end; label any pending financial reconciliation. For each row retain target/comparison, actual, numerator and denominator, dates, eligible and measured counts, prior-period value if comparable, source, evidence strength, accountable role, review status and next action. Display not yet measured before valid data are available. No invented results.
+
+| Operating control | Proposed standard | Review and action |
+|---|---|---|
+| Responsiveness | Aim for all acknowledgments within 2 business days, disposition/named follow-up within 10 business days, and waiting updates within 30 calendar days. Each due rate below 90% triggers documented corrective action. | Monthly; review every missed case and small denominators individually. Track received, pending, matched/routed, actually served, partial, declined, withdrawn, unavailable and unknown. A referral is not a delivered service. |
+| Delivery and resource quality | All authorized scopes have goal, scope, owner, delivery record and next step; all released resources receive documented quality and accessibility review. Aim for all milestones on time; below 90% triggers corrective action. | Monthly; explain misses and approved scope changes; retain original and revised due dates. |
+| Coaching quality | Prespecified applicable components and criteria; sample delivery, review errors and provide supervision. | Quarterly and after improvement cycles; address qualification or quality concerns before growth. No universal fidelity cutoff. |
+| Role-specific workload | Year 1 approved bounded allocation; afterward book no more than 85% of actual bookable hours by qualified role; protect separate 10% net-hour reserve in reference model. | Monthly and before intake; pause, rescope or obtain approved capacity before overload. Track contact, prep, travel, records and reserve. |
+| Fiscal stewardship | No unauthorized commitments/spending; reconcile actual and forecast costs against approved budget, scope and restrictions. | Monthly with host fiscal office; resolve projected overruns before commitments. Report cost per comparable completed service type, local resource use and limitations. |
+| Annual reporting | One aggregate report annually; proposed within 120 days after fiscal year-end. | Host/funder review; disclose costs, completed work, coverage, outcomes, mixed findings, management responses and follow-up. |
+
+All numerical action floors and report timing are proposed operating standards, not statutory requirements, research-validated cutoffs, approved contractual terms or guaranteed outcomes. Every missed commitment warrants review. Repeated or unresolved shortcomings constrain expansion; serious safety, privacy, legal or fiscal concerns require immediate authorized review and safe transition. A missed standard does not automatically cut funding or services.
+
+For locally agreed outcomes, prespecify the baseline, metric, meaningful criterion, direction, timeframe and measurement coverage. Report comparable measures separately, including progress/criterion met, maintenance, limited/no change, deterioration and unavailable evidence where applicable. Example only: 8 of 10 assessed educators meet the criterion (80%); 10 of 12 due were assessed (83% coverage). Two are unassessed, not failed or successful. Do not treat service counts, resource downloads, reduced referrals or reduced service use alone as proof of educational benefit. Keep descriptive pre/post change distinct from credible evidence of causal effects. Record adverse and inequitable outcomes. No mandatory formal evaluation, research participation or external outcome-data sharing as a condition of assistance.
+
+## Annual continuation decision
+
+The authorized host and funder review six gates before expanding: (1) verified unmet requests and the alternatives available, (2) nonduplication, (3) acceptable delivery and quality, (4) feasible qualified role capacity, (5) credible implementation progress and educational benefits where measurable, including data limitations, and (6) authorized resources, fiscal stewardship and response to prior findings. Continue effective feasible services, adapt when delivery or measurement is weak, expand only when gates support growth, and pause/transfer/transition work responsibly when necessary. Do not attribute local or statewide changes to UCBS without a suitable design. Seek independent midpoint and Year 5 reviews within an authorized funded scope. The proposed five-year commitment provides a stable planning horizon, not automatic annual increases. Annual budget amounts and deliverables must track the reconciled financial model and approved staffing.
+
+Public format: [annual performance scorecard](impact.html#annual-scorecard); [full decision rules](detail-impact.html#scorecard-decision-rules).
 
 ## Measurement and continuation rules
 
