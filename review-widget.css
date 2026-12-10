@@ -10,3 +10,5 @@
 .ur-dialog .ur-foot :is(a,button){font:600 12px/1.4 "Aptos","Segoe UI",Arial,sans-serif;cursor:pointer;text-decoration:underline;color:#344d3d;background:none;border:0;padding:7px 2px}
 @media(max-width:480px){.ur-dialog{padding:15px;max-height:calc(100dvh - 20px);width:calc(100vw - 20px)}.ur-launch{font-size:13px;padding:10px 13px}.ur-dialog h2{font-size:22px}.ur-frame{height:490px;max-height:62dvh;min-height:300px}}
 @media print{.ur-launch,.ur-dialog{display:none!important}}
+
+.site-footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
