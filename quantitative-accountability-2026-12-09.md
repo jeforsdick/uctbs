@@ -37,7 +37,7 @@ Monthly tracking and quarterly review; annual public reporting. Reset approved s
 
 **Calculation:** On-time completed agreed milestones ÷ milestones due × 100; count authorized scope revisions separately. Track presence of agreed goal, scope, delivery record and next step for each engagement.
 
-**Source, timing and owner:** Agreed service plans and delivery log; monthly; Implementation Director.
+**Source, timing and owner:** Agreed service plans and delivery log; monthly; Director.
 
 **Criterion:** Every scoped engagement has required records; aim to meet agreed milestones. Review misses and revisions; corrective action below 90% on-time completion. Preserve original and authorized revised dates, and do not retroactively reschedule to erase misses. No duplicate counting.
 
@@ -45,7 +45,7 @@ Monthly tracking and quarterly review; annual public reporting. Reset approved s
 
 **Calculation:** Correctly demonstrated applicable coaching components ÷ applicable sampled components × 100; report number sampled, coverage and observer agreement where feasible.
 
-**Source, timing and owner:** Coaching checklist and peer observation; initial sample, quarterly and after improvement cycle; peer reviewer and Implementation Director.
+**Source, timing and owner:** Coaching checklist and peer observation; initial sample, quarterly and after improvement cycle; peer reviewer and Director.
 
 **Criterion:** Set applicable components and criteria before observation. Establish baseline, coach improvement and review weak practice; no universal numerical cutoff.
 
