@@ -81,3 +81,27 @@ body.v2{background:#f1f3ef;--font-body:"Source Sans 3","Segoe UI",Arial,sans-ser
 .v2-values li{align-content:start}
 .v2 .overview-grid>article::before{display:none!important}
 .v2 main .model-ownership{background:transparent!important;border:0!important;padding:0!important;margin:18px 0!important;font-size:17px}
+/* ---- Home ---- */
+.v2 .home-overview>.pitch-carousel{background:#fff;border:1px solid var(--rule);border-radius:var(--r);margin-top:28px;padding:34px 36px 20px;position:relative;overflow:hidden}
+.v2 .home-overview>.pitch-carousel::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#6fa36a 0 50%,#fff 50% calc(50% + 3px),var(--honey) calc(50% + 3px) 80%,#fff 80% calc(80% + 3px),var(--clay2) calc(80% + 3px))}
+.v2 .home-overview .home-vision{background:var(--forest-deep)!important;border-radius:var(--r);padding:44px 44px 50px!important;margin:26px 0!important;position:relative;overflow:hidden;border:0!important}
+.v2 .home-overview .home-vision::after{content:"";position:absolute;left:44px;bottom:26px;width:132px;height:6px;background:linear-gradient(90deg,#6fa36a 0 50%,transparent 50% calc(50% + 3px),var(--honey) calc(50% + 3px) 80%,transparent 80% calc(80% + 3px),var(--clay2) calc(80% + 3px))}
+.v2 .home-overview .home-vision-label{color:#e8c27a!important;font:600 15px var(--font-body)!important;text-transform:none!important;letter-spacing:0!important;margin:0 0 10px}
+.v2 .home-overview .home-vision-text{color:#fff!important;font:700 clamp(28px,3.4vw,44px)/1.12 var(--font-heading)!important;letter-spacing:-.02em;max-width:22em;margin:0}
+.v2 .home-overview>.home-section{border-top:0!important;background:transparent!important}
+.v2 .home-overview .home-functions>*,.v2 .home-overview .home-audiences>*{background:#fff!important;border:1px solid var(--rule)!important;border-radius:var(--r)!important;box-shadow:none!important}
+.v2 .home-overview .home-proposal-close{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;background:var(--forest-deep)!important;color:#fff;border-radius:var(--r);padding:40px 44px!important;margin:30px 0 40px;position:relative;overflow:hidden}
+.v2 .home-overview .home-proposal-close::after{content:"";position:absolute;left:0;bottom:0;height:6px;width:100%;background:linear-gradient(90deg,#6fa36a 0 50%,var(--forest-deep) 50% calc(50% + 3px),var(--honey) calc(50% + 3px) 80%,var(--forest-deep) 80% calc(80% + 3px),var(--clay2) calc(80% + 3px))}
+.v2 .home-overview .home-proposal-close h2{color:#fff!important}
+.v2 .home-overview .home-proposal-close p{color:rgba(255,255,255,.85)}
+.v2 .home-overview .home-proposal-close .home-actions{display:flex;flex-direction:column;gap:12px}
+.v2 .home-overview .home-proposal-close a.button{background:var(--honey)!important;color:#1c2420!important;border:0!important}
+.v2 .home-overview .home-proposal-close a.button.secondary{background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.7)!important}
+@media(max-width:900px){.v2 .home-overview>.pitch-carousel{padding:26px 20px 16px}.v2 .home-overview .home-vision{padding:30px 24px 44px!important}.v2 .home-overview .home-vision::after{left:24px;bottom:22px}.v2 .home-overview .home-proposal-close{grid-template-columns:1fr;padding:30px 24px!important}}
+.v2 main.home-overview>section.home-vision{background:var(--forest-deep)!important}
+.v2 main>.overview-hero:not(:has(>img)){display:block!important;padding:48px 48px 40px!important}
+.v2 main>.overview-hero:not(:has(>img))>.overview-hero-copy{padding:0!important}
+.v2 main>.overview-hero:has(>img)>h1,.v2 main>.overview-hero:has(>img)>.eyebrow{padding-left:48px;padding-right:24px}
+.v2 main>.overview-hero:has(>img)>h1{padding-top:44px;margin-bottom:0}
+@media(max-width:900px){.v2 main>.overview-hero:not(:has(>img)){padding:32px 22px 26px!important}.v2 main>.overview-hero:has(>img)>h1,.v2 main>.overview-hero:has(>img)>.eyebrow{padding-left:22px;padding-right:22px}.v2 main>.overview-hero:has(>img)>h1{padding-top:30px}}
+.v2 main>.overview-hero .eyebrow{display:block;margin-bottom:14px!important}
