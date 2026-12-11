@@ -157,7 +157,7 @@ window.UCTBS_JOURNEYS = [
         "need": "A caregiver wants to understand school behavior support and practical skills.",
         "capacity": "The family can access self-directed information or needs help locating accessible materials.",
         "context": "Listen to the family’s questions, language and access preferences; avoid requesting private student details.",
-        "coordinate": "Open learning and general questions are available without school permission. Do not contact the school without an appropriate basis.",
+        "coordinate": "Open learning and general questions are available without school permission.",
         "plan": "Connect the family to relevant resources and existing family-support organizations.",
         "review": "Offer continued access and a clear path to seek further assistance."
       },

@@ -19,7 +19,7 @@ function render(){
  const details=[
  {heading:proactive?'Start with a relationship':'Start with an open door',text:proactive?'A voluntary outreach, partner conversation or annual needs-and-capacity check-in opens the door. The participant chooses whether to explore further.':'Anyone can ask a question or request help. A short request identifies the priority, preferred contact and current support network; it does not commit anyone to services.'},
  {heading:'Get to know the context',text:s.context+' '+s.capacity},
- {heading:'Match the support and coordinate',text:'Illustrative route: '+s.service+'. For individualized assistance, the multidisciplinary team reviews needs, existing capacity and feasible options; a designated lead follows up. '+s.coordinate},
+ {heading:'Match the support and coordinate',text:'Possible route: '+s.service+'. For individualized assistance, the multidisciplinary team reviews needs, existing capacity and feasible options; a designated lead follows up. '+s.coordinate},
  {heading:'Put the plan into practice',text:s.plan},
  {heading:'Review progress and build independence',text:s.review}
  ];
