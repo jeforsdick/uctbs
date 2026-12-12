@@ -9,7 +9,7 @@ const UCBS_REFERENCE=(function makeReference(){
   return {wages:wages*q,professional:wages*q,graduate:0,benefits:benefits*q,operations:operating*q,overhead:host*q,stateHost:stateHost*q,universityHost:universityHost*q,total:(stateDirect+universityDirect+host)*q,constant:stateDirect+universityDirect+host,fte:1+4.7/12+staffing[i][0]+staffing[i][1]+manager[i]};
  }
  function five(settings={}){return Array.from({length:5},(_,i)=>annual(i,settings));}
- const quantities={T01:[10,20,40,30],T02:[4,8,8,12],T03:[4,8,8,12],T04:[1,2,2,3],T05:[4,8,16,12],T06:[4,8,8,12],I01:[1,2,1,3],I02:[1,2,3,3],I03:[0,0,0,0],I04:[1,2,2,3],M01:[3,6,8,12],CA01:[0,0,0,0]};
+ const quantities={T01:[10,20,40,30],T02:[4,8,8,12],T03:[4,8,8,12],T04:[1,2,2,3],T05:[4,8,16,12],T06:[4,8,8,12],I01:[1,2,1,3],I02:[1,2,3,3],I03:[0,0,0,0],I04:[1,2,2,3],M01:[3,6,8,12]};
  function portfolio(y){return Object.fromEntries(Object.entries(quantities).map(([id,q])=>[id,y===1?0:q[y-2]]));}
  return {staffing,manager,ops,evaluation,facultySalary,scenarios,annual,five,portfolio,baseline:five().map(x=>x.total),base:five().reduce((n,x)=>n+x.total,0)};
 })();
