@@ -1,6 +1,6 @@
 /* UCBS active December 2026 workbook reference. Values are planning assumptions, not approved appropriations. Shared by public calculators and the fictional operations workspace. */
 const UCBS_REFERENCE=(function makeReference(){
- const staffing=[[1,0],[1,1],[2,2],[3,2],[3,3]],manager=[.5,1,1,1,1],ops=[60000,95000,140000,170000,200000],evaluation=[8000,10000,18000,11000,24000],facultySalary=140000*.3+140000/9*2;
+ const staffing=[[1,1],[2,2],[2,2],[2,2],[2,2]],manager=[.5,1,1,1,1],ops=[60000,95000,140000,170000,200000],evaluation=[8000,10000,18000,11000,24000],facultySalary=140000*.3+140000/9*2;
  const scenarios={hybrid:{label:'Stable state-led hybrid',director:120000,bSalary:90000,eSalary:90000,mSalary:80000,dFringe:.5,fFringe:.45,otherFringe:.55,stateAllowance:.05,universityAllowance:.1,routing:0,escalation:3,allowance:10},university:{label:'University-routed additional staff',director:120000,bSalary:90000,eSalary:90000,mSalary:80000,dFringe:.5,fFringe:.45,otherFringe:.6,stateAllowance:.05,universityAllowance:.1,routing:1,escalation:3,allowance:10},pressure:{label:'Recruitment and cost pressure',director:135000,bSalary:100000,eSalary:100000,mSalary:90000,dFringe:.55,fFringe:.5,otherFringe:.6,stateAllowance:.075,universityAllowance:.1,routing:0,escalation:4,allowance:15}};
  function annual(i,settings={}){
   const p=scenarios[settings.costScenario||'hybrid'];if(!p||!Number.isInteger(i)||i<0||i>4)throw Error('Unknown fiscal scenario or year');
@@ -9,7 +9,7 @@ const UCBS_REFERENCE=(function makeReference(){
   return {wages:wages*q,professional:wages*q,graduate:0,benefits:benefits*q,operations:operating*q,overhead:host*q,stateHost:stateHost*q,universityHost:universityHost*q,total:(stateDirect+universityDirect+host)*q,constant:stateDirect+universityDirect+host,fte:1+4.7/12+staffing[i][0]+staffing[i][1]+manager[i]};
  }
  function five(settings={}){return Array.from({length:5},(_,i)=>annual(i,settings));}
- const quantities={T01:[10,20,40,30],T02:[4,8,8,12],T03:[4,8,8,12],T04:[1,2,2,3],T05:[4,8,16,12],T06:[4,8,8,12],I01:[1,2,1,3],I02:[1,2,3,3],I03:[0,0,0,0],I04:[1,2,2,3],M01:[3,6,8,12]};
+ const quantities={T01:[20,30,30,30],T02:[8,8,8,8],T03:[8,8,8,8],T04:[2,2,2,2],T05:[8,8,8,8],T06:[6,8,8,8],I01:[0,0,0,0],I02:[2,3,3,3],I03:[0,0,0,0],I04:[4,6,6,6],M01:[3,6,6,6]};
  function portfolio(y){return Object.fromEntries(Object.entries(quantities).map(([id,q])=>[id,y===1?0:q[y-2]]));}
  return {staffing,manager,ops,evaluation,facultySalary,scenarios,annual,five,portfolio,baseline:five().map(x=>x.total),base:five().reduce((n,x)=>n+x.total,0)};
 })();
