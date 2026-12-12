@@ -112,3 +112,5 @@ body.v2{background:#f1f3ef;--font-body:"Source Sans 3","Segoe UI",Arial,sans-ser
 
 .flow-3 .flow-steps{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:820px){.flow-3 .flow-steps{grid-template-columns:1fr}}
+
+#school-plans .overview-stat{font-size:clamp(28px,2.6vw,38px);white-space:nowrap}
