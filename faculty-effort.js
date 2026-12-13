@@ -6,11 +6,11 @@
   if(!root)return;
   const options={A:{title:'Academic-year focus',ay:.25,summer:0},B:{title:'Light year-round role',ay:.25,summer:1},C:{title:'Summer emphasis',ay:.30,summer:2},D:{title:'Expanded scientific leadership',ay:.40,summer:2}};
   const escalation=.03;
-  const effort=Array(5).fill(4.7/12),behavior=[1,1,2,3,3],education=[0,1,2,2,3],manager=[.5,1,1,1,1];
+  const effort=Array(5).fill(4.7/12),behavior=[1,2,2,2,2],education=[1,2,2,2,2],manager=[.5,1,1,1,1];
   const grad=[0,0,0,0,0],gradExtra=[0,0,0,0,0],operating=[60000,95000,140000,170000,200000],evaluation=[8000,10000,18000,11000,24000];
   const facultyLoaded=s=>s*1.45*1.10;
   function annual(i,facultySalary){
-    const state=(120000*1.5+(95000*behavior[i]+85000*education[i]+80000*manager[i])*1.55+(operating[i]+evaluation[i])*1.10)*1.05;
+    const state=(120000*1.5+(90000*behavior[i]+90000*education[i]+80000*manager[i])*1.55+(operating[i]+evaluation[i])*1.10)*1.05;
     const university=(facultySalary*1.45+grad[i]*1.09+gradExtra[i])*1.10;
     return (state+university)*(1+escalation)**(2+i);
   }
