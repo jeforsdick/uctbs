@@ -50,8 +50,8 @@
     let choice=otherChoice?'Different faculty workload / still deciding':'University of Utah faculty partnership';
     if(!otherChoice&&o)choice+='; '+Math.round(o.ay*100)+'% academic year, '+fmt(o.summer)+' summer months';
     const quote=interests.length?'Work priorities I selected: '+interests.join('; '):'';
-    status.textContent='Your chosen arrangement is included in the feedback section. Review it and add a note before sending.';
-    window.dispatchEvent(new CustomEvent('uctbs:faculty-preference',{detail:{section:'Scientific Director preference: '+choice,quote}}));
+    status.textContent='Your illustrative preference is included in the feedback section. Review it and add a note before sending; this is not a commitment.';
+    window.dispatchEvent(new CustomEvent('uctbs:faculty-preference',{detail:{section:'Exploratory scientific leadership preference (not a commitment): '+choice,quote}}));
   }
   share.addEventListener('click',()=>{if(!share.disabled)open(false);});other.addEventListener('click',()=>open(true));
   option=root.querySelector('input[name="faculty-effort-option"]:checked')?.value||'';render();
