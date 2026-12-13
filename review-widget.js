@@ -1,4 +1,4 @@
-/* UCBS website feedback. Responses go to the owner's private sheet via an
+/* UCBS website feedback. Responses go to the owner's designated sheet via an
    Apps Script web app. This static site contains no credential or sheet ID. */
 (function(){
   'use strict';
@@ -16,7 +16,7 @@
   const dialog=document.createElement('dialog');
   dialog.id='uctbs-review-dialog';dialog.className='ur-dialog';
   dialog.setAttribute('aria-labelledby','ur-title');dialog.setAttribute('aria-describedby','ur-intro');
-  dialog.innerHTML='<div class="ur-head"><div><p class="ur-eyebrow">UCBS website feedback</p><h2 id="ur-title">What are you thinking?</h2></div><button type="button" class="ur-close" aria-label="Close feedback">×</button></div><p id="ur-intro">Share a thought, question, or suggestion. The page and section are included automatically.</p><div id="ur-loading" class="ur-status" role="status" aria-live="polite"></div><div id="ur-frame-wrap" hidden></div><div id="ur-fallback" class="ur-foot" hidden><a id="ur-open" target="_blank" rel="noopener noreferrer">Open feedback in a new tab</a><button type="button" id="ur-restart">Start a new comment</button></div>';
+  dialog.innerHTML='<div class="ur-head"><div><p class="ur-eyebrow">UCBS website feedback</p><h2 id="ur-title">What are you thinking?</h2></div><button type="button" class="ur-close" aria-label="Close feedback">×</button></div><p id="ur-intro">Share a general thought, question, or suggestion. The page and section are included automatically. Do not include student information, personal details, compensation discussions, or confidential feedback. For private review, use comments in a document shared directly with you or contact the proposal author.</p><div id="ur-loading" class="ur-status" role="status" aria-live="polite"></div><div id="ur-frame-wrap" hidden></div><div id="ur-fallback" class="ur-foot" hidden><a id="ur-open" target="_blank" rel="noopener noreferrer">Open feedback in a new tab</a><button type="button" id="ur-restart">Start a new comment</button></div>';
   document.body.append(launch,dialog);
   const $=id=>dialog.querySelector('#'+id);
   const wrap=$('ur-frame-wrap'),status=$('ur-loading'),fallback=$('ur-fallback');
@@ -109,9 +109,9 @@
   window.addEventListener('uctbs:faculty-preference',event=>{
     const d=event.detail||{};
     if(location.pathname.split('/').pop()!=='funding.html')return;
-    if(typeof d.section!=='string'||!d.section.startsWith('Scientific Director preference: ')||d.section.length>180)return;
+    if(typeof d.section!=='string'||!['Scientific Director preference: ','Exploratory scientific leadership preference (not a commitment): '].some(prefix=>d.section.startsWith(prefix))||d.section.length>180)return;
     if(frame&&!submitted&&!window.confirm('Open a new feedback form for this preference? Your previous form may contain an unsent draft.'))return;
-    const url=new URL(location.pathname,location.origin);url.hash='faculty-effort';
+    const url=new URL(location.pathname,location.origin);if(document.getElementById('faculty-effort'))url.hash='faculty-effort';
     showDialog();loadForm({page,section:d.section,url:url.href,quote:typeof d.quote==='string'?d.quote.slice(0,400):''});
   });
   dialog.querySelector('.ur-close').addEventListener('click',close);
