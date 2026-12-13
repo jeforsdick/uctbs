@@ -16,7 +16,7 @@
   const dialog=document.createElement('dialog');
   dialog.id='uctbs-review-dialog';dialog.className='ur-dialog';
   dialog.setAttribute('aria-labelledby','ur-title');dialog.setAttribute('aria-describedby','ur-intro');
-  dialog.innerHTML='<div class="ur-head"><div><p class="ur-eyebrow">UCBS website feedback</p><h2 id="ur-title">What are you thinking?</h2></div><button type="button" class="ur-close" aria-label="Close feedback">×</button></div><p id="ur-intro">Share a general thought, question, or suggestion. The page and section are included automatically. Do not include student information, personal details, compensation discussions, or confidential feedback. For private review, use comments in a document shared directly with you or contact the proposal author.</p><div id="ur-loading" class="ur-status" role="status" aria-live="polite"></div><div id="ur-frame-wrap" hidden></div><div id="ur-fallback" class="ur-foot" hidden><a id="ur-open" target="_blank" rel="noopener noreferrer">Open feedback in a new tab</a><button type="button" id="ur-restart">Start a new comment</button></div>';
+  dialog.innerHTML='<div class="ur-head"><div><p class="ur-eyebrow">UCBS website feedback</p><h2 id="ur-title">What are you thinking?</h2></div><button type="button" class="ur-close" aria-label="Close feedback">×</button></div><p id="ur-intro">Share a general thought, question, or suggestion. The page and section are included automatically. Do not include student information, personal details, compensation discussions, or confidential feedback. For private review, use comments in a document shared directly with you or contact the proposal author.</p><div id="ur-loading" class="ur-status" role="status" aria-live="polite"></div><div id="ur-fallback" class="ur-foot" hidden><a id="ur-open" target="_blank" rel="noopener noreferrer">Open full feedback form in a new tab</a><button type="button" id="ur-restart">Start a new comment</button><p class="ur-form-help">Scroll inside the form to reach Submit. If the embedded form does not submit, copy your comment first, then open the full form in a new tab.</p></div><div id="ur-frame-wrap" hidden></div>';
   document.body.append(launch,dialog);
   const $=id=>dialog.querySelector('#'+id);
   const wrap=$('ur-frame-wrap'),status=$('ur-loading'),fallback=$('ur-fallback');
@@ -91,7 +91,7 @@
       for(const [key,value] of Object.entries({...context,session}))url.searchParams.set(key,value||'');
       frame=document.createElement('iframe');frame.className='ur-frame';frame.title='Submit UCBS website feedback';
       frame.referrerPolicy='no-referrer';frame.src=url.href;
-      frame.addEventListener('load',()=>{if(generation===loadGeneration)showStatus('');});
+      frame.addEventListener('load',()=>{if(generation===loadGeneration&&!submitted)showStatus('');});
       $('ur-open').href=url.href;
       wrap.append(frame);wrap.hidden=false;fallback.hidden=false;
       showStatus('');

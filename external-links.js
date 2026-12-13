@@ -39,9 +39,9 @@
   const source=document.currentScript?.src;
   if(!source)return;
   const css=document.createElement('link');
-  css.rel='stylesheet';css.href=new URL('review-widget.css?v=4',source).href;
+  css.rel='stylesheet';css.href=new URL('review-widget.css?v=5',source).href;
   css.dataset.uctbsReviewWidget='true';document.head.appendChild(css);
   const js=document.createElement('script');
-  js.src=new URL('review-widget.js?v=7',source).href;
+  js.src=new URL('review-widget.js?v=8',source).href;
   js.dataset.uctbsReviewWidget='true';js.defer=true;document.head.appendChild(js);
 })();
