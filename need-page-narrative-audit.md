@@ -1,0 +1,11 @@
+# The Need narrative review — December 13, 2026
+
+Scope: The Need overview, home, executive summary, detailed evidence and evidence register. Existing evidence records: usbe-landscape-evidence-audit.md, school-plan-methodology-audit.md, research-independence-and-feasibility.md.
+
+Editorial sequence: educator/student experience → Utah's existing expectations → reported needs and preliminary documented goals → Utah's existing investments → possible complementary support and alternatives → independent proposed research → solution.
+
+- R277-609 current version effective March 10, 2026, Standards for LEA Discipline Policy: https://www.schools.utah.gov/adminrules/R277-609. Sections 3, 5 and 6 cover board-approved discipline policy, annual school-level evaluation, implementation of positive behavior supports and accountability, ongoing staff development, and discipline data. Not a requirement for every school to write a behavior goal in its improvement plan. No new UCBS mandate.
+- 2025 PCG findings: 63 LEA responses, 56 complete, fall 2024; item counts vary. 53% staffing and 47% professional learning among top three needs; 43% of reported FTEs supporting behavior lacking formal training. 33% rural/51% urban respondents agreed suitable community organizations geographically accessible, not coaching access. 93 organizations/147 relationships among 48 respondents. Quote on printed p. 7 is an anonymous LEA response, not a newly collected educator testimonial.
+- Preliminary document review: 219/641 district records, 7/57 charter/other LEA; 79/96, 15/48, 31/271 provisional template groups. District chart retained behind a disclosure, not a performance ranking; methodology and source coverage preserved. No new coding.
+- Removed claim that coaching ended across Utah in 2017; the SPDG-funded systems coaching effort ended, later initiatives and providers continued. Removed stylized urban/rural map because it did not represent actual survey classifications.
+- No assumption that UCBS is the best or only solution. Separate feasibility assesses demand, availability and cost. Proposed university research is independent, only publicly released findings inform UCBS, no survey edits or implied approvals.
