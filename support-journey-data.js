@@ -89,6 +89,19 @@ window.UCTBS_JOURNEYS = [
         "catalog": "offering-02-04",
         "service": "Behavior support plan quality improvement",
         "deliverable": "Plan-quality feedback, an adaptable checklist and locally owned next steps."
+      },
+      {
+        "title": "Learn to administer the TFI",
+        "level": "Universal",
+        "service": "TFI training for local teams",
+        "need": "A local team wants to learn how to use the Tiered Fidelity Inventory to guide improvement.",
+        "capacity": "Local staff can conduct their own assessment with foundational training.",
+        "context": "Clarify the team’s current knowledge, assessment version and available local data.",
+        "coordinate": "Connect with open TFI learning and official tools; involve local leadership for assessment work.",
+        "plan": "Practice administration, scoring, interpretation and action planning using training examples.",
+        "review": "Check confidence and understanding; offer focused assistance if the team needs help applying the tool.",
+        "catalog": "offering-01-07",
+        "deliverable": "Training resources, a preparation checklist and action-planning examples."
       }
     ]
   },
@@ -135,6 +148,32 @@ window.UCTBS_JOURNEYS = [
         "catalog": "offering-03-03",
         "service": "Targeted student support systems",
         "deliverable": "Intervention procedures, implementation guides and progress-monitoring decision tools."
+      },
+      {
+        "title": "Learn to administer the TFI",
+        "level": "Universal",
+        "service": "TFI training for local teams",
+        "need": "A local team wants to learn how to use the Tiered Fidelity Inventory to guide improvement.",
+        "capacity": "Local staff can conduct their own assessment with foundational training.",
+        "context": "Clarify the team’s current knowledge, assessment version and available local data.",
+        "coordinate": "Connect with open TFI learning and official tools; involve local leadership for assessment work.",
+        "plan": "Practice administration, scoring, interpretation and action planning using training examples.",
+        "review": "Check confidence and understanding; offer focused assistance if the team needs help applying the tool.",
+        "catalog": "offering-01-07",
+        "deliverable": "Training resources, a preparation checklist and action-planning examples."
+      },
+      {
+        "title": "Get help conducting a TFI and planning next steps",
+        "level": "Targeted",
+        "service": "Facilitated TFI assessment and action planning",
+        "need": "A school team wants practical help completing and interpreting a fidelity assessment.",
+        "capacity": "The school has a local team but needs limited facilitation or implementation expertise.",
+        "context": "Review the team’s prior assessment, local priorities, data and scheduling needs.",
+        "coordinate": "Confirm school authorization, district coordination, qualified staff and whether virtual or on-site help fits.",
+        "plan": "Facilitate selected assessment activities and scoring discussion; co-develop a practical local action plan.",
+        "review": "Review progress and help the local team prepare to conduct future assessments independently.",
+        "catalog": "offering-02-07",
+        "deliverable": "A locally owned TFI summary, prioritized action plan and agreed follow-up."
       }
     ]
   },
@@ -168,6 +207,19 @@ window.UCTBS_JOURNEYS = [
         "review": "Review capacity, practice and outcomes; maintain a relationship as intensive assistance fades.",
         "catalog": "offering-03-02",
         "deliverable": "A locally owned action plan, schoolwide procedures and monitoring routines."
+      },
+      {
+        "title": "Get help conducting a TFI and planning next steps",
+        "level": "Targeted",
+        "service": "Facilitated TFI assessment and action planning",
+        "need": "A school team wants practical help completing and interpreting a fidelity assessment.",
+        "capacity": "The school has a local team but needs limited facilitation or implementation expertise.",
+        "context": "Review the team’s prior assessment, local priorities, data and scheduling needs.",
+        "coordinate": "Confirm school authorization, district coordination, qualified staff and whether virtual or on-site help fits.",
+        "plan": "Facilitate selected assessment activities and scoring discussion; co-develop a practical local action plan.",
+        "review": "Review progress and help the local team prepare to conduct future assessments independently.",
+        "catalog": "offering-02-07",
+        "deliverable": "A locally owned TFI summary, prioritized action plan and agreed follow-up."
       }
     ]
   },
@@ -227,6 +279,19 @@ window.UCTBS_JOURNEYS = [
         "catalog": "offering-03-01",
         "service": "Coach-the-coach partnership",
         "deliverable": "Local coaching procedures, practice tools and a competency development plan."
+      },
+      {
+        "title": "Get help conducting a TFI and planning next steps",
+        "level": "Targeted",
+        "service": "Facilitated TFI assessment and action planning",
+        "need": "A school team wants practical help completing and interpreting a fidelity assessment.",
+        "capacity": "The school has a local team but needs limited facilitation or implementation expertise.",
+        "context": "Review the team’s prior assessment, local priorities, data and scheduling needs.",
+        "coordinate": "Confirm school authorization, district coordination, qualified staff and whether virtual or on-site help fits.",
+        "plan": "Facilitate selected assessment activities and scoring discussion; co-develop a practical local action plan.",
+        "review": "Review progress and help the local team prepare to conduct future assessments independently.",
+        "catalog": "offering-02-07",
+        "deliverable": "A locally owned TFI summary, prioritized action plan and agreed follow-up."
       }
     ]
   },
