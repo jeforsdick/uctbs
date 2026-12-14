@@ -23,3 +23,6 @@ Year 2 headroom 424/440; mature 88/64. 25% travel stress: Y2 1108.75/1092.75; ma
 Later-year budgets unchanged: $1,248,973 FY2030, $1,355,340 FY2031, $1,426,797 FY2032, $1,528,903 FY2033; $6,347,415 five-year gross including $787,402 FY2029. Alternative university indirect-cost treatment unchanged. Optional expansion is not included in these quantities. Public funding case: reusable statewide infrastructure and local expertise are complementary to direct local staffing, not equivalent capacity or proven savings.
 
 Website source updated: funding.html, detail-funding.html, capacity-model.js, ucbs-financial-reference.js. Calculator default tables reconciled. Google Docs, operational workbook, other pages, actual weekly calendars and travel-dollar assumptions remain to be reconciled. No verified browser/interactive runtime test yet.
+
+## December 14 workbook reconciliation
+The revised operational workbook matches this portfolio and the website calculator. See [Tasks 16–17 record](financial-operational-reconciliation.md).

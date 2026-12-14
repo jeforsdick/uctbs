@@ -59,3 +59,6 @@ Report platform readiness, reviewed resources, modules/videos published, trainin
 - Website capacity examples and interactive planner revised in Task 04: 180 consultation slots Year 2, 200 in Years 3–5; 12/16 TFI packages; 8 open virtual training events and 8 bounded coaching cycles; 4/6 partnership groupings. See later-year-capacity-plan.md. Reconcile the operational workbook and Google Docs in the supporting-document phase. Year 1 includes leadership effort; later-year portfolio counts specialists only.
 - Reconcile public pages (Home, Our Model, Supports, Impact, Team, Need, Solution, Other Models, Executive Summary), detailed chapters, founding proposal Google Doc, operational workbook, economic case and project tracker after partnership model and founding service mix review.
 - Confirm actual hiring timeline, program permissions, existing provider capacity/UMTSS plans, governance, university faculty agreement and fiscal/legal requirements. Partner discussions and documented demand precede legislative request.
+
+## December 14 workbook reconciliation
+The current financial and operational workbook now includes the role-specific founding portfolio and reconciliation checks. See [Tasks 16–17 record](financial-operational-reconciliation.md).
