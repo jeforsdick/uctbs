@@ -141,3 +141,4 @@ body.v2{background:#f1f3ef;--font-body:"Source Sans 3","Segoe UI",Arial,sans-ser
 .more-fold[open]>summary::before{content:"–"}
 .more-fold>.more-fold-body{padding:4px 20px 18px}
 .more-fold>.more-fold-body>.v2-card,.more-fold>.more-fold-body>section{border:0;padding:0;background:none}
+.v2 main.home-overview>section.pitch-carousel{background:#fff!important}
