@@ -1,4 +1,4 @@
-/* Illustrative public journeys, not eligibility rules or a service commitment. */
+/* Illustrative public journeys linked to proposed catalog offerings; not eligibility rules. */
 window.UCTBS_JOURNEYS = [
   {
     "role": "teacher",
@@ -8,24 +8,41 @@ window.UCTBS_JOURNEYS = [
       {
         "title": "Build my foundational behavior skills",
         "level": "Universal",
-        "service": "Practical learning and classroom tools",
+        "service": "Behavior support resource hub",
         "need": "An educator wants usable strategies for prevention, routines and teaching skills.",
         "capacity": "Existing classroom routines; no ongoing external coaching requested.",
         "context": "Learn the educator’s priorities and connect them to relevant resources, examples or foundational learning.",
         "coordinate": "Open resources and general learning do not require administrator approval. Direct school-based assistance is coordinated with local leaders.",
         "plan": "Choose one feasible classroom practice, try it, and use a simple self-check or tool to reflect on progress.",
-        "review": "The educator can return for more focused assistance if the resource is not enough."
+        "review": "The educator can return for more focused assistance if the resource is not enough.",
+        "catalog": "offering-01-01",
+        "deliverable": "A practical guide, demonstration and classroom self-check you can use right away."
       },
       {
         "title": "Get coaching on a specific classroom practice",
         "level": "Targeted",
-        "service": "An individualized educator coaching cycle",
+        "service": "Educator coaching cycles",
         "need": "The teacher wants help implementing a practice during everyday instruction.",
         "capacity": "The school has local support staff but the teacher needs modeling, rehearsal or feedback.",
         "context": "Discuss teacher goals, observe only with appropriate authorization, review existing routines and identify barriers to implementation.",
         "coordinate": "Identify the local coach and administrator; coordinate authorization, time and teacher participation before ongoing coaching.",
         "plan": "Agree on a practice, measurable goal for using a practice, coaching strategies and a review date.",
-        "review": "Review feasibility, educator implementation and relevant student outcomes; adapt, gradually shift support to local staff or intensify as needed."
+        "review": "Review feasibility, educator implementation and relevant student outcomes; adapt, gradually shift support to local staff or intensify as needed.",
+        "catalog": "offering-02-01",
+        "deliverable": "A coaching goal, practical materials, implementation feedback and a plan for local follow-up."
+      },
+      {
+        "title": "Address persistent classroom implementation barriers",
+        "level": "Intensive",
+        "need": "A teacher has tried several supports and still finds a practice difficult to implement consistently.",
+        "capacity": "A local coach is involved, but more sustained problem-solving is needed.",
+        "context": "Listen to the educator, review earlier support and identify barriers in the actual classroom routine.",
+        "coordinate": "With local authorization, agree on the teacher’s priorities, roles and feasible observation arrangements with the school and local coach.",
+        "plan": "Work alongside the teacher and coach through repeated modeling, practice, feedback and adjustments to the implementation plan.",
+        "review": "Review implementation and agreed student indicators; fade UCBS involvement as the local coach can sustain the support.",
+        "catalog": "offering-03-06",
+        "service": "Intensive educator implementation support",
+        "deliverable": "An implementation support plan and a gradual handoff to local coaching."
       }
     ]
   },
@@ -35,26 +52,43 @@ window.UCTBS_JOURNEYS = [
     "intro": "Add behavior expertise to your existing coaching role.",
     "scenarios": [
       {
-        "title": "Strengthen my behavior coaching skills",
+        "title": "Strengthen my behavior support skills",
         "level": "Targeted",
-        "service": "Professional learning with applied coaching practice",
-        "need": "A coach wants to include evidence-informed behavior practices in existing coaching cycles.",
+        "service": "Behavior specialist skill development",
+        "need": "A coach or specialist wants to strengthen behavioral knowledge and apply evidence-informed practices in existing work.",
         "capacity": "A local coaching role exists; behavior knowledge and coaching skills need strengthening.",
         "context": "Identify current coaching routines, strengths, staff learning goals and available practice opportunities.",
         "coordinate": "Coordinate applied coaching with the coach’s supervisor and participating educators; keep work within professional competence.",
         "plan": "Use learning, modeling, rehearsal, observation and feedback to build the selected coaching skills.",
-        "review": "Examine demonstrated coaching skills and whether educators can use the practices; maintain light-touch mentoring."
+        "review": "Examine demonstrated coaching skills and whether educators can use the practices; maintain light-touch mentoring.",
+        "catalog": "offering-02-03",
+        "deliverable": "Practice cases, competency feedback and a personal skill development plan."
       },
       {
         "title": "Help build a sustainable local coaching system",
         "level": "Intensive",
-        "service": "Local workforce and systems partnership",
+        "service": "Coach-the-coach partnership",
         "need": "Several support roles need a shared coaching approach and stronger implementation routines.",
         "capacity": "Local expertise exists but roles, time or coordination are uneven.",
         "context": "Map coaches, psychologists, social workers and specialists, their workload, leadership support and existing learning systems.",
         "coordinate": "Agree with school or district leadership on protected time, responsibilities and participating staff.",
         "plan": "Develop local coaches through applied learning, supervision and shared progress-review routines.",
-        "review": "Assess local coaching competence, reach and sustained implementation; agree on follow-up and return to more intensive help."
+        "review": "Assess local coaching competence, reach and sustained implementation; agree on follow-up and return to more intensive help.",
+        "catalog": "offering-03-01",
+        "deliverable": "Local coaching procedures, practice tools and a competency development plan."
+      },
+      {
+        "title": "Improve the quality of individualized behavior support plans",
+        "level": "Targeted",
+        "need": "A local specialist wants plans that are more function-based, feasible and useful to educators.",
+        "capacity": "The district already has a team responsible for assessment and plan development.",
+        "context": "Review local procedures, examples and training needs with appropriate permissions; identify skill gaps without taking over case responsibility.",
+        "coordinate": "Agree on the scope of professional learning and consultation with local supervisors; qualified local teams retain all student-specific decisions.",
+        "plan": "Model use of a plan-quality rubric, practice with cases, give feedback and help the team build its own review process.",
+        "review": "Examine demonstrated skills, plan quality and feasibility; use local fidelity checks and feedback to guide next steps.",
+        "catalog": "offering-02-04",
+        "service": "Behavior support plan quality improvement",
+        "deliverable": "Plan-quality feedback, an adaptable checklist and locally owned next steps."
       }
     ]
   },
@@ -66,24 +100,41 @@ window.UCTBS_JOURNEYS = [
       {
         "title": "Improve one existing support system",
         "level": "Targeted",
-        "service": "School-team learning and coaching to put practices into use",
+        "service": "Data and decision-making consultation",
         "need": "A school team wants to improve a specific practice or decision routine.",
         "capacity": "An established team and routines for reviewing progress are present, but a barrier persists.",
         "context": "Review existing team data, relevant information on how consistently practices are used, previous attempts and team priorities.",
         "coordinate": "Identify an administrator and local team lead; agree on scope and avoid duplicating district services.",
         "plan": "Set one shared goal for using a practice and build an action plan with roles, measures and coaching contacts.",
-        "review": "Review team implementation and relevant student indicators; adapt and maintain local routines."
+        "review": "Review team implementation and relevant student indicators; adapt and maintain local routines.",
+        "catalog": "offering-02-05",
+        "deliverable": "A feasible measurement plan, data display and decision guide."
       },
       {
-        "title": "Build a coordinated schoolwide system",
+        "title": "Turn a schoolwide review into an action plan",
         "level": "Intensive",
-        "service": "Sustained schoolwide systems partnership",
+        "service": "Schoolwide prevention systems",
         "need": "The school needs help connecting multiple levels of behavioral support.",
         "capacity": "Leadership wants change but existing teams, coaching routines or resources need strengthening.",
-        "context": "Use existing schoolwide reviews (such as the Tiered Fidelity Inventory), school data and stakeholder conversations to identify strengths, barriers and capacity.",
+        "context": "Review existing schoolwide data and assessments, such as the Tiered Fidelity Inventory (TFI), alongside stakeholder priorities to identify strengths, barriers and capacity.",
         "coordinate": "Agree with the administrator, team and relevant district personnel on participation, scope, access and responsibilities.",
         "plan": "Develop a staged systems plan and local coaching capacity with recurring team review.",
-        "review": "Monitor systems implementation, staff experience and educational outcomes; gradually shift support to local leadership."
+        "review": "Monitor systems implementation, staff experience and educational outcomes; gradually shift support to local leadership.",
+        "catalog": "offering-03-02",
+        "deliverable": "A locally owned action plan, schoolwide procedures and monitoring routines."
+      },
+      {
+        "title": "Strengthen our Tier 2 intervention system",
+        "level": "Intensive",
+        "need": "A school team wants more consistent early intervention, such as Check-In/Check-Out.",
+        "capacity": "The school has staff and some intervention routines, but identification, monitoring or decision rules need refinement.",
+        "context": "Review existing Tier 2 systems, data and implementation using locally selected assessment tools.",
+        "coordinate": "Agree on scope, team roles, administrative support and district coordination.",
+        "plan": "Co-develop procedures for identification, intervention selection, progress review and staff coaching; practice with local teams.",
+        "review": "Review fidelity, timely decisions and student progress; establish routines the local team can maintain.",
+        "catalog": "offering-03-03",
+        "service": "Targeted student support systems",
+        "deliverable": "Intervention procedures, implementation guides and progress-monitoring decision tools."
       }
     ]
   },
@@ -95,24 +146,28 @@ window.UCTBS_JOURNEYS = [
       {
         "title": "Help staff learn a priority behavior practice",
         "level": "Targeted",
-        "service": "Contextual staff learning with follow-through",
+        "service": "School or district staff training",
         "need": "Leadership identifies a shared priority and wants learning that transfers to classroom practice.",
         "capacity": "Staff and coaches can support the work, but need an effective learning and implementation plan.",
         "context": "Identify staff priorities, existing PD, coaching capacity, schedule and feasible classroom goals.",
         "coordinate": "Collaborate with local support staff and district partners; involve educators in selecting workable goals.",
         "plan": "Co-design learning, practice, coaching and feasible checks rather than treating attendance as success.",
-        "review": "Use staff feedback, practice indicators and relevant student data to decide what to adjust."
+        "review": "Use staff feedback, practice indicators and relevant student data to decide what to adjust.",
+        "catalog": "offering-02-02",
+        "deliverable": "Tailored learning materials, rehearsal activities and agreed follow-through steps."
       },
       {
         "title": "Strengthen behavior support across the school",
         "level": "Intensive",
-        "service": "Schoolwide implementation partnership",
+        "service": "Schoolwide prevention systems",
         "need": "The school needs coordinated prevention, teaming, coaching and sustainability.",
         "capacity": "Existing supports are fragmented or not consistently available.",
         "context": "Understand leadership, staffing, current assessments, school improvement priorities and local systems.",
         "coordinate": "Confirm leadership and district coordination, resources, authority and local ownership.",
         "plan": "Create a phased plan that integrates behavior into existing improvement and coaching systems.",
-        "review": "Review capacity, practice and outcomes; maintain a relationship as intensive assistance fades."
+        "review": "Review capacity, practice and outcomes; maintain a relationship as intensive assistance fades.",
+        "catalog": "offering-03-02",
+        "deliverable": "A locally owned action plan, schoolwide procedures and monitoring routines."
       }
     ]
   },
@@ -124,13 +179,15 @@ window.UCTBS_JOURNEYS = [
       {
         "title": "Connect existing resources and identify gaps",
         "level": "Targeted",
-        "service": "District consultation and capacity planning",
+        "service": "Data and decision-making consultation",
         "need": "District leaders want to understand gaps and improve alignment without replacing existing services.",
         "capacity": "Existing staff, initiatives and partnerships provide a foundation.",
         "context": "Review district systems assessments if available, service inventory, access patterns, regional context and district priorities.",
         "coordinate": "Identify a district liaison and relevant leadership; include charter or regional partners as appropriate.",
         "plan": "Agree on a small number of coordination and workforce priorities with ownership and follow-up.",
-        "review": "Review the agreed goals and revisit the district relationship through annual check-ins."
+        "review": "Review the agreed goals and revisit the district relationship through annual check-ins.",
+        "catalog": "offering-02-05",
+        "deliverable": "A feasible measurement plan, data display and decision guide."
       },
       {
         "title": "Develop a districtwide coaching and support system",
@@ -141,7 +198,35 @@ window.UCTBS_JOURNEYS = [
         "context": "Use district and school data, existing assessments, workforce mapping and conversations to understand variation in need and capacity.",
         "coordinate": "Establish an authorized agreement naming participating sites, local leads, roles, service scope and data safeguards.",
         "plan": "Develop a staged implementation and coaching system; allocate support based on needs and capacity, not a fixed package.",
-        "review": "Assess reach, local capability, implementation and relevant outcomes; adapt scope and sustain the district liaison relationship."
+        "review": "Assess reach, local capability, implementation and relevant outcomes; adapt scope and sustain the district liaison relationship.",
+        "catalog": "offering-03-05",
+        "deliverable": "Locally owned service procedures, training materials and a sustainability plan."
+      },
+      {
+        "title": "Improve our individualized behavior support infrastructure",
+        "level": "Intensive",
+        "need": "A district wants more consistent assessment, plan quality and implementation support across schools.",
+        "capacity": "Existing behavior specialists, psychologists, social workers or school teams have varied training and capacity.",
+        "context": "Map current referral pathways, qualified personnel, plan procedures, training and coaching gaps.",
+        "coordinate": "Agree with authorized district leaders on local ownership, scope, professional boundaries and data safeguards.",
+        "plan": "Develop shared procedures, quality checks, applied learning and local coaching routines; local teams remain responsible for individual plans.",
+        "review": "Review access, plan quality, staff competence and maintenance; transfer ownership and agree on follow-up.",
+        "catalog": "offering-03-04",
+        "service": "Individualized behavior support systems",
+        "deliverable": "Local referral procedures, plan-quality checks and coaching routines."
+      },
+      {
+        "title": "Build behavior coaching skills across our existing workforce",
+        "level": "Intensive",
+        "need": "A district wants its current coaches and support personnel to develop stronger behavior expertise.",
+        "capacity": "Local staff already serve schools, but coaching competencies and opportunities vary.",
+        "context": "Map existing coaching roles, knowledge, workload and training priorities.",
+        "coordinate": "Agree on a district liaison, protected learning time and a manageable cohort or set of participating staff.",
+        "plan": "Use applied learning, modeling, observed coaching and feedback to help local staff demonstrate coaching competencies.",
+        "review": "Review coaching competence and educator implementation; support local supervisors in maintaining the coaching system.",
+        "catalog": "offering-03-01",
+        "service": "Coach-the-coach partnership",
+        "deliverable": "Local coaching procedures, practice tools and a competency development plan."
       }
     ]
   },
@@ -153,24 +238,28 @@ window.UCTBS_JOURNEYS = [
       {
         "title": "Find understandable behavior support resources",
         "level": "Universal",
-        "service": "Accessible family learning and resource connections",
+        "service": "Family learning resources",
         "need": "A caregiver wants to understand school behavior support and practical skills.",
         "capacity": "The family can access self-directed information or needs help locating accessible materials.",
         "context": "Listen to the family’s questions, language and access preferences; avoid requesting private student details.",
         "coordinate": "Open learning and general questions are available without school permission.",
         "plan": "Connect the family to relevant resources and existing family-support organizations.",
-        "review": "Offer continued access and a clear path to seek further assistance."
+        "review": "Offer continued access and a clear path to seek further assistance.",
+        "catalog": "offering-01-05",
+        "deliverable": "Accessible home learning resources and connections to existing family supports."
       },
       {
         "title": "Strengthen collaboration with my child's school",
         "level": "Targeted",
-        "service": "Bounded family-school collaboration support",
+        "service": "Family-school teaming assistance",
         "need": "A family wants a more constructive shared conversation around support.",
         "capacity": "A local team may be involved but communication or coordination needs strengthening.",
         "context": "Clarify the family’s priorities and preferred involvement; identify existing school and family-support resources.",
         "coordinate": "Participation is voluntary; coordinate any school-based work with the family, authorized local personnel and appropriate permissions.",
         "plan": "Agree on a bounded collaboration goal and connect with existing advocacy or school processes where appropriate.",
-        "review": "Review the usefulness of the support and connect the family to ongoing local resources. This is not clinical care or a substitute for legal rights."
+        "review": "Review the usefulness of the support and connect the family to ongoing local resources. This is not clinical care or a substitute for legal rights.",
+        "catalog": "offering-02-06",
+        "deliverable": "A shared action plan and practical communication routines."
       }
     ]
   }

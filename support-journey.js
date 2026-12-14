@@ -17,14 +17,18 @@ function render(){
  $('[data-role-intro]').textContent=role.intro;
  const proactive=pathway.value==='proactive';
  const details=[
- {heading:proactive?'Start with a relationship':'Start with an open door',text:proactive?'A voluntary outreach, partner conversation or annual needs-and-capacity check-in opens the door. The participant chooses whether to explore further.':'Anyone can ask a question or request help. A short request identifies the priority, preferred contact and current support network; it does not commit anyone to services.'},
+ {heading:proactive?'Start with a relationship':'Start with a connection',text:proactive?'Voluntary outreach or a partner conversation opens the door. You choose whether to explore further.':s.level==='Universal'?'Start by browsing open resources or asking a general question. No formal partnership is required for open learning.':'You can request help with a specific priority. A short request identifies your goal and current support network without committing you to services.'},
  {heading:'Get to know the context',text:s.context+' '+s.capacity},
- {heading:'Match the support and coordinate',text:'Possible route: '+s.service+'. For individualized assistance, the multidisciplinary team reviews needs, existing capacity and feasible options; a designated lead follows up. '+s.coordinate},
+ {heading:'Match the support and coordinate',text:(s.level==='Universal'?'We would connect you with relevant open learning or resource options. ':'The team would review needs, existing capacity and feasible options; a designated lead would follow up. ')+s.coordinate},
  {heading:'Put the plan into practice',text:s.plan},
  {heading:'Review progress and build independence',text:s.review}
  ];
  [...steps.children].forEach((b,i)=>{if(i===step)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
- $('[data-level]').textContent=s.level+' assistance';
+ const levels={Universal:'Level 01 · Universal access',Targeted:'Level 02 · Targeted assistance',Intensive:'Level 03 · Intensive partnerships'};
+ $('[data-level]').textContent=levels[s.level]||s.level;
+ $('[data-match]').dataset.tier=s.level;
+ $('[data-deliverable]').textContent=s.deliverable;
+ $('[data-catalog]').href='supports.html#'+s.catalog;
  $('[data-service]').textContent=s.service;
  $('[data-need]').textContent=s.need;
  $('[data-capacity]').textContent=s.capacity;
