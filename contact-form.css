@@ -1,7 +1,10 @@
+/* Compact, form-first contact page. */
+.v2 main.contact-page>.contact-hero:not(:has(>img)){padding:clamp(22px,3vw,36px)!important;margin-top:20px}
+.v2 main.contact-page>.contact-hero h1{font-size:clamp(32px,4vw,46px);line-height:1.1;margin:0 0 9px;text-wrap:balance}
+.v2 main.contact-page>.contact-hero p.contact-intro{margin:0 0 7px;font-size:clamp(16px,2vw,19px);line-height:1.4;color:#38423c;max-width:60ch}
 #ucbs-contact-form[hidden]{display:none!important}
-#ucbs-contact-form{margin:2rem 0 1.75rem;padding:clamp(16px,3vw,28px);border:1px solid #dce2d8;border-top:4px solid #6e9665;border-radius:12px;background:#fff;max-width:960px}
-#ucbs-contact-form h3{margin:0 0 .4rem}
-#ucbs-contact-form p{margin:.3rem 0 .75rem}
-#ucbs-contact-form .ucbs-contact-fallback{font-size:.9rem}
+#ucbs-contact-form{margin:0;padding:0;max-width:960px}
+.v2 main.contact-page>.contact-hero .ucbs-contact-fallback{font-size:13px;line-height:1.4;margin:0 0 6px}
 .ucbs-contact-iframe{border:0;display:block;width:100%;height:660px;background:#fff}
-@media(max-width:700px){.ucbs-contact-iframe{height:830px}}
+.v2 main.contact-page>.contact-hero p.contact-note{margin:8px 0 0;font-size:14px;color:#526054;line-height:1.5}
+@media(max-width:700px){.v2 main.contact-page>.contact-hero:not(:has(>img)){padding:18px 16px!important;margin-top:12px}.ucbs-contact-iframe{height:830px}}
