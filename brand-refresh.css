@@ -347,3 +347,9 @@
   .site-header .nav-shell.uctbs-enhanced .uctbs-mobile-toggle{min-height:46px;font-size:15px}
   .site-header .nav-shell.uctbs-enhanced nav a{min-height:46px}
 }
+
+/* Keep the same headline accent at the section level. Keep dark panels legible. */
+@media screen {
+  main h2 .title-accent { color: #356b47; }
+  main :is(.ph-ask, .need-study, .journey-section-box, .v2-banner) h2 .title-accent { color: #c2dfbf; }
+}
