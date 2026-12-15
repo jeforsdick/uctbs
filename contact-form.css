@@ -1,0 +1,7 @@
+#ucbs-contact-form[hidden]{display:none!important}
+#ucbs-contact-form{margin:2rem 0 1.75rem;padding:clamp(16px,3vw,28px);border:1px solid #dce2d8;border-top:4px solid #6e9665;border-radius:12px;background:#fff;max-width:960px}
+#ucbs-contact-form h3{margin:0 0 .4rem}
+#ucbs-contact-form p{margin:.3rem 0 .75rem}
+#ucbs-contact-form .ucbs-contact-fallback{font-size:.9rem}
+.ucbs-contact-iframe{border:0;display:block;width:100%;height:660px;background:#fff}
+@media(max-width:700px){.ucbs-contact-iframe{height:830px}}

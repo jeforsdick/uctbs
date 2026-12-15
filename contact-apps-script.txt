@@ -1,0 +1,122 @@
+/**
+ * Utah Center for Behavior Support | Contact Us.
+ * Standalone Apps Script project. Deploy as a Web app (execute as Me;
+ * access Anyone). The first opening creates a separate contact spreadsheet.
+ * No feedback spreadsheet access, public read API, or email sending.
+ */
+const CONTACT_PROPERTY = 'UCBS_CONTACT_SHEET_ID';
+const CONTACT_READY_PROPERTY = 'UCBS_CONTACT_READY';
+const CONTACT_TAB = 'Contact Inquiries';
+const CONTACT_HEADERS = ['Received at', 'Name', 'Email', 'Organization', 'Topic', 'Message', 'Privacy acknowledgment', 'Request ID'];
+const CONTACT_TOPICS = ['Potential partnership','Questions about the proposal','Educator or school perspective','Research or collaboration','Other'];
+
+// Private backend function: create a separate spreadsheet once.
+function initializeContactSheet_() {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(15000);
+  try {
+    const props = PropertiesService.getScriptProperties();
+    if (props.getProperty(CONTACT_READY_PROPERTY)==='yes') return;
+    let id = props.getProperty(CONTACT_PROPERTY);
+    let ss, tab;
+    if (id) {
+      ss = SpreadsheetApp.openById(id);
+      tab = ss.getSheetByName(CONTACT_TAB) || (ss.getSheets().length===1 && ss.getSheets()[0].getLastRow()===0 ? ss.getSheets()[0] : null);
+      if (!tab) throw new Error('Contact tab missing.');
+    } else {
+      ss = SpreadsheetApp.create('UCBS | Contact Inquiries');
+      props.setProperty(CONTACT_PROPERTY,ss.getId());
+      tab = ss.getSheets()[0];
+    }
+    ss.setSpreadsheetTimeZone('America/Denver');
+    if (tab.getName()!==CONTACT_TAB) tab.setName(CONTACT_TAB);
+    if (tab.getLastRow()>0) {
+      const headers = tab.getRange(1,1,1,CONTACT_HEADERS.length).getValues()[0];
+      if (CONTACT_HEADERS.some((header,i)=>header!==headers[i])) throw new Error('Contact headers changed.');
+    }
+    tab.getRange(1, 1, 1, CONTACT_HEADERS.length).setValues([CONTACT_HEADERS])
+      .setBackground('#344d3d').setFontColor('#ffffff').setFontWeight('bold');
+    tab.setFrozenRows(1);
+    [165,180,250,240,235,500,180,280].forEach((width,i)=>tab.setColumnWidth(i+1,width));
+    tab.getRange('A2:A').setNumberFormat('yyyy-mm-dd hh:mm');
+    tab.getRange('B2:H').setNumberFormat('@');
+    tab.getRange('F2:F').setWrap(true);
+    SpreadsheetApp.flush();
+    props.setProperty(CONTACT_READY_PROPERTY,'yes');
+    Logger.log('Contact spreadsheet created: ' + ss.getUrl());
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function contactSheet_() {
+  const id = PropertiesService.getScriptProperties().getProperty(CONTACT_PROPERTY);
+  if (!id) throw new Error('Contact spreadsheet not initialized.');
+  const tab = SpreadsheetApp.openById(id).getSheetByName(CONTACT_TAB);
+  if (!tab) throw new Error('Contact tab missing.');
+  const headers = tab.getRange(1, 1, 1, CONTACT_HEADERS.length).getValues()[0];
+  if (CONTACT_HEADERS.some((header,i)=>headers[i]!==header)) throw new Error('Contact headers changed.');
+  return tab;
+}
+
+function cleanContact_(value, limit) {
+  if (typeof value !== 'string') return '';
+  return value.trim().slice(0,limit+1);
+}
+
+function contactCell_(value) {
+  // Prevent formulas in untrusted input from executing in Sheets or CSV exports.
+  return /^[\s]*[=+\-@]/.test(value) ? "'" + value : value;
+}
+
+function submitContact(data) {
+  if (!data || typeof data !== 'object') return {ok:false,message:'Please complete the form.'};
+  const name = cleanContact_(data.name,120);
+  const email = cleanContact_(data.email,254);
+  const organization = cleanContact_(data.organization,160);
+  const topic = cleanContact_(data.topic,100);
+  const message = cleanContact_(data.message,4000);
+  const requestId = cleanContact_(data.requestId,80);
+  if (data.website || !name || name.length>120 || email.length>254 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || organization.length>160 ||
+      CONTACT_TOPICS.indexOf(topic)<0 || !message || message.length>4000 ||
+      data.ack!=='yes' || !/^[A-Za-z0-9_-]{12,80}$/.test(requestId)) {
+    return {ok:false,message:'Please check the required fields, email address, and privacy acknowledgment.'};
+  }
+  const lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(15000);
+    const tab = contactSheet_();
+    const last = tab.getLastRow();
+    // A retry of an already-saved request confirms it instead of adding a duplicate.
+    if (last>1 && tab.getRange(2,8,last-1,1).createTextFinder(requestId).matchEntireCell(true).findNext()) return {ok:true};
+    const row = Math.max(2,last+1);
+    if (row>tab.getMaxRows()) tab.insertRowsAfter(tab.getMaxRows(),100);
+    tab.getRange(row,1,1,CONTACT_HEADERS.length).setValues([[
+      new Date(),contactCell_(name),contactCell_(email),contactCell_(organization),
+      contactCell_(topic),contactCell_(message),'Yes',requestId
+    ]]);
+    SpreadsheetApp.flush();
+    return {ok:true};
+  } catch (err) {
+    // No personal data or sheet ID is returned or logged.
+    return {ok:false,message:'Your message could not be confirmed. Please try again.'};
+  } finally {
+    if (lock.hasLock()) lock.releaseLock();
+  }
+}
+
+function doGet() {
+  try {
+    if (PropertiesService.getScriptProperties().getProperty(CONTACT_READY_PROPERTY)!=='yes') initializeContactSheet_();
+  } catch (err) {
+    return HtmlService.createHtmlOutput('<p>Our contact form is temporarily unavailable. Please try again later. No message has been submitted.</p>')
+      .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+  }
+  return HtmlService.createHtmlOutput(CONTACT_HTML)
+    .setTitle('Contact UCBS')
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL)
+    .addMetaTag('viewport','width=device-width, initial-scale=1');
+}
+
+const CONTACT_HTML = "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><base target=\"_top\">\n<style>\n*{box-sizing:border-box}body{margin:0;background:#fff;color:#24332a;font:16px/1.45 Aptos,\"Segoe UI\",Arial,sans-serif}\nform{max-width:740px;margin:0 auto;padding:12px 6px 20px}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-weight:650;color:#24332a;margin:0 0 6px}input,select,textarea{border:1px solid #bfc9bd;border-radius:8px;display:block;width:100%;padding:11px 12px;font:inherit;color:#24332a;background:white;min-height:44px}textarea{min-height:140px;resize:vertical}input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid #42764f;outline-offset:2px}.field{margin:0 0 16px}.optional{font-weight:400;color:#526054}.note{background:#f1f4ee;border-radius:9px;padding:12px 14px;font-size:14px;margin:0 0 16px}.ack{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;margin:0 0 17px}.ack input{width:19px;height:19px;min-height:0;flex:none;margin:2px 0 0;accent-color:#344d3d}button{background:#243b2c;border:0;border-radius:8px;color:white;font:700 16px/1.2 Aptos,\"Segoe UI\",Arial,sans-serif;padding:14px 24px;min-height:46px;cursor:pointer}button:disabled{opacity:.55;cursor:wait}button:hover:not(:disabled){background:#344d3d}#status{margin:12px 0 0;min-height:24px;font-weight:600}#status.error{color:#a33226}.trap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.thanks{border:1px solid #dce2d8;border-radius:10px;padding:20px;background:#f1f4ee}.thanks h2{margin:0 0 8px;font-size:22px}.thanks p{margin:0 0 14px} [hidden]{display:none!important}\n@media(max-width:540px){.row{grid-template-columns:1fr;gap:0}button{width:100%}form{padding:8px 2px 16px}}\n</style></head><body>\n<div id=\"thanks\" class=\"thanks\" role=\"status\" hidden><h2>Thank you for reaching out!</h2><p>Your message was received.</p><button type=\"button\" id=\"another\">Send another message</button></div>\n<form id=\"contact\">\n <div class=\"row\">\n  <div class=\"field\"><label for=\"name\">Name</label><input id=\"name\" name=\"name\" maxlength=\"120\" autocomplete=\"name\" required></div>\n  <div class=\"field\"><label for=\"email\">Email</label><input id=\"email\" name=\"email\" type=\"email\" maxlength=\"254\" autocomplete=\"email\" required></div>\n </div>\n <div class=\"field\"><label for=\"organization\">School, district, or organization <span class=\"optional\">(optional)</span></label><input id=\"organization\" name=\"organization\" maxlength=\"160\" autocomplete=\"organization\"></div>\n <div class=\"field\"><label for=\"topic\">What would you like to connect about?</label><select id=\"topic\" name=\"topic\" required><option value=\"\">Choose a topic</option><option>Potential partnership</option><option>Questions about the proposal</option><option>Educator or school perspective</option><option>Research or collaboration</option><option>Other</option></select></div>\n <div class=\"field\"><label for=\"message\">Message</label><textarea id=\"message\" name=\"message\" maxlength=\"4000\" required></textarea></div>\n <p class=\"note\">UCBS is a founding proposal, not an active service provider. This form is for general inquiries, not emergency or student-specific support. Your contact details and message will be saved for the proposal team to review.</p>\n <label class=\"ack\"><input type=\"checkbox\" name=\"ack\" value=\"yes\" required><span>I have not included student names, identifying details, or confidential information.</span></label>\n <div class=\"trap\" aria-hidden=\"true\"><label for=\"website\">Leave this field blank</label><input id=\"website\" name=\"website\" tabindex=\"-1\" autocomplete=\"off\"></div>\n <button type=\"submit\" id=\"send\">Send message</button><p id=\"status\" role=\"status\" aria-live=\"polite\"></p>\n</form>\n<script>\n(function(){\n const form=document.getElementById('contact'),send=document.getElementById('send'),status=document.getElementById('status'),thanks=document.getElementById('thanks');\n let requestId=makeId();\n function makeId(){return globalThis.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'_'+Math.random().toString(36).slice(2);}\n function failed(){send.disabled=false;status.className='error';status.textContent='Your message could not be confirmed. Please try again. Your draft has been kept.';}\n form.addEventListener('submit',function(e){\n e.preventDefault();if(send.disabled||!form.reportValidity())return;\n const data=Object.fromEntries(new FormData(form));data.requestId=requestId;\n status.className='';status.textContent='Sending your message…';send.disabled=true;\n try{google.script.run.withSuccessHandler(function(result){\n   send.disabled=false;\n   if(!result||!result.ok){status.className='error';status.textContent=result&&result.message?result.message:'Your message could not be confirmed. Please try again.';return;}\n   form.reset();status.textContent='';form.hidden=true;thanks.hidden=false;document.getElementById('another').focus();\n }).withFailureHandler(failed).submitContact(data);}catch(err){failed();}\n });\n document.getElementById('another').addEventListener('click',function(){requestId=makeId();thanks.hidden=true;form.hidden=false;document.getElementById('name').focus();});\n})();\n</script></body></html>";
