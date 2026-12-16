@@ -200,43 +200,67 @@
 .v2 main.pitch-home>section.ph-hero{position:relative;overflow:hidden;border-top:1px solid #dfe5da}.v2 main.pitch-home>section.ph-hero::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,#6fa36a 0 50%,#fff 50% calc(50% + 3px),var(--honey) calc(50% + 3px) 80%,#fff 80% calc(80% + 3px),var(--clay2) calc(80% + 3px))}.v2 main.pitch-home .ph-hero .home-actions .button{flex:0 0 auto;min-height:46px;height:auto;padding:11px 16px;line-height:1.3}.v2 main.pitch-home .ph-hero .home-actions .button.gold{background:var(--ph-honey)!important;color:var(--ph-ink)!important;border-color:var(--ph-honey)!important}.v2 main.pitch-home .ph-hero .home-actions .button.gold:hover{background:#e5b451!important;border-color:#e5b451!important}@media(max-width:760px){.v2 main.pitch-home>section.ph-hero{padding:24px 20px 20px;gap:16px;margin-top:15px}.pitch-home .ph-hero h1{margin:0 0 12px;font-size:clamp(31px,8vw,40px)}.pitch-home .ph-hero .ph-lead{font-size:17px;line-height:1.48;margin:0 0 16px}.v2 main.pitch-home .home-actions{gap:9px}.v2 main.pitch-home .home-actions .button{flex:0 0 auto;min-height:46px;height:auto;padding:12px 15px}.pitch-home .ph-hero-photo{aspect-ratio:16/9;max-height:245px}}@media(max-width:620px){.v2 main.pitch-home .ph-hero .home-actions .button{width:100%;min-height:46px;margin:0}.v2 main.pitch-home .ph-ask .home-actions .button{flex:0 0 auto;min-height:46px;height:auto}}
 </style>
 <style>.pitch-home #at-a-glance :is(.ph-head,.ph-head p,.ph-context,.ph-needs-placeholder p){max-width:none;width:100%;box-sizing:border-box}</style>
-</head><body class="v2" id="top"><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="status">Founding Proposal | 2027</div><div class="brand-row"><a class="brand brand-original brand-live" href="index.html" aria-label="Utah Center for Behavior Support home"><span class="brand-symbol"><img src="Logo.png" width="1600" height="1600" alt="" decoding="async"/></span><span class="brand-wordmark"><span class="brand-name-prefix">Utah Center for</span><span class="brand-name-main">Behavior Support</span><small>Building capacity. Improving outcomes.</small></span></a></div><div class="nav-shell"><nav aria-label="Main navigation"><a href="index.html" class="current" aria-current="page">Home</a><a href="utah-story.html">The Need</a><a href="solution.html">The Solution</a><a href="our-model.html">Our Model</a><a href="funding.html">The Investment</a><a href="impact.html">Impact</a><a href="proposed-team.html">Our Team</a><a href="national-models.html">Other Models</a></nav></div></header><main id="main-content" tabindex="-1" class="landing proposal-home home-overview pitch-home">
+<style>
+#main-content.pitch-home{--forest:#1e3a2b;--leaf:#386939;--gold:#f5ca58}
+#main-content .promise{background:var(--forest);color:white;margin:0;padding:clamp(26px,4vw,52px) 8%;font:600 clamp(22px,2.7vw,36px)/1.32 var(--font-heading, sans-serif);text-align:center;text-wrap:balance;border:0;border-bottom:5px solid var(--gold)}
+#main-content #home{margin-bottom:0;border-radius:12px 12px 0 0}
+#main-content .story,#main-content #support-pathways{margin:0;padding:clamp(32px,4vw,56px) clamp(18px,3.6vw,44px);background:white!important;border:0;border-radius:0;box-shadow:none}
+#main-content #home-model,#main-content #usbe-alignment{background:#e6efe3!important}
+#main-content .story h2,#main-content #support-pathways h2{font-size:clamp(27px,3vw,40px);line-height:1.13;margin:0 0 18px;text-wrap:balance}
+#main-content .story h3{font-size:20px;line-height:1.22;margin:0;color:var(--forest)}
+#main-content .story p{margin:10px 0 16px;line-height:1.5;font-size:17px;max-width:none}
+#main-content .story a{color:#285b39;font-weight:700;text-underline-offset:4px}
+#main-content #home-needs-assessment{display:flex;align-items:center;gap:20px;justify-content:space-between;padding:18px 22px;border-left:5px solid var(--gold);background:#faf6e9;margin:20px 0 26px}
+#main-content #home-needs-assessment p{margin:4px 0 0;font-size:16px}
+#home-needs-assessment a{flex:none}
+.trio,.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0}
+#main-content .trio article{background:#fff;border:1px solid #d6e2d4;border-radius:10px;padding:22px;display:flex;flex-direction:column;align-items:flex-start}
+#main-content .facts article{background:#f3f7f1;border:0}
+#main-content .facts strong{font:750 clamp(42px,5vw,66px)/1.1 var(--font-heading,sans-serif);color:var(--leaf);letter-spacing:-.045em;margin-top:12px}
+#main-content .facts p,#main-content .pair p{margin-bottom:0;font-size:16px}
+#main-content .levels small{display:grid;place-items:center;background:var(--forest);color:white;border-radius:50%;height:40px;width:40px;margin-bottom:18px;font-weight:700}
+.levels a{margin-top:auto}
+.rowlinks{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+.rowlinks a:first-child{font-size:14px}
+.pair{grid-template-columns:1fr 1fr;gap:28px}
+.pair article{display:flex;gap:18px;align-items:flex-start}
+#main-content .pair img{width:30%;height:auto;border-radius:10px}
+.pair small{display:block;margin-top:5px;color:var(--leaf);font-weight:700}
+#main-content #funding-request{margin-top:0}
+@media(max-width:900px){.pair{grid-template-columns:1fr}.pair img{max-width:130px}#main-content .trio article{padding:16px}}
+@media(max-width:760px){.trio{grid-template-columns:1fr;gap:12px}#main-content #home-needs-assessment{flex-direction:column;align-items:start;gap:8px}#main-content .facts article{display:grid;grid-template-columns:85px 1fr;align-items:center;column-gap:12px}#main-content .facts strong{grid-row:1/3;grid-column:1;margin:0;font-size:37px}#main-content .facts p{margin-top:4px}#main-content .story h3{font-size:18px}.pair article{gap:12px}#main-content .pair img{max-width:95px}}
+@media(max-width:390px){#main-content .facts article{display:flex;align-items:start}#main-content .facts strong{margin-top:6px}}
+#main-content #home-heading{font-size:clamp(26px,6.95vw,48px);letter-spacing:-.04em;line-height:1.1}
+#main-content #home-heading span{display:block;text-wrap:balance}
+@media(min-width:901px){#main-content #home-heading{font-size:clamp(32px,3.55vw,46px)}#main-content #home .ph-hero-photo{aspect-ratio:1/1;object-position:50% 45%}#main-content #home .home-actions{gap:10px}#main-content #home .button{font-size:15px;padding-inline:15px}}
+@media(max-width:390px){#main-content #home-heading{font-size:clamp(21px,6.65vw,26px)}}
+</style></head><body class="v2" id="top"><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="status">Founding Proposal | 2027</div><div class="brand-row"><a class="brand brand-original brand-live" href="index.html" aria-label="Utah Center for Behavior Support home"><span class="brand-symbol"><img src="Logo.png" width="1600" height="1600" alt="" decoding="async"/></span><span class="brand-wordmark"><span class="brand-name-prefix">Utah Center for</span><span class="brand-name-main">Behavior Support</span><small>Building capacity. Improving outcomes.</small></span></a></div><div class="nav-shell"><nav aria-label="Main navigation"><a href="index.html" class="current" aria-current="page">Home</a><a href="utah-story.html">The Need</a><a href="solution.html">The Solution</a><a href="our-model.html">Our Model</a><a href="funding.html">The Investment</a><a href="impact.html">Impact</a><a href="proposed-team.html">Our Team</a><a href="national-models.html">Other Models</a></nav></div></header><main id="main-content" tabindex="-1" class="landing proposal-home home-overview pitch-home">
 <section class="ph-hero" id="home" aria-labelledby="home-heading">
   <div class="ph-hero-copy">
     <h1 id="home-heading">Support Teachers. <span class="title-accent">Help Students Thrive.</span></h1>
-    <p class="ph-lead">The Utah Center for Behavior Support would help schools across Utah put effective behavior supports into practice. We envision a statewide team that connects educators with trusted resources, provides hands-on coaching and builds expertise that stays in local schools.</p>
+    <p class="ph-lead">The proposed Utah Center for Behavior Support would give educators across Utah practical tools and a coach to work alongside them, try a strategy together and come back to see how it went.</p>
     <div class="home-actions"><a class="button" href="full-proposal.html">Explore the Proposal</a><a class="button gold" href="executive-summary.html">Read the Executive Summary</a></div>
   </div>
   <img src="4.jpg" width="1536" height="1024" alt="Teacher guiding a student through a classroom activity" class="ph-hero-photo" decoding="async" fetchpriority="high"/>
 </section>
 
-<section class="ph-why" id="at-a-glance" aria-labelledby="why-heading">
-  <div class="ph-head"><h2 id="why-heading">Utah Educators <span class="title-accent">Need Support, Too.</span></h2><p>Utah has talented educators and behavior specialists. The challenge is making practical support accessible when and where it is needed.</p></div>
-  
-  <article class="ph-needs-placeholder" id="home-needs-assessment" aria-labelledby="home-needs-assessment-heading">
-    <div class="ph-study-meta">Utah Behavior Support Needs Assessment · Spring 2027</div>
-    <h3 id="home-needs-assessment-heading">What do Utah educators need most?</h3>
-    <p>A proposed University of Utah survey and focus groups would ask educators what support they use, how easily they can get help and what would make the biggest difference. We’ll share three key findings here once results are public.</p>
-    <a href="utah-story.html#upcoming-needs-assessment">Explore the proposed study <span aria-hidden="true">→</span></a>
-  </article>
-  <h3 class="ph-evidence-label">Existing statewide evidence from 2025</h3>
-  <div class="ph-stats home-evidence">
-    <article><strong>43%</strong><p>of reported full-time-equivalent positions supporting behavior in responding Utah districts and charter schools lacked formal training in behavior support.</p><small><a href="https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%204.14.25.pdf#page=20" target="_blank" rel="noopener noreferrer">USBE Behavior Landscape Analysis, 2025</a></small></article>
-    <article><strong>47%</strong><p>of responding Utah districts and charter schools listed professional learning among their top three behavior and mental health needs.</p><small><a href="https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%204.14.25.pdf#page=22" target="_blank" rel="noopener noreferrer">USBE Behavior Landscape Analysis, 2025</a></small></article>
-  </div>
-  <p class="ph-context" id="usbe-alignment"><span id="align-heading">Staffing topped the list.</span> In the same survey, 53% of responding districts and charter schools ranked staffing among their top three behavior and mental health needs.</p>
-  <div class="ph-head"><h3>How this fits Utah’s priorities</h3><p>The <a href="https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%204.14.25.pdf#page=39">2025 landscape analysis for USBE (pp. 39–40)</a> recommends practical professional learning, stronger local assessment and monitoring, and partnerships with regional and university teams. UCBS would bring those pieces together by coaching school teams as they try a strategy, check student progress and decide what to change.</p></div><p class="ph-link"><a href="utah-story.html">Explore the Need in Utah <span aria-hidden="true">→</span></a></p>
-</section>
-
-<section class="ph-model" id="home-model" aria-labelledby="model-heading">
-  <div class="ph-head"><h2 id="model-heading">From Knowing What Works to <span class="title-accent">Making It Work.</span></h2><p>We would connect existing expertise and help educators apply it in their own classrooms.</p></div>
-  <div class="home-functions">
-    <a class="home-function" href="supports.html"><h3>Find the Right Support.</h3><p>Access reviewed tools, practical learning and connections to people who can help.</p><span class="home-function-link">Explore the proposed supports <span aria-hidden="true">→</span></span></a>
-    <a class="home-function" href="our-model.html"><h3>Build Skills That Last.</h3><p>Learn alongside coaches, adapt strategies for real classrooms and strengthen local school teams.</p><span class="home-function-link">See how we would work with schools <span aria-hidden="true">→</span></span></a>
-  </div>
-  <p class="ph-context" id="two-minute-summary"><span id="gets-heading">Participation would be voluntary and core supports free to schools within funded capacity.</span> Local teams stay in charge. <a href="funding.html">Explore what a first year could provide.</a></p>
-</section>
-
+<blockquote class="promise">“The people closest to our students should never be the people furthest from support.”</blockquote>
+<section class="story" id="at-a-glance" aria-labelledby="why-heading">
+<h2 id="why-heading">Utah Educators <span class="title-accent">Need Support, Too.</span></h2>
+<aside id="home-needs-assessment"><div><strong>Utah Behavior Support Needs Assessment · Proposed for spring 2027</strong><p>What would make the biggest difference in your school? We’ll highlight three findings here once the independent study’s results are public.</p></div><a href="utah-story.html#upcoming-needs-assessment">Explore the study →</a></aside>
+<p>In 2025, Utah’s behavior landscape analysis highlighted three challenges for districts and charter schools.</p>
+<div class="trio facts">
+<article><h3>Formal training</h3><strong>43%</strong><p>of the full-time-equivalent behavior support positions reported by respondents lacked formal training in behavior support.</p></article>
+<article><h3>Professional learning</h3><strong>47%</strong><p>of responding districts and charter schools ranked professional learning among their top three behavior and mental health needs.</p></article>
+<article><h3>Staffing</h3><strong>53%</strong><p>of responding districts and charter schools ranked staffing among their top three behavior and mental health needs.</p></article>
+</div>
+<div class="rowlinks"><a href="https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%204.14.25.pdf#page=20">USBE/PCG Behavior Landscape Analysis, 2025</a><a href="utah-story.html">Explore the Need in Utah →</a></div></section>
+<section class="story" id="home-model" aria-labelledby="model-heading"><h2 id="model-heading">From Knowing What Works to <span class="title-accent">Making It Work.</span></h2>
+<p id="two-minute-summary">Schools would choose the help they need. Core services would be free to schools, with coaching available as staffing allows.</p>
+<div class="trio levels">
+<article><small>01</small><h3>Universal Access</h3><p>A teacher finds a short video and a ready-to-use routine to help students settle in after recess.</p><a href="supports.html">Explore the tools →</a></article>
+<article><small>02</small><h3>Targeted Assistance</h3><p>A coach joins the teacher to practice the routine, see how students respond and adjust it together.</p><a href="our-model.html">See how coaching works →</a></article>
+<article><small>03</small><h3>Intensive Partnerships</h3><p>A school team works with a specialist over time so local coaches can guide colleagues across classrooms.</p><a href="our-model.html#why-a-statewide-center">Explore partnerships →</a></article></div></section>
 <section id="support-pathways" class="home-section" aria-labelledby="audiences-heading">
   <div class="ph-head"><h2 id="audiences-heading">Who We’re <span class="title-accent">Doing This For.</span></h2></div>
   <div class="ha-grid">
@@ -247,11 +271,15 @@
   </div>
 </section>
 
-<section class="home-section"><div class="ph-head"><h2>Who would do the work?</h2><p>Jess Olson brings experience coaching Utah educators in their classrooms. Kathleen Strickland-Cohen brings research and training experience helping school teams understand student behavior and develop practical plans. Together, they’ve published guidance on when and how to step back support as students gain skills.</p></div><p class="ph-link"><a href="proposed-team.html#shared-work">Meet the proposed team</a> · <a href="national-models.html">See how other states support schools</a></p></section><section class="ph-ask" id="funding-request" aria-labelledby="ask-heading">
+<section class="story" id="usbe-alignment"><h2 id="align-heading">Why Utah? <span class="title-accent">Why Now?</span></h2><p>Utah already has educators who know how to help. The challenge is getting that expertise into classrooms when teachers need it. The <a href="https://schools.utah.gov/studentservices/_studentservicesprograms/_behaviordocs/PCG%20USBE%20Behavior%20Landscape%20Analysis%204.14.25.pdf#page=39">2025 landscape analysis</a> recommends practical training, stronger local assessment and partnerships across regions and universities. A shared team could bring all three to schools that can’t hire a specialist of their own.</p><a href="national-models.html">See how other states support schools →</a></section>
+<section class="story" id="people"><h2>The People Behind <span class="title-accent">the Vision.</span></h2>
+<div class="pair"><article><img src="jess-thumb.jpg" alt="" width="320" height="400" loading="lazy"><div><h3>Jess F. Olson</h3><small>Proposed Director</small><p>Jess developed the proposal after a decade in Utah schools, working alongside educators to make behavior plans fit everyday classroom routines.</p></div></article>
+<article><img src="kathleen-thumb.jpg" alt="" width="320" height="400" loading="lazy"><div><h3>M. Kathleen Strickland-Cohen</h3><small>Proposed Scientific Director</small><p>Kathleen’s research and training help school teams understand why behavior happens and choose strategies that fit each student.</p></div></article></div>
+<a href="proposed-team.html">Meet the proposed team →</a></section><section class="ph-ask" id="funding-request" aria-labelledby="ask-heading">
   <div class="ph-ask-main" id="vision"><h2 id="ask-heading">Let’s Build This <span class="title-accent">Together.</span></h2>
-    <p id="close-heading">What’s working in your school? Where would a little more support make a difference? We’d love to hear what you’d keep, change or add to this proposal.</p>
+    <p id="close-heading">Imagine a teacher ending the day knowing what to try tomorrow and who will be there to help. What would that kind of support look like in your school?</p>
     <div class="home-actions"><a class="button gold" href="executive-summary.html">Read the Executive Summary</a><a class="button ghost" href="contact.html">Share Your Ideas</a></div>
-    <p class="home-close-links"><a href="funding.html">See the proposed budget and timeline</a><span aria-hidden="true"> · </span><a href="https://docs.google.com/document/d/1cDanzazQ0_63D0SuU76EjlQorWYt7fuPzTTQlhxAAI0/edit?tab=t.0" target="_blank" rel="noopener noreferrer">Read the founding proposal (Google Docs)</a><span aria-hidden="true"> · </span><a href="full-proposal.html#companion-chapters">Public companion resources</a></p>
+    <p class="home-close-links"><a href="funding.html">Budget and timeline</a><span aria-hidden="true"> · </span><a href="https://docs.google.com/document/d/1cDanzazQ0_63D0SuU76EjlQorWYt7fuPzTTQlhxAAI0/edit?tab=t.0" target="_blank" rel="noopener noreferrer">Full proposal</a><span aria-hidden="true"> · </span><a href="full-proposal.html#companion-chapters">Supporting resources</a></p>
   </div>
 </section>
 </main><footer class="site-footer"><div class="footer-inner"><div><strong>Utah Center for Behavior Support</strong><p>Building capacity. Improving outcomes.</p><p class="footer-note">A founding proposal for 2027.</p></div><div class="footer-links" role="navigation" aria-label="Footer navigation"><a href="index.html" aria-current="page">Home</a><a href="utah-story.html">The Need</a><a href="solution.html">The Solution</a><a href="our-model.html">Our Model</a><a href="funding.html">The Investment</a><a href="impact.html">Impact</a><a href="proposed-team.html">Our Team</a><a href="national-models.html">Other Models</a><a href="executive-summary.html">Executive Summary</a><a href="full-proposal.html">Founding Proposal</a><a href="contact.html">Contact Us</a><a href="#top">Back to top ↑</a></div></div></footer><script>(function(){const routes={"#why-utah":"utah-story.html#utah","#proposed-model":"our-model.html","#collaborate":"utah-story.html","#founding-partnership":"funding.html","#history":"utah-story.html","#evidence":"evidence.html","#national":"national-models.html","#needs":"utah-story.html#upcoming-needs-assessment","#model":"our-model.html","#team":"proposed-team.html","#why-us":"proposed-team.html","#team-heading":"proposed-team.html","#funding":"funding.html","#impact":"impact.html"};const dest=routes[location.hash];if(dest){const url=new URL(dest,location.href);url.search=location.search;location.replace(url.href);}})();</script><script src="mobile-navigation.js?v=2" defer></script><script src="external-links.js?v=1" defer></script></body></html>
