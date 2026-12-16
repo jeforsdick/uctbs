@@ -1,11 +1,11 @@
 # Utah Center for Behavior Support | Editorial brief
 
-Write for a teacher, board member or legislator who has two minutes. Start with a classroom problem. Show what a coach would actually do. Invite a decision. Keep Jess’s questions for Kathleen in first person.
+Write for anyone curious about the proposal. Start with a classroom problem and show what a coach would do. Preserve Jess’s first-person conversation prompts for Kathleen.
 
 ## Decisions to preserve
 
-- Keep “Support Teachers. Help Students Thrive.” Invite USBE to convene schools and providers first. Explore a university partnership next. Keep costs accessible through the budget link and save legislative messaging for institutional review. Keep the model and executive summary easy to find.
-- Seek a founding partnership now, then funding in the 2028 session for a proposed July 1, 2028 launch. Use $787,402 for FY2029 and $6,347,415 over five years including FY2029. Review annually. Label alternative budgets explicitly.
+- Keep “Support Teachers. Help Students Thrive.” Use “Explore the Proposal” as the primary homepage link to full-proposal.html. Keep the public site audience-neutral. Preserve sources and proposed organizational roles. Keep the outreach sequence in planning materials.
+- Keep the proposed July 1, 2028 launch. Use $787,402 for FY2029 and $6,347,415 over five years including FY2029. Review annually. Label alternative budgets explicitly.
 - Use Universal Access, Targeted Assistance and Intensive Partnerships.
 - Keep the independent study on The Need. Use only released findings. Credit the proposed leaders for prior work. Describe alignment without implying endorsement.
 - Preserve local choice, the technical fidelity criteria, personal invitations, source links, interactive tools and accessibility features. Check the current proposal and workbook before changing figures. Flag conflicting decisions for Jess.
