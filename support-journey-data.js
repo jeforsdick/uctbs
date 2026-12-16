@@ -47,6 +47,39 @@ window.UCTBS_JOURNEYS = [
     ]
   },
   {
+    "role": "paraprofessional",
+    "name": "Paraprofessional",
+    "intro": "Bring what you see each day into the team’s plan.",
+    "scenarios": [
+      {
+        "title": "Help students move between activities",
+        "level": "Universal",
+        "service": "Behavior support resource hub",
+        "need": "The class moves from small groups to independent work. Students often need several reminders to get started.",
+        "capacity": "The teacher has a transition routine. You want to see how to support it consistently.",
+        "context": "Choose a short demonstration that fits the age group and the classroom routine.",
+        "coordinate": "You can browse the resource independently. Check with the teacher about the cues students already know and any individual supports.",
+        "plan": "Together, choose a cue and practice what each adult will say or show when the activity changes.",
+        "review": "At your next check-in, tell the teacher what helped students get started and where they still needed help.",
+        "catalog": "offering-01-01",
+        "deliverable": "A short example, a visual reminder and a question to bring to your next teacher check-in."
+      },
+      {
+        "title": "Practice my part in a behavior support plan",
+        "level": "Targeted",
+        "service": "Educator coaching cycles",
+        "need": "The student uses a break request during reading. You and the teacher want to respond consistently during math, too.",
+        "capacity": "The team has a plan. You need time to practice together and ask questions.",
+        "context": "Describe where the routine gets difficult and what you have seen work for the student.",
+        "coordinate": "With school authorization, the supervising teacher and local specialist review the existing plan with you. They can request UCBS coaching if more help is needed.",
+        "plan": "The coach models the agreed response. You and the teacher rehearse it, compare notes and schedule a check-in.",
+        "review": "The local specialist checks back with both of you about what happened during math. The authorized team decides whether to adjust the plan or seek more coaching.",
+        "catalog": "offering-02-01",
+        "deliverable": "A shared practice routine, feedback on your role and a follow-up date with your team."
+      }
+    ]
+  },
+  {
     "role": "coach",
     "name": "Coach or specialist",
     "intro": "Add behavior expertise to your existing coaching role.",
