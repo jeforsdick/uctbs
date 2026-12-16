@@ -16,5 +16,5 @@ Write for a teacher, board member or legislator who has two minutes. Start with 
 - [x] Shorten the executive summary and align service names.
 - [x] Restore prior experience figures from the team page history.
 - [x] Explain both cost scenarios and trim repeated evidence.
-- [ ] Confirm hours, course counts and publication totals against current records before external circulation.
+- [x] Checked Olson’s May 2026 CV and Strickland-Cohen’s February 2024 CV. Use five district years and four universities (13 listed courses). The 45+ count includes articles, chapters, national center publications and teaching resources. Exclude in-press items and count repeat titles once. Do not reinstate 2,500 hours or 17 courses without documentation.
 - [ ] Match the deployed Apps Script property UCBS_CONTACT_SHEET_ID to the Drive spreadsheet ID before archiving any duplicate.
