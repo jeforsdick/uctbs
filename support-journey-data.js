@@ -80,6 +80,52 @@ window.UCTBS_JOURNEYS = [
     ]
   },
   {
+    "role": "staff",
+    "name": "School support staff",
+    "intro": "Practice the routines you use with students throughout the day.",
+    "scenarios": [
+      {
+        "title": "Practice my part of a behavior plan on the bus",
+        "level": "Targeted",
+        "service": "School or district staff training",
+        "need": "A driver and transportation aide want to know what to do when a student needs help during boarding.",
+        "capacity": "A transportation supervisor and school team can arrange practice before the route.",
+        "context": "Ask the student, family and transportation team what helps during boarding. Review the relevant steps with the local plan lead.",
+        "coordinate": "The district coordinates with the transportation supervisor and the student’s team. Practice takes place on a parked bus.",
+        "plan": "Model the boarding cue and the response to a request for help. Have the driver, aide and backup staff rehearse their own roles.",
+        "review": "After a week, ask the student and staff how boarding went. Review use of the agreed steps and adjust with the team.",
+        "deliverable": "A role-specific practice card, rehearsal and a follow-up date.",
+        "catalog": "offering-02-02"
+      },
+      {
+        "title": "Make lunch or recess routines clearer",
+        "level": "Targeted",
+        "service": "School or district staff training",
+        "need": "Staff on rotating duty want students to know where to go when the routine changes.",
+        "capacity": "A site lead can gather staff across shifts for a brief practice.",
+        "context": "Walk the route with students and ask where the directions become unclear.",
+        "coordinate": "The site lead invites nutrition services staff, recess supervisors and substitutes to practice.",
+        "plan": "Choose one cue, model it at the point of confusion and let staff try it in pairs.",
+        "review": "Compare how often students need another prompt before and after the change. Ask students what helped.",
+        "deliverable": "A shared cue, a short rehearsal and a check-in for the next shift.",
+        "catalog": "offering-02-02"
+      },
+      {
+        "title": "Find tools for my work outside the classroom",
+        "level": "Universal",
+        "service": "Self-paced learning modules",
+        "need": "A librarian, office assistant or after-school staff member wants an example of how to offer choices.",
+        "capacity": "Staff can try a short resource during an existing team meeting.",
+        "context": "Choose a familiar situation and identify two options students can really choose.",
+        "coordinate": "A local lead can share the demonstration with new staff and substitutes.",
+        "plan": "Show both options using words or pictures and allow time for a student to respond.",
+        "review": "Ask students whether the options make sense and adapt the example to the setting.",
+        "deliverable": "A short demonstration and a reusable practice prompt.",
+        "catalog": "offering-01-02"
+      }
+    ]
+  },
+  {
     "role": "coach",
     "name": "Coach or specialist",
     "intro": "Add behavior expertise to your existing coaching role.",
